@@ -4,7 +4,6 @@
 "home": "WSH",
 "away": "ORL",
 "out": [
-"Colin Castleton",
 "Izaiyah Nelson",
 "Jamir Watkins",
 "Jonathan Isaac",
@@ -19,8 +18,8 @@
 "Anthony Black"
 ],
 "spread": 3.5,
-"total": 219.5,
-"p_home": 0.4331
+"total": 218.5,
+"p_home": 0.4391
 },
 "401910047": {
 "matchup": "BKN @ CHA",
@@ -30,16 +29,15 @@
 "Dennis Schroder",
 "Grayson Allen",
 "Kon Knueppel",
+"Moritz Wagner",
 "Nolan Traore"
 ],
 "dtd": [
-"Michael Ajayi",
-"Moritz Wagner",
-"Ryan Kalkbrenner"
+"Michael Ajayi"
 ],
-"spread": -5.5,
+"spread": -6.5,
 "total": 212.5,
-"p_home": 0.6555
+"p_home": 0.6769
 },
 "401910048": {
 "matchup": "IND @ CHI",
@@ -49,16 +47,18 @@
 "Ben Sheppard",
 "Caleb Wilson",
 "Norman Powell",
+"Quenton Jackson",
 "T.J. McConnell",
 "Tyrese Haliburton"
 ],
 "dtd": [
 "Jalen Smith",
+"Josh Giddey",
 "Noa Essengue"
 ],
-"spread": -2.5,
-"total": 233.5,
-"p_home": 0.5344
+"spread": 1.5,
+"total": 231.5,
+"p_home": 0.5013
 },
 "401910049": {
 "matchup": "OKC @ MIL",
@@ -68,17 +68,19 @@
 "Aday Mara",
 "Cason Wallace",
 "Chet Holmgren",
+"Jaime Jaquez Jr.",
 "Jalen Williams",
 "Jaylin Williams",
+"Kasparas Jakucionis",
+"Kyle Kuzma",
 "Nikola Topic",
-"Thomas Sorber"
+"Thomas Sorber",
+"Tyler Herro"
 ],
-"dtd": [
-"Kasparas Jakucionis"
-],
-"spread": 12.5,
-"total": 228.5,
-"p_home": 0.2217
+"dtd": [],
+"spread": 13.5,
+"total": 224.5,
+"p_home": 0.1425
 },
 "401910050": {
 "matchup": "PHI @ HOU",
@@ -86,18 +88,24 @@
 "away": "PHI",
 "out": [
 "Ariel Hukporti",
+"Dean Wade",
+"Dominick Barlow",
 "Jaylen Brown",
 "Joel Embiid",
-"LeBron James"
+"LeBron James",
+"Steven Adams"
 ],
 "dtd": [
-"Dean Wade",
-"Steven Adams"
+"Kentavious Caldwell-Pope"
 ],
 "spread": -13.5,
 "total": 219.5,
-"p_home": 0.8353
+"p_home": 0.8494
 },
-"_tips": [],
+"_tips": [
+"Under 224.5 (OKC @ MIL)",
+"HOU -13.5 (PHI @ HOU)",
+"OKC -13.5 (OKC @ MIL)"
+],
 "_game_day": "2026-11-28"
 }

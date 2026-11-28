@@ -2227,69 +2227,69 @@
 "p_over": 0.4965
 },
 "401910046": {
-"p_home": 0.4331,
+"p_home": 0.4391,
 "margin": -2.13,
-"total": 220.94,
+"total": 220.24,
 "matchup": "ORL @ WSH",
 "home": "WSH",
 "away": "ORL",
 "day": "2026-11-28",
 "home_spread": 3.5,
 "p_cover": 0.542,
-"line_total": 219.5,
-"p_over": 0.531
+"line_total": 218.5,
+"p_over": 0.5374
 },
 "401910047": {
-"p_home": 0.6555,
-"margin": 4.81,
-"total": 212.65,
+"p_home": 0.6769,
+"margin": 6.02,
+"total": 212.13,
 "matchup": "BKN @ CHA",
 "home": "CHA",
 "away": "BKN",
 "day": "2026-11-28",
-"home_spread": -5.5,
-"p_cover": 0.4787,
+"home_spread": -6.5,
+"p_cover": 0.4853,
 "line_total": 212.5,
-"p_over": 0.5032
+"p_over": 0.4921
 },
 "401910048": {
-"p_home": 0.5344,
-"margin": 1.91,
-"total": 232.91,
+"p_home": 0.5013,
+"margin": -0.38,
+"total": 231.01,
 "matchup": "IND @ CHI",
 "home": "CHI",
 "away": "IND",
 "day": "2026-11-28",
-"home_spread": -2.5,
-"p_cover": 0.482,
-"line_total": 233.5,
-"p_over": 0.4873
+"home_spread": 1.5,
+"p_cover": 0.5342,
+"line_total": 231.5,
+"p_over": 0.4893
 },
 "401910049": {
-"p_home": 0.2217,
-"margin": -10.93,
-"total": 226.49,
+"p_home": 0.1425,
+"margin": -15.26,
+"total": 220.06,
 "matchup": "OKC @ MIL",
 "home": "MIL",
 "away": "OKC",
 "day": "2026-11-28",
-"home_spread": 12.5,
-"p_cover": 0.548,
-"line_total": 228.5,
-"p_over": 0.4567
+"home_spread": 13.5,
+"p_cover": 0.4462,
+"line_total": 224.5,
+"p_over": 0.4052
 },
 "401910050": {
-"p_home": 0.8353,
-"margin": 14.78,
-"total": 218.92,
+"p_home": 0.8494,
+"margin": 15.31,
+"total": 218.39,
 "matchup": "PHI @ HOU",
 "home": "HOU",
 "away": "PHI",
 "day": "2026-11-28",
 "home_spread": -13.5,
-"p_cover": 0.5392,
+"p_cover": 0.5553,
 "line_total": 219.5,
-"p_over": 0.4876
+"p_over": 0.4762
 }
 },
 "singles": {
@@ -2916,7 +2916,38 @@
 "label": "Under 224.5"
 }
 ],
-"2026-11-28": []
+"2026-11-28": [
+{
+"game_id": "401910049",
+"matchup": "OKC @ MIL",
+"market": "total",
+"side": "under",
+"line": 224.5,
+"p": 0.5948,
+"dk": 1.9090909090909092,
+"label": "Under 224.5"
+},
+{
+"game_id": "401910050",
+"matchup": "PHI @ HOU",
+"market": "spread",
+"side": "HOU",
+"line": -13.5,
+"p": 0.5553,
+"dk": 1.925925925925926,
+"label": "HOU -13.5"
+},
+{
+"game_id": "401910049",
+"matchup": "OKC @ MIL",
+"market": "spread",
+"side": "OKC",
+"line": -13.5,
+"p": 0.5538,
+"dk": 1.925925925925926,
+"label": "OKC -13.5"
+}
+]
 },
 "combos": {
 "2026-11-04": [],

@@ -1,21 +1,16 @@
 ÄNDERUNGEN:
-• ORL @ WSH: Colin Castleton wieder dabei / nicht mehr out
-• BKN @ CHA: Moritz Wagner fällt NEU aus
-• IND @ CHI: Quenton Jackson fällt NEU aus
-• IND @ CHI: Handicap CHI -2.5 → +1.5
-• IND @ CHI: Total 233.5 → 231.5
-• OKC @ MIL: Jaime Jaquez Jr. fällt NEU aus
-• OKC @ MIL: Kasparas Jakucionis fällt NEU aus
-• OKC @ MIL: Kyle Kuzma fällt NEU aus
+• BKN @ CHA: Grayson Allen wieder dabei / nicht mehr out
+• IND @ CHI: Johnny Furphy fällt NEU aus
+• OKC @ MIL: Total 224.5 → 222.5
+• Neue Tipps: Under 222.5 (OKC @ MIL); OKC -12.5 (OKC @ MIL)
+• Gestrichen: Under 224.5 (OKC @ MIL); OKC -13.5 (OKC @ MIL)
 
 TIPPS (ab Mindestquote):
-• Under 224.5 (OKC @ MIL) 59% – ab 1.73
-• HOU -13.5 (PHI @ HOU) 56% – ab 1.85
-• OKC -13.5 (OKC @ MIL) 55% – ab 1.86
-• 2er-Kombi: Sieg HOU + Sieg CHA – 57%, ab 1.79
+• Under 222.5 (OKC @ MIL) 58% – ab 1.77
+• OKC -12.5 (OKC @ MIL) 56% – ab 1.83
+• HOU -13.5 (PHI @ HOU) 56% – ab 1.86
 
-23:00 ORL@WSH: ORL 56% · O218.5 54%
-00:00 BKN@CHA: CHA 68% · U212.5 51%
+00:00 BKN@CHA: CHA 69% · O212.5 50%
 02:00 IND@CHI: CHI 50% · U231.5 51%
-02:00 OKC@MIL: OKC 86% · U224.5 59%
-02:30 PHI@HOU: HOU 85% · U219.5 52%
+02:00 OKC@MIL: OKC 85% · U222.5 58%
+02:30 PHI@HOU: HOU 85% · U220.5 53%

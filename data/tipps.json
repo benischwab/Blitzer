@@ -2240,22 +2240,22 @@
 "p_over": 0.5374
 },
 "401910047": {
-"p_home": 0.6769,
-"margin": 6.02,
-"total": 212.13,
+"p_home": 0.6947,
+"margin": 6.59,
+"total": 212.7,
 "matchup": "BKN @ CHA",
 "home": "CHA",
 "away": "BKN",
 "day": "2026-11-28",
 "home_spread": -6.5,
-"p_cover": 0.4853,
+"p_cover": 0.5027,
 "line_total": 212.5,
-"p_over": 0.4921
+"p_over": 0.5044
 },
 "401910048": {
 "p_home": 0.5013,
 "margin": -0.38,
-"total": 231.01,
+"total": 231.0,
 "matchup": "IND @ CHI",
 "home": "CHI",
 "away": "IND",
@@ -2266,30 +2266,30 @@
 "p_over": 0.4893
 },
 "401910049": {
-"p_home": 0.1425,
-"margin": -15.26,
-"total": 220.06,
+"p_home": 0.1458,
+"margin": -14.56,
+"total": 218.66,
 "matchup": "OKC @ MIL",
 "home": "MIL",
 "away": "OKC",
 "day": "2026-11-28",
-"home_spread": 13.5,
-"p_cover": 0.4462,
-"line_total": 224.5,
-"p_over": 0.4052
+"home_spread": 12.5,
+"p_cover": 0.4371,
+"line_total": 222.5,
+"p_over": 0.4178
 },
 "401910050": {
-"p_home": 0.8494,
+"p_home": 0.8518,
 "margin": 15.31,
-"total": 218.39,
+"total": 219.09,
 "matchup": "PHI @ HOU",
 "home": "HOU",
 "away": "PHI",
 "day": "2026-11-28",
 "home_spread": -13.5,
 "p_cover": 0.5553,
-"line_total": 219.5,
-"p_over": 0.4762
+"line_total": 220.5,
+"p_over": 0.4697
 }
 },
 "singles": {
@@ -2922,10 +2922,20 @@
 "matchup": "OKC @ MIL",
 "market": "total",
 "side": "under",
-"line": 224.5,
-"p": 0.5948,
-"dk": 1.9090909090909092,
-"label": "Under 224.5"
+"line": 222.5,
+"p": 0.5822,
+"dk": 1.9345794392523366,
+"label": "Under 222.5"
+},
+{
+"game_id": "401910049",
+"matchup": "OKC @ MIL",
+"market": "spread",
+"side": "OKC",
+"line": -12.5,
+"p": 0.5629,
+"dk": 1.8771929824561404,
+"label": "OKC -12.5"
 },
 {
 "game_id": "401910050",
@@ -2934,18 +2944,8 @@
 "side": "HOU",
 "line": -13.5,
 "p": 0.5553,
-"dk": 1.925925925925926,
+"dk": 1.9090909090909092,
 "label": "HOU -13.5"
-},
-{
-"game_id": "401910049",
-"matchup": "OKC @ MIL",
-"market": "spread",
-"side": "OKC",
-"line": -13.5,
-"p": 0.5538,
-"dk": 1.925925925925926,
-"label": "OKC -13.5"
 }
 ]
 },

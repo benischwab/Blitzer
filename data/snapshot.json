@@ -1,33 +1,10 @@
 {
-"401910046": {
-"matchup": "ORL @ WSH",
-"home": "WSH",
-"away": "ORL",
-"out": [
-"Izaiyah Nelson",
-"Jamir Watkins",
-"Jonathan Isaac",
-"Justin Champagnie",
-"Kevin Porter Jr.",
-"Noah Penda",
-"Paolo Banchero",
-"Reece Beekman",
-"Tristan Vukcevic"
-],
-"dtd": [
-"Anthony Black"
-],
-"spread": 3.5,
-"total": 218.5,
-"p_home": 0.4391
-},
 "401910047": {
 "matchup": "BKN @ CHA",
 "home": "CHA",
 "away": "BKN",
 "out": [
 "Dennis Schroder",
-"Grayson Allen",
 "Kon Knueppel",
 "Moritz Wagner",
 "Nolan Traore"
@@ -37,7 +14,7 @@
 ],
 "spread": -6.5,
 "total": 212.5,
-"p_home": 0.6769
+"p_home": 0.6947
 },
 "401910048": {
 "matchup": "IND @ CHI",
@@ -46,6 +23,7 @@
 "out": [
 "Ben Sheppard",
 "Caleb Wilson",
+"Johnny Furphy",
 "Norman Powell",
 "Quenton Jackson",
 "T.J. McConnell",
@@ -78,9 +56,9 @@
 "Tyler Herro"
 ],
 "dtd": [],
-"spread": 13.5,
-"total": 224.5,
-"p_home": 0.1425
+"spread": 12.5,
+"total": 222.5,
+"p_home": 0.1458
 },
 "401910050": {
 "matchup": "PHI @ HOU",
@@ -99,13 +77,13 @@
 "Kentavious Caldwell-Pope"
 ],
 "spread": -13.5,
-"total": 219.5,
-"p_home": 0.8494
+"total": 220.5,
+"p_home": 0.8518
 },
 "_tips": [
-"Under 224.5 (OKC @ MIL)",
-"HOU -13.5 (PHI @ HOU)",
-"OKC -13.5 (OKC @ MIL)"
+"Under 222.5 (OKC @ MIL)",
+"OKC -12.5 (OKC @ MIL)",
+"HOU -13.5 (PHI @ HOU)"
 ],
 "_game_day": "2026-11-28"
 }

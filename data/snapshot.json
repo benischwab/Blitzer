@@ -8,9 +8,9 @@
 "Nae'Qwan Tomlin"
 ],
 "dtd": [],
-"spread": 1.5,
-"total": 240.5,
-"p_home": 0.4913
+"spread": -1.5,
+"total": 241.5,
+"p_home": 0.5075
 },
 "401910051": {
 "matchup": "LAL @ MEM",
@@ -28,7 +28,7 @@
 "Isaiah Stewart"
 ],
 "spread": 4.5,
-"total": 230.5,
+"total": 229.5,
 "p_home": 0.3956
 },
 "401910052": {
@@ -40,12 +40,10 @@
 "Mitchell Robinson",
 "Tobias Harris"
 ],
-"dtd": [
-"Keldon Johnson"
-],
-"spread": -4.5,
+"dtd": [],
+"spread": -3.5,
 "total": 214.5,
-"p_home": 0.6345
+"p_home": 0.6156
 },
 "401910053": {
 "matchup": "PHX @ UTAH",
@@ -61,8 +59,8 @@
 "Svi Mykhailiuk"
 ],
 "spread": 4.5,
-"total": 220.5,
-"p_home": 0.3842
+"total": 221.5,
+"p_home": 0.398
 },
 "401910055": {
 "matchup": "ORL @ DET",
@@ -75,17 +73,17 @@
 "Izaiyah Nelson",
 "Jalen Duren",
 "Jonathan Isaac",
+"Kevin Porter Jr.",
 "Noah Penda",
 "Paolo Banchero",
 "Taurean Prince"
 ],
 "dtd": [
-"Anthony Black",
-"Kevin Porter Jr."
+"Anthony Black"
 ],
 "spread": -4.5,
-"total": 205.5,
-"p_home": 0.632
+"total": 206.5,
+"p_home": 0.6228
 },
 "401910056": {
 "matchup": "ATL @ NY",
@@ -106,8 +104,8 @@
 "Josh Hart"
 ],
 "spread": -5.5,
-"total": 217.5,
-"p_home": 0.647
+"total": 218.5,
+"p_home": 0.6339
 },
 "401910057": {
 "matchup": "DEN @ TOR",
@@ -145,7 +143,7 @@
 ],
 "spread": -10.5,
 "total": 228.5,
-"p_home": 0.7864
+"p_home": 0.783
 },
 "401910059": {
 "matchup": "LAC @ GS",
@@ -163,9 +161,9 @@
 "Gui Santos",
 "Yanic Konan Niederhauser"
 ],
-"spread": -3.5,
+"spread": -2.5,
 "total": 215.5,
-"p_home": 0.6022
+"p_home": 0.5957
 },
 "401910060": {
 "matchup": "MIN @ SAC",
@@ -177,18 +175,19 @@
 "Donte DiVincenzo",
 "Jaylen Clark",
 "LaMelo Ball",
-"Maxime Raynaud"
-],
-"dtd": [
-"Rudy Gobert",
+"Maxime Raynaud",
 "Zach LaVine"
 ],
-"spread": 8.5,
-"total": 220.5,
-"p_home": 0.2485
+"dtd": [
+"Rocco Zikarsky",
+"Rudy Gobert"
+],
+"spread": 9.5,
+"total": 219.5,
+"p_home": 0.2235
 },
 "_tips": [
-"Under 217.5 (ATL @ NY)"
+"Under 218.5 (ATL @ NY)"
 ],
 "_game_day": "2026-11-29"
 }

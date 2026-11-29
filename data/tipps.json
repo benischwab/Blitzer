@@ -2344,82 +2344,82 @@
 "p_over": 0.519
 },
 "401910055": {
-"p_home": 0.6228,
-"margin": 4.5,
+"p_home": 0.6062,
+"margin": 3.8,
 "total": 207.54,
 "matchup": "ORL @ DET",
 "home": "DET",
 "away": "ORL",
 "day": "2026-11-29",
-"home_spread": -4.5,
-"p_cover": 0.4999,
+"home_spread": -3.5,
+"p_cover": 0.5091,
 "line_total": 206.5,
 "p_over": 0.5225
 },
 "401910056": {
-"p_home": 0.6339,
-"margin": 5.06,
-"total": 215.38,
+"p_home": 0.6584,
+"margin": 5.66,
+"total": 215.28,
 "matchup": "ATL @ NY",
 "home": "NY",
 "away": "ATL",
 "day": "2026-11-29",
 "home_spread": -5.5,
-"p_cover": 0.4864,
-"line_total": 218.5,
-"p_over": 0.433
+"p_cover": 0.5049,
+"line_total": 217.5,
+"p_over": 0.4522
 },
 "401910057": {
-"p_home": 0.4288,
+"p_home": 0.4343,
 "margin": -2.48,
-"total": 224.06,
+"total": 224.76,
 "matchup": "DEN @ TOR",
 "home": "TOR",
 "away": "DEN",
 "day": "2026-11-29",
 "home_spread": 2.5,
 "p_cover": 0.5006,
-"line_total": 223.5,
-"p_over": 0.5122
+"line_total": 224.5,
+"p_over": 0.5057
 },
 "401910058": {
-"p_home": 0.783,
-"margin": 10.78,
-"total": 228.44,
+"p_home": 0.8243,
+"margin": 13.07,
+"total": 226.86,
 "matchup": "NO @ POR",
 "home": "POR",
 "away": "NO",
 "day": "2026-11-29",
-"home_spread": -10.5,
-"p_cover": 0.5087,
+"home_spread": -12.5,
+"p_cover": 0.5176,
 "line_total": 228.5,
-"p_over": 0.4987
+"p_over": 0.4647
 },
 "401910059": {
-"p_home": 0.5957,
-"margin": 3.41,
+"p_home": 0.6021,
+"margin": 4.1,
 "total": 216.86,
 "matchup": "LAC @ GS",
 "home": "GS",
 "away": "LAC",
 "day": "2026-11-29",
-"home_spread": -2.5,
-"p_cover": 0.5278,
+"home_spread": -3.5,
+"p_cover": 0.5186,
 "line_total": 215.5,
 "p_over": 0.5293
 },
 "401910060": {
 "p_home": 0.2235,
 "margin": -10.53,
-"total": 218.37,
+"total": 219.07,
 "matchup": "MIN @ SAC",
 "home": "SAC",
 "away": "MIN",
 "day": "2026-11-29",
 "home_spread": 9.5,
-"p_cover": 0.4683,
-"line_total": 219.5,
-"p_over": 0.4756
+"p_cover": 0.4684,
+"line_total": 220.5,
+"p_over": 0.4691
 }
 },
 "singles": {
@@ -3078,18 +3078,7 @@
 "label": "HOU -13.5"
 }
 ],
-"2026-11-29": [
-{
-"game_id": "401910056",
-"matchup": "ATL @ NY",
-"market": "total",
-"side": "under",
-"line": 218.5,
-"p": 0.567,
-"dk": 1.8849557522123894,
-"label": "Under 218.5"
-}
-]
+"2026-11-29": []
 },
 "combos": {
 "2026-11-04": [],

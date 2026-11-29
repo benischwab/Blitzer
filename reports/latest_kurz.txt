@@ -1,22 +1,19 @@
 ÄNDERUNGEN:
-• MIA @ CLE: Handicap CLE +1.5 → -1.5
-• ORL @ DET: Kevin Porter Jr. fällt NEU aus
-• MIN @ SAC: Zach LaVine fällt NEU aus
-• Neue Tipps: Under 218.5 (ATL @ NY)
-• Gestrichen: Under 217.5 (ATL @ NY)
+• ATL @ NY: Josh Hart fällt NEU aus
+• ATL @ NY: Jordan Clarkson wieder dabei / nicht mehr out
+• ATL @ NY: Miles McBride wieder dabei / nicht mehr out
+• ATL @ NY: OG Anunoby wieder dabei / nicht mehr out
+• NO @ POR: Robert Williams III fällt NEU aus
+• NO @ POR: Zion Williamson fällt NEU aus
+• NO @ POR: Ja Morant wieder dabei / nicht mehr out
+• NO @ POR: Handicap POR -10.5 → -12.5
 
-TIPPS (ab Mindestquote):
-• Under 218.5 (ATL @ NY) 57% – ab 1.82
-• 2er-Kombi: Sieg POR + Sieg NY – 50%, ab 2.08
-• 3er-Kombi: Sieg POR + Sieg MIN + Sieg SA – 37%, ab 2.75
+• 2er-Kombi: Sieg POR + Sieg NY – 54%, ab 1.90
+• 3er-Kombi: Sieg POR + Sieg MIN + Sieg GS – 39%, ab 2.67
 
-21:30 MIA@CLE: CLE 51% · O241.5 50%
-22:00 LAL@MEM: LAL 60% · U229.5 51%
-22:00 BOS@SA: SA 62% · U214.5 53%
-23:00 PHX@UTAH: PHX 60% · O221.5 52%
-00:00 ORL@DET: DET 62% · O206.5 52%
-00:00 ATL@NY: NY 63% · U218.5 57%
-00:00 DEN@TOR: DEN 57% · O223.5 51%
-00:00 NO@POR: POR 78% · U228.5 50%
+00:00 ORL@DET: DET 61% · O206.5 52%
+00:00 ATL@NY: NY 66% · U217.5 55%
+00:00 DEN@TOR: DEN 57% · O224.5 51%
+00:00 NO@POR: POR 82% · U228.5 54%
 02:30 LAC@GS: GS 60% · O215.5 53%
-03:00 MIN@SAC: MIN 78% · U219.5 52%
+03:00 MIN@SAC: MIN 78% · U220.5 53%

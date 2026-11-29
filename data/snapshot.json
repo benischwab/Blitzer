@@ -1,67 +1,4 @@
 {
-"401910054": {
-"matchup": "MIA @ CLE",
-"home": "CLE",
-"away": "MIA",
-"out": [
-"Evan Mobley",
-"Nae'Qwan Tomlin"
-],
-"dtd": [],
-"spread": -1.5,
-"total": 241.5,
-"p_home": 0.5075
-},
-"401910051": {
-"matchup": "LAL @ MEM",
-"home": "MEM",
-"away": "LAL",
-"out": [
-"Cameron Boozer",
-"GG Jackson",
-"Jerami Grant",
-"Richie Saunders",
-"Scotty Pippen Jr.",
-"Zach Edey"
-],
-"dtd": [
-"Isaiah Stewart"
-],
-"spread": 4.5,
-"total": 229.5,
-"p_home": 0.3956
-},
-"401910052": {
-"matchup": "BOS @ SA",
-"home": "SA",
-"away": "BOS",
-"out": [
-"Jayden Quaintance",
-"Mitchell Robinson",
-"Tobias Harris"
-],
-"dtd": [],
-"spread": -3.5,
-"total": 214.5,
-"p_home": 0.6156
-},
-"401910053": {
-"matchup": "PHX @ UTAH",
-"home": "UTAH",
-"away": "PHX",
-"out": [
-"Jaren Jackson Jr.",
-"Lauri Markkanen",
-"Mark Williams"
-],
-"dtd": [
-"Mo Bamba",
-"Svi Mykhailiuk"
-],
-"spread": 4.5,
-"total": 221.5,
-"p_home": 0.398
-},
 "401910055": {
 "matchup": "ORL @ DET",
 "home": "DET",
@@ -78,12 +15,10 @@
 "Paolo Banchero",
 "Taurean Prince"
 ],
-"dtd": [
-"Anthony Black"
-],
-"spread": -4.5,
+"dtd": [],
+"spread": -3.5,
 "total": 206.5,
-"p_home": 0.6228
+"p_home": 0.6062
 },
 "401910056": {
 "matchup": "ATL @ NY",
@@ -95,17 +30,13 @@
 "CJ McCollum",
 "Henri Veesaar",
 "Jock Landale",
-"Jordan Clarkson",
-"Miles McBride",
-"Mouhamed Gueye",
-"OG Anunoby"
+"Josh Hart",
+"Mouhamed Gueye"
 ],
-"dtd": [
-"Josh Hart"
-],
+"dtd": [],
 "spread": -5.5,
-"total": 218.5,
-"p_home": 0.6339
+"total": 217.5,
+"p_home": 0.6584
 },
 "401910057": {
 "matchup": "DEN @ TOR",
@@ -115,14 +46,10 @@
 "Kawhi Leonard",
 "RJ Barrett"
 ],
-"dtd": [
-"Collin Murray-Boyles",
-"Immanuel Quickley",
-"Ja'Kobe Walter"
-],
+"dtd": [],
 "spread": 2.5,
-"total": 223.5,
-"p_home": 0.4288
+"total": 224.5,
+"p_home": 0.4343
 },
 "401910058": {
 "matchup": "NO @ POR",
@@ -133,17 +60,18 @@
 "Chris Youngblood",
 "Damian Lillard",
 "Dejounte Murray",
-"Ja Morant",
+"Robert Williams III",
 "Shaedon Sharpe",
 "Vit Krejci",
-"Yang Hansen"
+"Yang Hansen",
+"Zion Williamson"
 ],
 "dtd": [
 "Julian Reese"
 ],
-"spread": -10.5,
+"spread": -12.5,
 "total": 228.5,
-"p_home": 0.783
+"p_home": 0.8243
 },
 "401910059": {
 "matchup": "LAC @ GS",
@@ -155,15 +83,15 @@
 "Jordan Miller",
 "Kristaps Porzingis",
 "Moses Moody",
-"Stephen Curry"
-],
-"dtd": [
-"Gui Santos",
+"Stephen Curry",
 "Yanic Konan Niederhauser"
 ],
-"spread": -2.5,
+"dtd": [
+"Gui Santos"
+],
+"spread": -3.5,
 "total": 215.5,
-"p_home": 0.5957
+"p_home": 0.6021
 },
 "401910060": {
 "matchup": "MIN @ SAC",
@@ -183,11 +111,9 @@
 "Rudy Gobert"
 ],
 "spread": 9.5,
-"total": 219.5,
+"total": 220.5,
 "p_home": 0.2235
 },
-"_tips": [
-"Under 218.5 (ATL @ NY)"
-],
+"_tips": [],
 "_game_day": "2026-11-29"
 }

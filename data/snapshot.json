@@ -1,21 +1,4 @@
 {
-"401910047": {
-"matchup": "BKN @ CHA",
-"home": "CHA",
-"away": "BKN",
-"out": [
-"Dennis Schroder",
-"Kon Knueppel",
-"Moritz Wagner",
-"Nolan Traore"
-],
-"dtd": [
-"Michael Ajayi"
-],
-"spread": -6.5,
-"total": 212.5,
-"p_home": 0.6947
-},
 "401910048": {
 "matchup": "IND @ CHI",
 "home": "CHI",
@@ -24,19 +7,15 @@
 "Ben Sheppard",
 "Caleb Wilson",
 "Johnny Furphy",
+"Josh Giddey",
 "Norman Powell",
 "Quenton Jackson",
-"T.J. McConnell",
 "Tyrese Haliburton"
 ],
-"dtd": [
-"Jalen Smith",
-"Josh Giddey",
-"Noa Essengue"
-],
-"spread": 1.5,
+"dtd": [],
+"spread": 2.5,
 "total": 231.5,
-"p_home": 0.5013
+"p_home": 0.4616
 },
 "401910049": {
 "matchup": "OKC @ MIL",

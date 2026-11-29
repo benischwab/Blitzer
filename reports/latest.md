@@ -1,13 +1,10 @@
 # NBA-Tipps für die Nacht 28.11.–29.11.2026
 
-Stand: Sa 28.11. 23:49 Uhr · 4 Spiele · Datenbasis: 281 Saisonspiele · Heimvorteil 1.8 Pkt · Liga-Schnitt 112.7 Pkt/Team
+Stand: So 29.11. 01:07 Uhr · 3 Spiele · Datenbasis: 281 Saisonspiele · Heimvorteil 1.8 Pkt · Liga-Schnitt 112.7 Pkt/Team
 
 ## Änderungen seit dem letzten Bericht
-- BKN @ CHA: Grayson Allen wieder dabei / nicht mehr out
-- IND @ CHI: Johnny Furphy fällt NEU aus
-- OKC @ MIL: Total 224.5 → 222.5
-- Neue Tipps: Under 222.5 (OKC @ MIL); OKC -12.5 (OKC @ MIL)
-- Gestrichen: Under 224.5 (OKC @ MIL); OKC -13.5 (OKC @ MIL)
+- IND @ CHI: Josh Giddey fällt NEU aus
+- IND @ CHI: T.J. McConnell wieder dabei / nicht mehr out
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -17,8 +14,8 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 
 | Tipp | Spiel | Chance | DK-Quote | EV (DK) | Mindestquote |
 |---|---|---|---|---|---|
-| Under 222.5 | OKC @ MIL | 58% | 1.93 | +12.6% | **1.77** |
-| OKC -12.5 | OKC @ MIL | 56% | 1.88 | +5.7% | **1.83** |
+| Under 222.5 | OKC @ MIL | 58% | 1.91 | +11.1% | **1.77** |
+| OKC -12.5 | OKC @ MIL | 56% | 1.85 | +4.4% | **1.83** |
 | HOU -13.5 | PHI @ HOU | 56% | 1.91 | +6.0% | **1.86** |
 
 **Sichere 2er-Kombi**
@@ -31,8 +28,8 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 - Shai Gilgeous-Alexander (OKC, OKC @ MIL): über 36.5 P+R+A — 75% · lohnt ab Quote **1.37**
 - Andrew Nembhard (IND, IND @ CHI): über 20.5 P+R+A — 80% · lohnt ab Quote **1.28**
 - Tyrese Maxey (PHI, PHI @ HOU): über 25.5 P+R+A — 79% · lohnt ab Quote **1.30**
-- Julius Randle (BKN, BKN @ CHA): über 25.5 P+R+A — 79% · lohnt ab Quote **1.31**
 - Kevin Durant (HOU, PHI @ HOU): über 24.5 P+R+A — 78% · lohnt ab Quote **1.33**
+- Amen Thompson (HOU, PHI @ HOU): über 21.5 P+R+A — 77% · lohnt ab Quote **1.34**
 
 _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. Lieber 2er als 4er+, und nur, wenn die Sporttip-Gesamtquote über der Mindestquote liegt._
 
@@ -41,9 +38,9 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 - OKC @ MIL: Under 222.5 — Modell-Total 209.7 (73%)
 - OKC @ MIL: Handicap OKC -12.5 — Modell 68%
 - PHI @ HOU: Handicap HOU -13.5 — Modell 66%
-- IND @ CHI: Handicap CHI +1.5 — Modell 60%
 - PHI @ HOU: Under 220.5 — Modell-Total 215.8 (59%)
-- IND @ CHI: Sieg CHI — Modell 56% vs. Markt 48%
+- PHI @ HOU: Sieg HOU — Modell 91% vs. Markt 83%
+- IND @ CHI: Under 231.5 — Modell-Total 227.3 (58%)
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 117/174 richtig (67%), Brier 0.205
@@ -76,36 +73,14 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 
 ## Spiele
 
-### BKN @ CHA — So 00:00 Uhr
-**Sieg:** CHA 69% (faire Quote 1.44) · BKN 31% (3.28) — Markt CHA 70%
-**Prognose:** CHA 109.6 – BKN 103.1 (Diff. CHA +6.6, Total 212.7)
-**Handicap** CHA -6.5: CHA deckt 50% · BKN +6.5 deckt 50%
-**Over/Under 212.5:** Over 50% (1.98) · Under 50% (2.02)
-**Total-Faustregel:** Over lohnt bis 208.5 · Under lohnt ab 216.5 (≥57%)
-**Form (letzte 5):** CHA NNNNN (-6.8) · BKN NNNSN (-15.0)
-_CHA out: Dennis Schroder, Kon Knueppel · CHA fraglich: Michael Ajayi* · BKN spielt Back-to-Back · BKN out: Moritz Wagner*, Nolan Traore_ (* = Meldung der letzten 24 h)
-> 📰 Hornets take on the Nets on 6-game slide
-> 📰 Raptors beat Nets in final NBA Cup group-stage game for both teams
-
-| Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
-|---|---|---|---|---|---|---|
-| Brandon Miller (CHA) | 31 | 21.9 (17.5 / 22.5) | 4.2 | 2.8 | 3.4 | 28.7 |
-| Naz Reid (CHA) | 33 | 19.0 (16.5 / 19.5) | 8.2 | 2.5 | 2.6 | 29.7 |
-| Grayson Allen (CHA) | 27 | 15.6 (11.5 / 15.5) | 3.2 | 3.5 | 3.5 | 22.2 |
-| Coby White (CHA) | 22 | 14.7 (11.5 / 15.5) | 2.8 | 4.2 | 1.5 | 21.6 |
-| Julius Randle (BKN) | 33 | 22.2 (19.5 / 23.5) | 5.8 | 4.4 | 1.5 | 32.5 |
-| Michael Porter Jr. (BKN) | 33 | 17.3 (14.5 / 18.5) | 6.5 | 1.8 | 2.6 | 25.7 |
-| Mikel Brown Jr. (BKN) | 24 | 12.9 (10.5 / 13.5) | 2.0 | 3.3 | 2.2 | 18.3 |
-| Egor Demin (BKN) | 23 | 11.0 (7.5 / 11.5) | 2.3 | 2.8 | 1.6 | 16.1 |
-
 ### IND @ CHI — So 02:00 Uhr
-**Sieg:** CHI 50% (faire Quote 1.99) · IND 50% (2.01) — Markt CHI 48%
-**Prognose:** CHI 115.3 – IND 115.7 (Diff. IND +0.4, Total 231.0)
-**Handicap** CHI +1.5: CHI deckt 53% · IND -1.5 deckt 47%
-**Over/Under 231.5:** Over 49% (2.04) · Under 51% (1.96)
-**Total-Faustregel:** Over lohnt bis 227.5 · Under lohnt ab 234.5 (≥57%)
+**Sieg:** CHI 46% (faire Quote 2.17) · IND 54% (1.86) — Markt CHI 45%
+**Prognose:** CHI 114.2 – IND 116.0 (Diff. IND +1.8, Total 230.3)
+**Handicap** CHI +2.5: CHI deckt 52% · IND -2.5 deckt 48%
+**Over/Under 231.5:** Over 47% (2.11) · Under 53% (1.90)
+**Total-Faustregel:** Over lohnt bis 226.5 · Under lohnt ab 234.5 (≥57%)
 **Form (letzte 5):** CHI SNNSS (+7.2) · IND NNNSN (-10.0)
-_CHI out: Norman Powell*, Caleb Wilson · CHI fraglich: Josh Giddey*, Noa Essengue, Jalen Smith · IND spielt Back-to-Back · IND out: Johnny Furphy*, Quenton Jackson*, T.J. McConnell*, Tyrese Haliburton*, Ben Sheppard_ (* = Meldung der letzten 24 h)
+_CHI out: Josh Giddey*, Norman Powell*, Caleb Wilson · IND spielt Back-to-Back · IND out: Johnny Furphy*, Quenton Jackson*, Tyrese Haliburton*, Ben Sheppard_ (* = Meldung der letzten 24 h)
 > 📰 Indiana plays Chicago, looks to end road skid
 > 📰 LeBron James and 76ers breeze past Pacers 111-87, advance to NBA Cup knockout round
 
@@ -113,8 +88,8 @@ _CHI out: Norman Powell*, Caleb Wilson · CHI fraglich: Josh Giddey*, Noa Esseng
 |---|---|---|---|---|---|---|
 | Matas Buzelis (CHI) | 29 | 16.9 (14.5 / 17.5) | 5.0 | 1.6 | 2.4 | 23.5 |
 | Jalen Smith (CHI) | 26 | 15.0 (12.5 / 15.5) | 7.3 | 2.4 | 2.3 | 24.7 |
-| Josh Giddey (CHI) | 29 | 11.0 (7.5 / 11.5) | 7.1 | 9.7 | 1.0 | 27.9 |
 | Nic Claxton (CHI) | 23 | 9.2 (6.5 / 9.5) | 4.6 | 1.1 | 0.0 | 14.9 |
+| Isaac Okoro (CHI) | 27 | 9.2 (7.5 / 9.5) | 3.1 | 1.9 | 1.4 | 14.2 |
 | Pascal Siakam (IND) | 32 | 23.1 (20.5 / 24.5) | 5.5 | 3.4 | 1.8 | 31.9 |
 | Andrew Nembhard (IND) | 32 | 16.4 (14.5 / 17.5) | 2.5 | 7.1 | 2.4 | 26.0 |
 | Kelly Oubre Jr. (IND) | 24 | 14.0 (11.5 / 14.5) | 3.7 | 0.9 | 1.4 | 18.4 |
@@ -127,7 +102,7 @@ _CHI out: Norman Powell*, Caleb Wilson · CHI fraglich: Josh Giddey*, Noa Esseng
 **Over/Under 222.5:** Over 42% (2.39) · Under 58% (1.72)
 **Total-Faustregel:** Over lohnt bis 214.5 · Under lohnt ab 222.5 (≥57%)
 **Form (letzte 5):** MIL NNSNN (-6.0) · OKC NSNNN (-4.2)
-_MIL spielt Back-to-Back · MIL out: Kasparas Jakucionis*, Jaime Jaquez Jr.*, Tyler Herro*, Kyle Kuzma* · OKC out: Jaylin Williams*, Nikola Topic*, Aday Mara*, Jalen Williams, Thomas Sorber, Cason Wallace, Chet Holmgren_ (* = Meldung der letzten 24 h)
+_MIL spielt Back-to-Back · MIL out: Kasparas Jakucionis*, Jaime Jaquez Jr.*, Tyler Herro*, Kyle Kuzma* · OKC out: Jaylin Williams*, Nikola Topic, Aday Mara, Jalen Williams, Thomas Sorber, Cason Wallace, Chet Holmgren_ (* = Meldung der letzten 24 h)
 > 📰 Milwaukee hosts Oklahoma City on home slide
 > 📰 Isaiah Joe scores 22 points, Pistons' reserves power NBA Cup win over Bucks
 
@@ -148,7 +123,7 @@ _MIL spielt Back-to-Back · MIL out: Kasparas Jakucionis*, Jaime Jaquez Jr.*, Ty
 **Over/Under 220.5:** Over 47% (2.13) · Under 53% (1.89)
 **Total-Faustregel:** Over lohnt bis 215.5 · Under lohnt ab 222.5 (≥57%)
 **Form (letzte 5):** HOU NSNSS (+2.4) · PHI SSNSS (+4.4)
-_HOU out: Steven Adams* · PHI spielt Back-to-Back · PHI out: Dean Wade*, Dominick Barlow*, Joel Embiid*, LeBron James*, Jaylen Brown*, Ariel Hukporti · PHI fraglich: Kentavious Caldwell-Pope*_ (* = Meldung der letzten 24 h)
+_HOU out: Steven Adams* · PHI spielt Back-to-Back · PHI out: Dean Wade*, Dominick Barlow*, Joel Embiid*, LeBron James*, Jaylen Brown, Ariel Hukporti · PHI fraglich: Kentavious Caldwell-Pope*_ (* = Meldung der letzten 24 h)
 > 📰 2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates
 > 📰 Philadelphia takes road win streak into matchup with Houston
 

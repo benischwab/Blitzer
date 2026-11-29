@@ -2290,6 +2290,136 @@
 "p_cover": 0.5552,
 "line_total": 220.5,
 "p_over": 0.4697
+},
+"401910054": {
+"p_home": 0.4913,
+"margin": -1.23,
+"total": 240.88,
+"matchup": "MIA @ CLE",
+"home": "CLE",
+"away": "MIA",
+"day": "2026-11-29",
+"home_spread": 1.5,
+"p_cover": 0.5084,
+"line_total": 240.5,
+"p_over": 0.5082
+},
+"401910051": {
+"p_home": 0.3956,
+"margin": -3.3,
+"total": 229.56,
+"matchup": "LAL @ MEM",
+"home": "MEM",
+"away": "LAL",
+"day": "2026-11-29",
+"home_spread": 4.5,
+"p_cover": 0.5367,
+"line_total": 230.5,
+"p_over": 0.4798
+},
+"401910052": {
+"p_home": 0.6345,
+"margin": 4.6,
+"total": 213.19,
+"matchup": "BOS @ SA",
+"home": "SA",
+"away": "BOS",
+"day": "2026-11-29",
+"home_spread": -4.5,
+"p_cover": 0.5031,
+"line_total": 214.5,
+"p_over": 0.4718
+},
+"401910053": {
+"p_home": 0.3842,
+"margin": -3.72,
+"total": 221.68,
+"matchup": "PHX @ UTAH",
+"home": "UTAH",
+"away": "PHX",
+"day": "2026-11-29",
+"home_spread": 4.5,
+"p_cover": 0.5239,
+"line_total": 220.5,
+"p_over": 0.5254
+},
+"401910055": {
+"p_home": 0.632,
+"margin": 4.5,
+"total": 206.84,
+"matchup": "ORL @ DET",
+"home": "DET",
+"away": "ORL",
+"day": "2026-11-29",
+"home_spread": -4.5,
+"p_cover": 0.4999,
+"line_total": 205.5,
+"p_over": 0.5289
+},
+"401910056": {
+"p_home": 0.647,
+"margin": 5.06,
+"total": 214.67,
+"matchup": "ATL @ NY",
+"home": "NY",
+"away": "ATL",
+"day": "2026-11-29",
+"home_spread": -5.5,
+"p_cover": 0.4865,
+"line_total": 217.5,
+"p_over": 0.4393
+},
+"401910057": {
+"p_home": 0.4288,
+"margin": -2.48,
+"total": 224.07,
+"matchup": "DEN @ TOR",
+"home": "TOR",
+"away": "DEN",
+"day": "2026-11-29",
+"home_spread": 2.5,
+"p_cover": 0.5006,
+"line_total": 223.5,
+"p_over": 0.5122
+},
+"401910058": {
+"p_home": 0.7864,
+"margin": 10.79,
+"total": 228.44,
+"matchup": "NO @ POR",
+"home": "POR",
+"away": "NO",
+"day": "2026-11-29",
+"home_spread": -10.5,
+"p_cover": 0.5088,
+"line_total": 228.5,
+"p_over": 0.4987
+},
+"401910059": {
+"p_home": 0.6022,
+"margin": 4.11,
+"total": 216.86,
+"matchup": "LAC @ GS",
+"home": "GS",
+"away": "LAC",
+"day": "2026-11-29",
+"home_spread": -3.5,
+"p_cover": 0.5186,
+"line_total": 215.5,
+"p_over": 0.5293
+},
+"401910060": {
+"p_home": 0.2485,
+"margin": -8.91,
+"total": 219.99,
+"matchup": "MIN @ SAC",
+"home": "SAC",
+"away": "MIN",
+"day": "2026-11-29",
+"home_spread": 8.5,
+"p_cover": 0.4873,
+"line_total": 220.5,
+"p_over": 0.489
 }
 },
 "singles": {
@@ -2947,6 +3077,18 @@
 "dk": 1.9090909090909092,
 "label": "HOU -13.5"
 }
+],
+"2026-11-29": [
+{
+"game_id": "401910056",
+"matchup": "ATL @ NY",
+"market": "total",
+"side": "under",
+"line": 217.5,
+"p": 0.5607,
+"dk": 1.9345794392523366,
+"label": "Under 217.5"
+}
 ]
 },
 "combos": {
@@ -3063,6 +3205,7 @@
 "2026-11-24": [],
 "2026-11-25": [],
 "2026-11-27": [],
-"2026-11-28": []
+"2026-11-28": [],
+"2026-11-29": []
 }
 }

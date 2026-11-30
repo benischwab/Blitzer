@@ -1,23 +1,24 @@
 ÄNDERUNGEN:
-• WSH @ CHA: Reece Beekman wieder dabei / nicht mehr out
-• DEN @ DET: Spencer Jones fällt NEU aus
-• LAL @ HOU: Isaiah Crawford fällt NEU aus
-• LAL @ HOU: Steven Adams wieder dabei / nicht mehr out
-• BOS @ DAL: Paul George fällt NEU aus
-• BOS @ DAL: Sieg DAL 46% → 51%
-• SA @ MIL: Dylan Harper fällt NEU aus
-• SA @ MIL: Kasparas Jakucionis fällt NEU aus
+• DEN @ DET: Aaron Gordon fällt NEU aus
+• DEN @ DET: Christian Braun fällt NEU aus
+• DEN @ DET: DeMar DeRozan fällt NEU aus
+• DEN @ DET: Jamal Murray fällt NEU aus
+• DEN @ DET: Handicap DET -2.5 → -4.5
+• DEN @ DET: Sieg DET 54% → 67%
+• BOS @ DAL: Caleb Martin fällt NEU aus
+• NO @ SAC: Herbert Jones fällt NEU aus
 
 TIPPS (ab Mindestquote):
-• Under 227.5 (SA @ MIL) 60% – ab 1.71
-• Under 218.5 (BOS @ DAL) 56% – ab 1.85
-• 2er-Kombi: Under 227.5 + Sieg OKC – 44%, ab 2.34
-• 3er-Kombi: Under 227.5 + Sieg HOU + Sieg OKC – 29%, ab 3.53
+• Sieg DET (DEN @ DET) 67% – ab 1.53
+• Under 228.5 (SA @ MIL) 61% – ab 1.70
+• Under 218.5 (DEN @ DET) 60% – ab 1.72
+• 2er-Kombi: Under 228.5 + Sieg OKC – 44%, ab 2.32
+• 3er-Kombi: Under 228.5 + Sieg DET + Sieg OKC – 30%, ab 3.44
 
 01:00 WSH@CHA: CHA 56% · O213.5 52%
-01:00 DEN@DET: DET 54% · U219.5 52%
+01:00 DEN@DET: DET 67% · U218.5 60%
 01:30 OKC@BKN: OKC 73% · U225.5 51%
-01:30 LAL@HOU: HOU 66% · O222.5 53%
-02:00 BOS@DAL: DAL 51% · U218.5 56%
-02:00 SA@MIL: SA 73% · U227.5 60%
-04:00 NO@SAC: NO 55% · O228.5 51%
+01:30 LAL@HOU: HOU 66% · O221.5 54%
+02:00 BOS@DAL: BOS 52% · U218.5 57%
+02:00 SA@MIL: SA 73% · U228.5 61%
+04:00 NO@SAC: NO 51% · U230.5 55%

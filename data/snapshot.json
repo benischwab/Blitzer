@@ -22,24 +22,24 @@
 "home": "DET",
 "away": "DEN",
 "out": [
+"Aaron Gordon",
 "Cade Cunningham",
+"Christian Braun",
+"DeMar DeRozan",
 "Duncan Robinson",
 "Ebuka Okorie",
 "Jalen Duren",
+"Jamal Murray",
 "Spencer Jones",
 "Taurean Prince"
 ],
 "dtd": [
-"Aaron Gordon",
-"Christian Braun",
-"DeMar DeRozan",
-"Jamal Murray",
 "Kevin Huerter",
 "Paul Reed"
 ],
-"spread": -2.5,
-"total": 219.5,
-"p_home": 0.5374
+"spread": -4.5,
+"total": 218.5,
+"p_home": 0.6741
 },
 "401910063": {
 "matchup": "OKC @ BKN",
@@ -57,7 +57,7 @@
 "Thomas Sorber"
 ],
 "dtd": [],
-"spread": 8.5,
+"spread": 9.5,
 "total": 225.5,
 "p_home": 0.2688
 },
@@ -69,15 +69,16 @@
 "Isaiah Crawford"
 ],
 "dtd": [],
-"spread": -6.5,
-"total": 222.5,
-"p_home": 0.6632
+"spread": -5.5,
+"total": 221.5,
+"p_home": 0.6551
 },
 "401910065": {
 "matchup": "BOS @ DAL",
 "home": "DAL",
 "away": "BOS",
 "out": [
+"Caleb Martin",
 "Dereck Lively II",
 "Mitchell Robinson",
 "Paul George",
@@ -85,13 +86,10 @@
 "Tarik Biberovic",
 "Tobi Lawal"
 ],
-"dtd": [
-"Caleb Martin",
-"Daniel Gafford"
-],
-"spread": 1.5,
+"dtd": [],
+"spread": 2.5,
 "total": 218.5,
-"p_home": 0.5098
+"p_home": 0.4795
 },
 "401910066": {
 "matchup": "SA @ MIL",
@@ -109,9 +107,9 @@
 "Jaime Jaquez Jr.",
 "Keldon Johnson"
 ],
-"spread": 8.5,
-"total": 227.5,
-"p_home": 0.2723
+"spread": 7.5,
+"total": 228.5,
+"p_home": 0.2687
 },
 "401910067": {
 "matchup": "NO @ SAC",
@@ -120,19 +118,25 @@
 "out": [
 "Ben Simmons",
 "Bennedict Mathurin",
-"Dejounte Murray"
+"Dejounte Murray",
+"Herbert Jones",
+"Maxime Raynaud",
+"Trey Murphy III",
+"Yves Missi",
+"Zach LaVine"
 ],
 "dtd": [
-"Julian Reese",
-"Zach LaVine",
-"Zion Williamson"
+"Julian Reese"
 ],
-"spread": 2.5,
-"total": 228.5,
-"p_home": 0.4538
+"spread": 1.5,
+"total": 230.5,
+"p_home": 0.4861
 },
 "_tips": [
-"Under 227.5 (SA @ MIL)",
+"Sieg DET (DEN @ DET)",
+"Under 228.5 (SA @ MIL)",
+"Under 218.5 (DEN @ DET)",
+"DET -4.5 (DEN @ DET)",
 "Under 218.5 (BOS @ DAL)"
 ],
 "_game_day": "2026-11-30"

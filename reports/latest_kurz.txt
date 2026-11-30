@@ -1,11 +1,9 @@
-Sieger 5/10 richtig · Ø-Fehler Total 10 Pkt · O/U 5/10
-❌ MIA 124–119 CLE (Prog. CLE 51%)
-✅ LAL 103–95 MEM (Prog. LAL 60%)
-✅ BOS 105–126 SA (Prog. SA 62%)
-❌ PHX 105–112 UTAH (Prog. PHX 60%)
-❌ ORL 108–101 DET (Prog. DET 61%)
-❌ ATL 132–108 NY (Prog. NY 66%)
-❌ DEN 105–118 TOR (Prog. DEN 57%)
-✅ NO 109–112 POR (Prog. POR 82%)
-✅ LAC 103–105 GS (Prog. GS 60%)
-✅ MIN 116–98 SAC (Prog. MIN 78%)
+• 2er-Kombi: Sieg SA + Sieg HOU – 57%, ab 1.81
+
+01:00 WSH@CHA: CHA 56% · O213.5 52%
+01:00 DEN@DET: DET 52% · U220.5 52%
+01:30 OKC@BKN: OKC 73% · U225.5 51%
+01:30 LAL@HOU: HOU 68% · O221.5 54%
+02:00 BOS@DAL: BOS 54% · U219.5 54%
+02:00 SA@MIL: SA 84% · U228.5 54%
+04:00 NO@SAC: NO 55% · O227.5 51%

@@ -2420,6 +2420,97 @@
 "p_cover": 0.4684,
 "line_total": 220.5,
 "p_over": 0.4691
+},
+"401910061": {
+"p_home": 0.5571,
+"margin": 2.39,
+"total": 214.45,
+"matchup": "WSH @ CHA",
+"home": "CHA",
+"away": "WSH",
+"day": "2026-11-30",
+"home_spread": -3.5,
+"p_cover": 0.4659,
+"line_total": 213.5,
+"p_over": 0.5206
+},
+"401910062": {
+"p_home": 0.5195,
+"margin": 1.63,
+"total": 219.44,
+"matchup": "DEN @ DET",
+"home": "DET",
+"away": "DEN",
+"day": "2026-11-30",
+"home_spread": -2.5,
+"p_cover": 0.4735,
+"line_total": 220.5,
+"p_over": 0.4772
+},
+"401910063": {
+"p_home": 0.2687,
+"margin": -8.36,
+"total": 225.12,
+"matchup": "OKC @ BKN",
+"home": "BKN",
+"away": "OKC",
+"day": "2026-11-30",
+"home_spread": 8.5,
+"p_cover": 0.5044,
+"line_total": 225.5,
+"p_over": 0.4919
+},
+"401910064": {
+"p_home": 0.6799,
+"margin": 7.25,
+"total": 223.16,
+"matchup": "LAL @ HOU",
+"home": "HOU",
+"away": "LAL",
+"day": "2026-11-30",
+"home_spread": -7.5,
+"p_cover": 0.4924,
+"line_total": 221.5,
+"p_over": 0.5357
+},
+"401910065": {
+"p_home": 0.459,
+"margin": -1.63,
+"total": 217.53,
+"matchup": "BOS @ DAL",
+"home": "DAL",
+"away": "BOS",
+"day": "2026-11-30",
+"home_spread": 2.5,
+"p_cover": 0.5268,
+"line_total": 219.5,
+"p_over": 0.4576
+},
+"401910066": {
+"p_home": 0.1617,
+"margin": -13.63,
+"total": 226.57,
+"matchup": "SA @ MIL",
+"home": "MIL",
+"away": "SA",
+"day": "2026-11-30",
+"home_spread": 13.5,
+"p_cover": 0.496,
+"line_total": 228.5,
+"p_over": 0.4585
+},
+"401910067": {
+"p_home": 0.4538,
+"margin": -1.81,
+"total": 228.03,
+"matchup": "NO @ SAC",
+"home": "SAC",
+"away": "NO",
+"day": "2026-11-30",
+"home_spread": 2.5,
+"p_cover": 0.5211,
+"line_total": 227.5,
+"p_over": 0.5115
 }
 },
 "singles": {
@@ -3078,7 +3169,8 @@
 "label": "HOU -13.5"
 }
 ],
-"2026-11-29": []
+"2026-11-29": [],
+"2026-11-30": []
 },
 "combos": {
 "2026-11-04": [],
@@ -3195,6 +3287,7 @@
 "2026-11-25": [],
 "2026-11-27": [],
 "2026-11-28": [],
-"2026-11-29": []
+"2026-11-29": [],
+"2026-11-30": []
 }
 }

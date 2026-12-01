@@ -1,23 +1,24 @@
 ÄNDERUNGEN:
-• IND @ CLE: Norchad Omier fällt NEU aus
-• ATL @ MIA: Handicap MIA -1.5 → -4.5
-• ATL @ MIA: Total 233.5 → 235.5
-• ATL @ MIA: Sieg MIA 53% → 59%
-• NY @ CHI: Jordan Clarkson fällt NEU aus
-• NY @ CHI: Josh Hart fällt NEU aus
-• TOR @ HOU: Fred VanVleet fällt NEU aus
-• TOR @ HOU: Isaiah Crawford fällt NEU aus
+• IND @ CLE: James Harden fällt NEU aus
+• IND @ CLE: Tyrese Haliburton wieder dabei / nicht mehr out
+• IND @ CLE: Handicap CLE -3.5 → -1.5
+• IND @ CLE: Total 238.5 → 234.5
+• IND @ CLE: Sieg CLE 60% → 52%
+• NY @ CHI: Leonard Miller fällt NEU aus
+• Neue Tipps: MEM +3.5 (MEM @ PHI); Under 234.5 (IND @ CLE)
+• Gestrichen: MEM +4.5 (MEM @ PHI)
 
 TIPPS (ab Mindestquote):
-• MEM +4.5 (MEM @ PHI) 56% – ab 1.82
+• MEM +3.5 (MEM @ PHI) 56% – ab 1.85
+• Under 234.5 (IND @ CLE) 55% – ab 1.86
 • 2er-Kombi: Sieg NY + Sieg PHX – 48%, ab 2.13
-• 3er-Kombi: Sieg NY + Sieg PHX + Sieg HOU – 32%, ab 3.18
+• 3er-Kombi: Sieg NY + Sieg PHX + Sieg HOU – 32%, ab 3.21
 
-01:00 IND@CLE: CLE 59% · U238.5 55%
-01:00 MEM@PHI: PHI 56% · U225.5 53%
-01:30 ATL@MIA: MIA 59% · U235.5 51%
-02:00 NY@CHI: NY 71% · U221.5 51%
-02:30 TOR@HOU: HOU 67% · O214.5 52%
+01:00 IND@CLE: CLE 52% · U234.5 55%
+01:00 MEM@PHI: PHI 55% · U225.5 53%
+01:30 ATL@MIA: MIA 57% · U235.5 51%
+02:00 NY@CHI: NY 71% · O220.5 50%
+02:30 TOR@HOU: HOU 66% · O214.5 52%
 03:00 LAC@PHX: PHX 68% · O222.5 53%
-04:00 UTAH@GS: GS 64% · U216.5 51%
-05:00 MIN@POR: POR 53% · U216.5 52%
+04:00 UTAH@GS: GS 65% · U216.5 51%
+05:00 MIN@POR: POR 52% · U216.5 52%

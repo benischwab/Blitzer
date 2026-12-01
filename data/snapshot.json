@@ -6,17 +6,15 @@
 "out": [
 "Ben Sheppard",
 "Evan Mobley",
+"James Harden",
 "Johnny Furphy",
 "Nae'Qwan Tomlin",
-"Norchad Omier",
-"Tyrese Haliburton"
+"Norchad Omier"
 ],
-"dtd": [
-"T.J. McConnell"
-],
-"spread": -3.5,
-"total": 238.5,
-"p_home": 0.595
+"dtd": [],
+"spread": -1.5,
+"total": 234.5,
+"p_home": 0.5169
 },
 "401910069": {
 "matchup": "MEM @ PHI",
@@ -33,13 +31,10 @@
 "Scotty Pippen Jr.",
 "Zach Edey"
 ],
-"dtd": [
-"Dominick Barlow",
-"Isaiah Stewart"
-],
-"spread": -4.5,
+"dtd": [],
+"spread": -3.5,
 "total": 225.5,
-"p_home": 0.5603
+"p_home": 0.5549
 },
 "401910070": {
 "matchup": "ATL @ MIA",
@@ -52,14 +47,10 @@
 "Jock Landale",
 "Mouhamed Gueye"
 ],
-"dtd": [
-"Giannis Antetokounmpo",
-"Nickeil Alexander-Walker",
-"Pelle Larsson"
-],
-"spread": -4.5,
+"dtd": [],
+"spread": -3.5,
 "total": 235.5,
-"p_home": 0.5928
+"p_home": 0.5695
 },
 "401910071": {
 "matchup": "NY @ CHI",
@@ -70,13 +61,12 @@
 "Caleb Wilson",
 "Jordan Clarkson",
 "Josh Hart",
+"Leonard Miller",
 "Norman Powell"
 ],
-"dtd": [
-"Leonard Miller"
-],
+"dtd": [],
 "spread": 8.5,
-"total": 221.5,
+"total": 220.5,
 "p_home": 0.2867
 },
 "401910072": {
@@ -92,9 +82,9 @@
 "dtd": [
 "Allen Graves"
 ],
-"spread": -6.5,
+"spread": -5.5,
 "total": 214.5,
-"p_home": 0.6696
+"p_home": 0.6622
 },
 "401910073": {
 "matchup": "LAC @ PHX",
@@ -109,7 +99,7 @@
 "dtd": [],
 "spread": -6.5,
 "total": 222.5,
-"p_home": 0.6785
+"p_home": 0.6784
 },
 "401910075": {
 "matchup": "UTAH @ GS",
@@ -131,7 +121,7 @@
 ],
 "spread": -4.5,
 "total": 216.5,
-"p_home": 0.6421
+"p_home": 0.6471
 },
 "401910074": {
 "matchup": "MIN @ POR",
@@ -154,10 +144,11 @@
 ],
 "spread": -2.5,
 "total": 216.5,
-"p_home": 0.5326
+"p_home": 0.5241
 },
 "_tips": [
-"MEM +4.5 (MEM @ PHI)"
+"MEM +3.5 (MEM @ PHI)",
+"Under 234.5 (IND @ CLE)"
 ],
 "_game_day": "2026-12-01"
 }

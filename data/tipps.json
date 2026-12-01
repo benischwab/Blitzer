@@ -2505,72 +2505,72 @@
 "p_over": 0.4481
 },
 "401910068": {
-"p_home": 0.595,
-"margin": 3.78,
-"total": 236.22,
+"p_home": 0.5169,
+"margin": 1.02,
+"total": 232.06,
 "matchup": "IND @ CLE",
 "home": "CLE",
 "away": "IND",
 "day": "2026-12-01",
-"home_spread": -3.5,
-"p_cover": 0.5087,
-"line_total": 238.5,
-"p_over": 0.451
+"home_spread": -1.5,
+"p_cover": 0.4854,
+"line_total": 234.5,
+"p_over": 0.4476
 },
 "401910069": {
-"p_home": 0.5603,
-"margin": 2.39,
+"p_home": 0.5549,
+"margin": 1.69,
 "total": 224.34,
 "matchup": "MEM @ PHI",
 "home": "PHI",
 "away": "MEM",
 "day": "2026-12-01",
-"home_spread": -4.5,
-"p_cover": 0.4354,
+"home_spread": -3.5,
+"p_cover": 0.4446,
 "line_total": 225.5,
 "p_over": 0.475
 },
 "401910070": {
-"p_home": 0.5928,
-"margin": 3.86,
+"p_home": 0.5695,
+"margin": 3.16,
 "total": 235.16,
 "matchup": "ATL @ MIA",
 "home": "MIA",
 "away": "ATL",
 "day": "2026-12-01",
-"home_spread": -4.5,
-"p_cover": 0.4805,
+"home_spread": -3.5,
+"p_cover": 0.4897,
 "line_total": 235.5,
-"p_over": 0.4927
+"p_over": 0.4926
 },
 "401910071": {
 "p_home": 0.2867,
 "margin": -7.81,
-"total": 221.26,
+"total": 220.56,
 "matchup": "NY @ CHI",
 "home": "CHI",
 "away": "NY",
 "day": "2026-12-01",
 "home_spread": 8.5,
 "p_cover": 0.5213,
-"line_total": 221.5,
-"p_over": 0.4948
+"line_total": 220.5,
+"p_over": 0.5012
 },
 "401910072": {
-"p_home": 0.6696,
-"margin": 6.51,
+"p_home": 0.6622,
+"margin": 5.81,
 "total": 215.65,
 "matchup": "TOR @ HOU",
 "home": "HOU",
 "away": "TOR",
 "day": "2026-12-01",
-"home_spread": -6.5,
-"p_cover": 0.5004,
+"home_spread": -5.5,
+"p_cover": 0.5096,
 "line_total": 214.5,
 "p_over": 0.5248
 },
 "401910073": {
-"p_home": 0.6785,
+"p_home": 0.6784,
 "margin": 6.38,
 "total": 223.81,
 "matchup": "LAC @ PHX",
@@ -2578,12 +2578,12 @@
 "away": "LAC",
 "day": "2026-12-01",
 "home_spread": -6.5,
-"p_cover": 0.4963,
+"p_cover": 0.4962,
 "line_total": 222.5,
 "p_over": 0.5283
 },
 "401910075": {
-"p_home": 0.6421,
+"p_home": 0.6471,
 "margin": 5.25,
 "total": 216.26,
 "matchup": "UTAH @ GS",
@@ -2596,7 +2596,7 @@
 "p_over": 0.4948
 },
 "401910074": {
-"p_home": 0.5326,
+"p_home": 0.5241,
 "margin": 1.32,
 "total": 215.67,
 "matchup": "MIN @ POR",
@@ -3304,10 +3304,20 @@
 "matchup": "MEM @ PHI",
 "market": "spread",
 "side": "MEM",
-"line": 4.5,
-"p": 0.5646,
-"dk": 1.8620689655172413,
-"label": "MEM +4.5"
+"line": 3.5,
+"p": 0.5554,
+"dk": 1.9433962264150944,
+"label": "MEM +3.5"
+},
+{
+"game_id": "401910068",
+"matchup": "IND @ CLE",
+"market": "total",
+"side": "under",
+"line": 234.5,
+"p": 0.5524,
+"dk": 1.925925925925926,
+"label": "Under 234.5"
 }
 ]
 },

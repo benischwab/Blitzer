@@ -2503,6 +2503,110 @@
 "p_cover": 0.5236,
 "line_total": 230.5,
 "p_over": 0.4481
+},
+"401910068": {
+"p_home": 0.595,
+"margin": 3.78,
+"total": 236.22,
+"matchup": "IND @ CLE",
+"home": "CLE",
+"away": "IND",
+"day": "2026-12-01",
+"home_spread": -3.5,
+"p_cover": 0.5087,
+"line_total": 238.5,
+"p_over": 0.451
+},
+"401910069": {
+"p_home": 0.5603,
+"margin": 1.69,
+"total": 224.34,
+"matchup": "MEM @ PHI",
+"home": "PHI",
+"away": "MEM",
+"day": "2026-12-01",
+"home_spread": -3.5,
+"p_cover": 0.4445,
+"line_total": 225.5,
+"p_over": 0.475
+},
+"401910070": {
+"p_home": 0.5341,
+"margin": 1.76,
+"total": 233.76,
+"matchup": "ATL @ MIA",
+"home": "MIA",
+"away": "ATL",
+"day": "2026-12-01",
+"home_spread": -1.5,
+"p_cover": 0.5081,
+"line_total": 233.5,
+"p_over": 0.5057
+},
+"401910071": {
+"p_home": 0.278,
+"margin": -8.16,
+"total": 221.61,
+"matchup": "NY @ CHI",
+"home": "CHI",
+"away": "NY",
+"day": "2026-12-01",
+"home_spread": 8.5,
+"p_cover": 0.5105,
+"line_total": 221.5,
+"p_over": 0.5023
+},
+"401910072": {
+"p_home": 0.6817,
+"margin": 6.63,
+"total": 216.47,
+"matchup": "TOR @ HOU",
+"home": "HOU",
+"away": "TOR",
+"day": "2026-12-01",
+"home_spread": -5.5,
+"p_cover": 0.5347,
+"line_total": 214.5,
+"p_over": 0.5424
+},
+"401910073": {
+"p_home": 0.679,
+"margin": 6.38,
+"total": 223.12,
+"matchup": "LAC @ PHX",
+"home": "PHX",
+"away": "LAC",
+"day": "2026-12-01",
+"home_spread": -6.5,
+"p_cover": 0.4963,
+"line_total": 221.5,
+"p_over": 0.5348
+},
+"401910075": {
+"p_home": 0.6421,
+"margin": 5.25,
+"total": 215.56,
+"matchup": "UTAH @ GS",
+"home": "GS",
+"away": "UTAH",
+"day": "2026-12-01",
+"home_spread": -4.5,
+"p_cover": 0.5231,
+"line_total": 215.5,
+"p_over": 0.5012
+},
+"401910074": {
+"p_home": 0.5264,
+"margin": 1.62,
+"total": 215.27,
+"matchup": "MIN @ POR",
+"home": "POR",
+"away": "MIN",
+"day": "2026-12-01",
+"home_spread": -2.5,
+"p_cover": 0.4731,
+"line_total": 215.5,
+"p_over": 0.495
 }
 },
 "singles": {
@@ -3193,6 +3297,18 @@
 "dk": 1.9523809523809523,
 "label": "Under 230.5"
 }
+],
+"2026-12-01": [
+{
+"game_id": "401910069",
+"matchup": "MEM @ PHI",
+"market": "spread",
+"side": "MEM",
+"line": 3.5,
+"p": 0.5555,
+"dk": 1.9803921568627452,
+"label": "MEM +3.5"
+}
 ]
 },
 "combos": {
@@ -3374,6 +3490,7 @@
 "p": 0.2988,
 "dk": 3.752
 }
-]
+],
+"2026-12-01": []
 }
 }

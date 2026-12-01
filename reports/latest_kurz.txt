@@ -1,9 +1,13 @@
-Sieger 5/7 richtig · Ø-Fehler Total 13 Pkt · O/U 2/5
-❌ WSH 103–115 CHA (Prog. WSH 51%)
-✅ DEN 99–112 DET (Prog. DET 74%)
-✅ OKC 109–101 BKN (Prog. OKC 73%)
-✅ LAL 105–110 HOU (Prog. HOU 66%)
-✅ BOS 125–101 DAL (Prog. BOS 52%)
-❌ SA 125–132 MIL (Prog. SA 75%)
-✅ NO 113–105 SAC (Prog. NO 51%)
-Tipps: 1/5 · -3.05 Fr.
+TIPPS (ab Mindestquote):
+• MEM +3.5 (MEM @ PHI) 56% – ab 1.85
+• 2er-Kombi: Sieg NY + Sieg HOU – 49%, ab 2.09
+• 3er-Kombi: Sieg NY + Sieg HOU + Sieg PHX – 33%, ab 3.08
+
+01:00 IND@CLE: CLE 59% · U238.5 55%
+01:00 MEM@PHI: PHI 56% · U225.5 52%
+01:30 ATL@MIA: MIA 53% · O233.5 51%
+02:00 NY@CHI: NY 72% · O221.5 50%
+02:30 TOR@HOU: HOU 68% · O214.5 54%
+03:00 LAC@PHX: PHX 68% · O221.5 53%
+04:00 UTAH@GS: GS 64% · O215.5 50%
+05:00 MIN@POR: POR 53% · U215.5 50%

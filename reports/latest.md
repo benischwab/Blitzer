@@ -1,23 +1,16 @@
 # NBA-Tipps für die Nacht 30.11.–01.12.2026
 
-Stand: Di 01.12. 00:17 Uhr · 7 Spiele · Datenbasis: 296 Saisonspiele · Heimvorteil 1.7 Pkt · Liga-Schnitt 112.6 Pkt/Team
+Stand: Di 01.12. 01:16 Uhr · 7 Spiele · Datenbasis: 296 Saisonspiele · Heimvorteil 1.7 Pkt · Liga-Schnitt 112.6 Pkt/Team
 
 ## Änderungen seit dem letzten Bericht
-- DEN @ DET: Aaron Gordon fällt NEU aus
-- DEN @ DET: Christian Braun fällt NEU aus
-- DEN @ DET: DeMar DeRozan fällt NEU aus
-- DEN @ DET: Jamal Murray fällt NEU aus
-- DEN @ DET: Handicap DET -2.5 → -4.5
-- DEN @ DET: Sieg DET 54% → 67%
-- BOS @ DAL: Caleb Martin fällt NEU aus
-- NO @ SAC: Herbert Jones fällt NEU aus
-- NO @ SAC: Maxime Raynaud fällt NEU aus
-- NO @ SAC: Trey Murphy III fällt NEU aus
-- NO @ SAC: Yves Missi fällt NEU aus
-- NO @ SAC: Zach LaVine fällt NEU aus
-- NO @ SAC: Total 228.5 → 230.5
-- Neue Tipps: Sieg DET (DEN @ DET); Under 228.5 (SA @ MIL); Under 218.5 (DEN @ DET); DET -4.5 (DEN @ DET)
-- Gestrichen: Under 227.5 (SA @ MIL)
+- WSH @ CHA: Sieg CHA 56% → 49%
+- DEN @ DET: Kevin Huerter fällt NEU aus
+- DEN @ DET: Paul Reed fällt NEU aus
+- DEN @ DET: Duncan Robinson wieder dabei / nicht mehr out
+- DEN @ DET: Sieg DET 67% → 74%
+- SA @ MIL: Jaime Jaquez Jr. fällt NEU aus
+- Neue Tipps: Under 230.5 (NO @ SAC)
+- Gestrichen: Sieg DET (DEN @ DET); Under 218.5 (DEN @ DET); DET -4.5 (DEN @ DET)
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -27,22 +20,20 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 
 | Tipp | Spiel | Chance | DK-Quote | EV (DK) | Mindestquote |
 |---|---|---|---|---|---|
-| Sieg DET | DEN @ DET | 67% | 1.58 | +6.4% | **1.53** |
-| Under 228.5 | SA @ MIL | 61% | 1.89 | +15.0% | **1.70** |
-| Under 218.5 | DEN @ DET | 60% | 1.88 | +12.5% | **1.72** |
-| DET -4.5 | DEN @ DET | 58% | 1.93 | +12.3% | **1.77** |
+| Under 228.5 | SA @ MIL | 62% | 1.94 | +21.3% | **1.65** |
 | Under 218.5 | BOS @ DAL | 57% | 1.91 | +8.2% | **1.82** |
+| Under 230.5 | NO @ SAC | 55% | 1.95 | +7.8% | **1.87** |
 
 **Sichere 2er-Kombi**
-- Under 228.5 (SA @ MIL) — 61%, DK 1.89
+- Under 228.5 (SA @ MIL) — 62%, DK 1.94
 - Sieg OKC (OKC @ BKN) — 73%, DK 1.30
-- **Trefferchance 44%** · DK-Quote 2.46 (+9.1%) · **lohnt ab Sporttip-Gesamtquote 2.32** · _profitabel zur DK-Quote_
+- **Trefferchance 46%** · DK-Quote 2.52 (+15.0%) · **lohnt ab Sporttip-Gesamtquote 2.26** · _profitabel zur DK-Quote_
 
 **3er-Kombi (höhere Quote)**
-- Under 228.5 (SA @ MIL) — 61%, DK 1.89
-- Sieg DET (DEN @ DET) — 67%, DK 1.58
+- Under 228.5 (SA @ MIL) — 62%, DK 1.94
+- Sieg HOU (LAL @ HOU) — 66%, DK 1.49
 - Sieg OKC (OKC @ BKN) — 73%, DK 1.30
-- **Trefferchance 30%** · DK-Quote 3.88 (+16.0%) · **lohnt ab Sporttip-Gesamtquote 3.44** · _profitabel zur DK-Quote_
+- **Trefferchance 30%** · DK-Quote 3.75 (+12.1%) · **lohnt ab Sporttip-Gesamtquote 3.45** · _profitabel zur DK-Quote_
 
 **Sichere Spieler-Linien** (konstanteste Spieler, Chance ≈ 75 %)
 - Zion Williamson (NO, NO @ SAC): über 26.5 P+R+A — 78% · lohnt ab Quote **1.32**
@@ -55,12 +46,12 @@ _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. L
 
 ## Auffälligkeiten (eigenes Modell ≠ Buchmacher)
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
-- SA @ MIL: Under 228.5 — Modell-Total 211.7 (79%)
-- DEN @ DET: Under 218.5 — Modell-Total 203.0 (77%)
-- DEN @ DET: Handicap DET -4.5 — Modell 73%
-- DEN @ DET: Sieg DET — Modell 83% vs. Markt 61%
+- SA @ MIL: Under 228.5 — Modell-Total 209.0 (82%)
 - BOS @ DAL: Under 218.5 — Modell-Total 208.2 (69%)
 - NO @ SAC: Under 230.5 — Modell-Total 222.5 (65%)
+- BOS @ DAL: Handicap DAL +2.5 — Modell 62%
+- LAL @ HOU: Over 221.5 — Modell-Total 227.0 (60%)
+- BOS @ DAL: Sieg DAL — Modell 55% vs. Markt 45%
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 124/189 richtig (66%), Brier 0.210
@@ -88,11 +79,9 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 ## Spiele
 
 ### WSH @ CHA — Di 01:00 Uhr
-**Sieg:** CHA 56% (faire Quote 1.78) · WSH 44% (2.29) — Markt CHA 59%
-**Prognose:** CHA 108.4 – WSH 106.0 (Diff. CHA +2.4, Total 214.5)
-**Handicap** CHA -3.5: CHA deckt 47% · WSH +3.5 deckt 53%
-**Over/Under 213.5:** Over 52% (1.92) · Under 48% (2.09)
-**Total-Faustregel:** Over lohnt bis 210.5 · Under lohnt ab 218.5 (≥57%)
+**Sieg:** CHA 49% (faire Quote 2.02) · WSH 51% (1.98)
+**Prognose:** CHA 108.2 – WSH 108.5 (Diff. WSH +0.2, Total 216.7)
+**Total-Faustregel:** Over lohnt bis 212.5 · Under lohnt ab 220.5 (≥57%)
 **Form (letzte 5):** CHA NNNNN (-5.6) · WSH SSSNN (-2.4)
 _CHA out: Dennis Schroder, Kon Knueppel · WSH out: Tristan Vukcevic, Justin Champagnie, Jamir Watkins · WSH fraglich: Felix Okpara_
 > 📰 Sources: Wizards pres. called players soft week before Keefe's firing
@@ -109,13 +98,11 @@ _CHA out: Dennis Schroder, Kon Knueppel · WSH out: Tristan Vukcevic, Justin Cha
 | Trae Young (WSH) | 34 | 16.0 (12.5 / 16.5) | 2.4 | 8.7 | 2.3 | 27.2 |
 
 ### DEN @ DET — Di 01:00 Uhr
-**Sieg:** DET 67% (faire Quote 1.48) · DEN 33% (3.07) — Markt DET 61%
-**Prognose:** DET 110.5 – DEN 103.3 (Diff. DET +7.2, Total 213.9)
-**Handicap** DET -4.5: DET deckt 58% · DEN +4.5 deckt 42%
-**Over/Under 218.5:** Over 40% (2.49) · Under 60% (1.67)
-**Total-Faustregel:** Over lohnt bis 210.5 · Under lohnt ab 217.5 (≥57%)
+**Sieg:** DET 74% (faire Quote 1.35) · DEN 26% (3.89)
+**Prognose:** DET 104.2 – DEN 94.7 (Diff. DET +9.5, Total 198.9)
+**Total-Faustregel:** Over lohnt bis 194.5 · Under lohnt ab 203.5 (≥57%)
 **Form (letzte 5):** DET NNSSN (+2.6) · DEN SSNSN (-0.8)
-_DET spielt Back-to-Back · DET out: Duncan Robinson*, Jalen Duren*, Cade Cunningham*, Ebuka Okorie, Taurean Prince · DET fraglich: Paul Reed*, Kevin Huerter* · DEN spielt Back-to-Back · DEN out: DeMar DeRozan*, Aaron Gordon*, Christian Braun*, Jamal Murray*, Spencer Jones*_ (* = Meldung der letzten 24 h)
+_DET spielt Back-to-Back · DET out: Paul Reed*, Kevin Huerter*, Jalen Duren*, Cade Cunningham*, Ebuka Okorie, Taurean Prince · DEN spielt Back-to-Back · DEN out: DeMar DeRozan*, Aaron Gordon*, Christian Braun*, Jamal Murray*, Spencer Jones*_ (* = Meldung der letzten 24 h)
 > 📰 The seven biggest surprises, trends of the 2026-27 NBA season
 > 📰 Thompson and the Pistons take on Jokic and the Nuggets
 
@@ -123,8 +110,8 @@ _DET spielt Back-to-Back · DET out: Duncan Robinson*, Jalen Duren*, Cade Cunnin
 |---|---|---|---|---|---|---|
 | Isaiah Joe (DET) | 23 | 15.7 (12.5 / 16.5) | 1.9 | 1.8 | 3.0 | 19.3 |
 | Daniss Jenkins (DET) | 33 | 14.3 (11.5 / 14.5) | 3.8 | 4.7 | 2.1 | 22.7 |
-| Paul Reed (DET) | 26 | 12.2 (10.5 / 12.5) | 6.9 | 2.1 | 0.4 | 21.2 |
 | Ausar Thompson (DET) | 31 | 11.4 (9.5 / 12.5) | 8.3 | 5.6 | 0.0 | 25.4 |
+| John Collins (DET) | 25 | 11.1 (8.5 / 11.5) | 5.4 | 0.7 | 1.5 | 17.2 |
 | Nikola Jokic (DEN) | 37 | 23.5 (20.5 / 24.5) | 10.7 | 8.9 | 1.3 | 43.0 |
 | Cameron Johnson (DEN) | 30 | 12.7 (10.5 / 13.5) | 3.3 | 2.7 | 2.1 | 18.8 |
 
@@ -135,7 +122,7 @@ _DET spielt Back-to-Back · DET out: Duncan Robinson*, Jalen Duren*, Cade Cunnin
 **Over/Under 225.5:** Over 49% (2.03) · Under 51% (1.97)
 **Total-Faustregel:** Over lohnt bis 221.5 · Under lohnt ab 228.5 (≥57%)
 **Form (letzte 5):** BKN NNSNS (-8.6) · OKC SNNNN (-4.8)
-_BKN out: Moritz Wagner, Nolan Traore · OKC out: Jaylin Williams, Aday Mara, Nikola Topic, Jalen Williams, Thomas Sorber, Cason Wallace, Chet Holmgren_
+_BKN out: Moritz Wagner*, Nolan Traore · OKC out: Jaylin Williams, Aday Mara, Nikola Topic, Jalen Williams, Thomas Sorber, Cason Wallace, Chet Holmgren_ (* = Meldung der letzten 24 h)
 > 📰 The seven biggest surprises, trends of the 2026-27 NBA season
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
@@ -194,22 +181,22 @@ _DAL out: Caleb Martin*, Tobi Lawal, Dereck Lively II, Sergio de Larrea, Tarik B
 | Neemias Queta (BOS) | 25 | 11.2 (8.5 / 11.5) | 8.6 | 2.1 | 0.2 | 21.8 |
 
 ### SA @ MIL — Di 02:00 Uhr
-**Sieg:** MIL 27% (faire Quote 3.72) · SA 73% (1.37) — Markt MIL 25%
-**Prognose:** MIL 108.1 – SA 115.4 (Diff. SA +7.3, Total 223.5)
-**Handicap** MIL +7.5: MIL deckt 51% · SA -7.5 deckt 49%
-**Over/Under 228.5:** Over 39% (2.55) · Under 61% (1.65)
-**Total-Faustregel:** Over lohnt bis 219.5 · Under lohnt ab 227.5 (≥57%)
+**Sieg:** MIL 25% (faire Quote 3.94) · SA 75% (1.34) — Markt MIL 25%
+**Prognose:** MIL 107.3 – SA 115.4 (Diff. SA +8.1, Total 222.7)
+**Handicap** MIL +7.5: MIL deckt 48% · SA -7.5 deckt 52%
+**Over/Under 228.5:** Over 38% (2.66) · Under 62% (1.60)
+**Total-Faustregel:** Over lohnt bis 218.5 · Under lohnt ab 226.5 (≥57%)
 **Form (letzte 5):** MIL NSNNS (-2.4) · SA SSNSS (+11.6)
-_MIL out: Kasparas Jakucionis*, Myles Turner* · MIL fraglich: Jaime Jaquez Jr.* · SA spielt Back-to-Back · SA out: Dylan Harper*, Victor Wembanyama*, Tobias Harris, Jayden Quaintance · SA fraglich: Keldon Johnson*_ (* = Meldung der letzten 24 h)
+_MIL out: Jaime Jaquez Jr.*, Kasparas Jakucionis*, Myles Turner* · SA spielt Back-to-Back · SA out: Dylan Harper*, Victor Wembanyama*, Tobias Harris, Jayden Quaintance_ (* = Meldung der letzten 24 h)
 > 📰 Bucks center Myles Turner out 6 weeks with sprained MCL in right knee
 > 📰 The seven biggest surprises, trends of the 2026-27 NBA season
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
 | Tyler Herro (MIL) | 32 | 21.8 (17.5 / 22.5) | 4.2 | 4.7 | 2.7 | 30.9 |
-| Jaime Jaquez Jr. (MIL) | 28 | 13.0 (9.5 / 13.5) | 4.8 | 2.9 | 1.5 | 20.7 |
 | Brayden Burries (MIL) | 26 | 12.9 (9.5 / 13.5) | 6.0 | 2.9 | 1.2 | 21.8 |
 | Kyle Kuzma (MIL) | 29 | 12.7 (9.5 / 13.5) | 4.5 | 2.2 | 1.9 | 19.4 |
+| Ryan Rollins (MIL) | 25 | 10.8 (7.5 / 10.5) | 4.4 | 4.0 | 1.7 | 19.2 |
 | Stephon Castle (SA) | 31 | 19.2 (16.5 / 19.5) | 5.0 | 7.5 | 2.7 | 31.7 |
 | Julian Champagnie (SA) | 28 | 12.0 (9.5 / 12.5) | 5.0 | 1.6 | 2.7 | 18.6 |
 | Devin Vassell (SA) | 31 | 11.7 (9.5 / 12.5) | 3.9 | 2.6 | 1.8 | 18.2 |

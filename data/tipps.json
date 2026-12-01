@@ -2422,30 +2422,22 @@
 "p_over": 0.4691
 },
 "401910061": {
-"p_home": 0.5632,
-"margin": 2.39,
-"total": 214.46,
+"p_home": 0.4943,
+"margin": -0.21,
+"total": 216.7,
 "matchup": "WSH @ CHA",
 "home": "CHA",
 "away": "WSH",
-"day": "2026-11-30",
-"home_spread": -3.5,
-"p_cover": 0.4659,
-"line_total": 213.5,
-"p_over": 0.5207
+"day": "2026-11-30"
 },
 "401910062": {
-"p_home": 0.6741,
-"margin": 7.23,
-"total": 213.85,
+"p_home": 0.7432,
+"margin": 9.47,
+"total": 198.89,
 "matchup": "DEN @ DET",
 "home": "DET",
 "away": "DEN",
-"day": "2026-11-30",
-"home_spread": -4.5,
-"p_cover": 0.583,
-"line_total": 218.5,
-"p_over": 0.4008
+"day": "2026-11-30"
 },
 "401910063": {
 "p_home": 0.2688,
@@ -2487,17 +2479,17 @@
 "p_over": 0.4335
 },
 "401910066": {
-"p_home": 0.2687,
-"margin": -7.27,
-"total": 223.46,
+"p_home": 0.254,
+"margin": -8.07,
+"total": 222.66,
 "matchup": "SA @ MIL",
 "home": "MIL",
 "away": "SA",
 "day": "2026-11-30",
 "home_spread": 7.5,
-"p_cover": 0.507,
+"p_cover": 0.4825,
 "line_total": 228.5,
-"p_over": 0.3926
+"p_over": 0.3761
 },
 "401910067": {
 "p_home": 0.4861,
@@ -3172,44 +3164,14 @@
 "2026-11-29": [],
 "2026-11-30": [
 {
-"game_id": "401910062",
-"matchup": "DEN @ DET",
-"market": "ml",
-"side": "DET",
-"line": null,
-"p": 0.6741,
-"dk": 1.5780346820809248,
-"label": "Sieg DET"
-},
-{
 "game_id": "401910066",
 "matchup": "SA @ MIL",
 "market": "total",
 "side": "under",
 "line": 228.5,
-"p": 0.6074,
-"dk": 1.8928571428571428,
+"p": 0.6239,
+"dk": 1.9433962264150944,
 "label": "Under 228.5"
-},
-{
-"game_id": "401910062",
-"matchup": "DEN @ DET",
-"market": "total",
-"side": "under",
-"line": 218.5,
-"p": 0.5992,
-"dk": 1.8771929824561404,
-"label": "Under 218.5"
-},
-{
-"game_id": "401910062",
-"matchup": "DEN @ DET",
-"market": "spread",
-"side": "DET",
-"line": -4.5,
-"p": 0.583,
-"dk": 1.925925925925926,
-"label": "DET -4.5"
 },
 {
 "game_id": "401910065",
@@ -3220,6 +3182,16 @@
 "p": 0.5665,
 "dk": 1.9090909090909092,
 "label": "Under 218.5"
+},
+{
+"game_id": "401910067",
+"matchup": "NO @ SAC",
+"market": "total",
+"side": "under",
+"line": 230.5,
+"p": 0.5519,
+"dk": 1.9523809523809523,
+"label": "Under 230.5"
 }
 ]
 },
@@ -3348,8 +3320,8 @@
 "market": "total",
 "side": "under",
 "line": 228.5,
-"p": 0.6074,
-"dk": 1.8928571428571428,
+"p": 0.6239,
+"dk": 1.9433962264150944,
 "label": "Under 228.5"
 },
 {
@@ -3363,8 +3335,8 @@
 "label": "Sieg OKC"
 }
 ],
-"p": 0.4441,
-"dk": 2.456
+"p": 0.4562,
+"dk": 2.522
 },
 {
 "legs": [
@@ -3374,19 +3346,19 @@
 "market": "total",
 "side": "under",
 "line": 228.5,
-"p": 0.6074,
-"dk": 1.8928571428571428,
+"p": 0.6239,
+"dk": 1.9433962264150944,
 "label": "Under 228.5"
 },
 {
-"game_id": "401910062",
-"matchup": "DEN @ DET",
+"game_id": "401910064",
+"matchup": "LAL @ HOU",
 "market": "ml",
-"side": "DET",
+"side": "HOU",
 "line": null,
-"p": 0.6741,
-"dk": 1.5780346820809248,
-"label": "Sieg DET"
+"p": 0.6551,
+"dk": 1.4878048780487805,
+"label": "Sieg HOU"
 },
 {
 "game_id": "401910063",
@@ -3399,8 +3371,8 @@
 "label": "Sieg OKC"
 }
 ],
-"p": 0.2994,
-"dk": 3.876
+"p": 0.2988,
+"dk": 3.752
 }
 ]
 }

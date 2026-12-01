@@ -13,9 +13,9 @@
 "dtd": [
 "Felix Okpara"
 ],
-"spread": -3.5,
-"total": 213.5,
-"p_home": 0.5632
+"spread": null,
+"total": null,
+"p_home": 0.4943
 },
 "401910062": {
 "matchup": "DEN @ DET",
@@ -26,20 +26,18 @@
 "Cade Cunningham",
 "Christian Braun",
 "DeMar DeRozan",
-"Duncan Robinson",
 "Ebuka Okorie",
 "Jalen Duren",
 "Jamal Murray",
+"Kevin Huerter",
+"Paul Reed",
 "Spencer Jones",
 "Taurean Prince"
 ],
-"dtd": [
-"Kevin Huerter",
-"Paul Reed"
-],
-"spread": -4.5,
-"total": 218.5,
-"p_home": 0.6741
+"dtd": [],
+"spread": null,
+"total": null,
+"p_home": 0.7432
 },
 "401910063": {
 "matchup": "OKC @ BKN",
@@ -97,19 +95,17 @@
 "away": "SA",
 "out": [
 "Dylan Harper",
+"Jaime Jaquez Jr.",
 "Jayden Quaintance",
 "Kasparas Jakucionis",
 "Myles Turner",
 "Tobias Harris",
 "Victor Wembanyama"
 ],
-"dtd": [
-"Jaime Jaquez Jr.",
-"Keldon Johnson"
-],
+"dtd": [],
 "spread": 7.5,
 "total": 228.5,
-"p_home": 0.2687
+"p_home": 0.254
 },
 "401910067": {
 "matchup": "NO @ SAC",
@@ -133,11 +129,9 @@
 "p_home": 0.4861
 },
 "_tips": [
-"Sieg DET (DEN @ DET)",
 "Under 228.5 (SA @ MIL)",
-"Under 218.5 (DEN @ DET)",
-"DET -4.5 (DEN @ DET)",
-"Under 218.5 (BOS @ DAL)"
+"Under 218.5 (BOS @ DAL)",
+"Under 230.5 (NO @ SAC)"
 ],
 "_game_day": "2026-11-30"
 }

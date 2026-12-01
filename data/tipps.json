@@ -2519,94 +2519,94 @@
 },
 "401910069": {
 "p_home": 0.5603,
-"margin": 1.69,
+"margin": 2.39,
 "total": 224.34,
 "matchup": "MEM @ PHI",
 "home": "PHI",
 "away": "MEM",
 "day": "2026-12-01",
-"home_spread": -3.5,
-"p_cover": 0.4445,
+"home_spread": -4.5,
+"p_cover": 0.4354,
 "line_total": 225.5,
 "p_over": 0.475
 },
 "401910070": {
-"p_home": 0.5341,
-"margin": 1.76,
-"total": 233.76,
+"p_home": 0.5928,
+"margin": 3.86,
+"total": 235.16,
 "matchup": "ATL @ MIA",
 "home": "MIA",
 "away": "ATL",
 "day": "2026-12-01",
-"home_spread": -1.5,
-"p_cover": 0.5081,
-"line_total": 233.5,
-"p_over": 0.5057
+"home_spread": -4.5,
+"p_cover": 0.4805,
+"line_total": 235.5,
+"p_over": 0.4927
 },
 "401910071": {
-"p_home": 0.278,
-"margin": -8.16,
-"total": 221.61,
+"p_home": 0.2867,
+"margin": -7.81,
+"total": 221.26,
 "matchup": "NY @ CHI",
 "home": "CHI",
 "away": "NY",
 "day": "2026-12-01",
 "home_spread": 8.5,
-"p_cover": 0.5105,
+"p_cover": 0.5213,
 "line_total": 221.5,
-"p_over": 0.5023
+"p_over": 0.4948
 },
 "401910072": {
-"p_home": 0.6817,
-"margin": 6.63,
-"total": 216.47,
+"p_home": 0.6696,
+"margin": 6.51,
+"total": 215.65,
 "matchup": "TOR @ HOU",
 "home": "HOU",
 "away": "TOR",
 "day": "2026-12-01",
-"home_spread": -5.5,
-"p_cover": 0.5347,
+"home_spread": -6.5,
+"p_cover": 0.5004,
 "line_total": 214.5,
-"p_over": 0.5424
+"p_over": 0.5248
 },
 "401910073": {
-"p_home": 0.679,
+"p_home": 0.6785,
 "margin": 6.38,
-"total": 223.12,
+"total": 223.81,
 "matchup": "LAC @ PHX",
 "home": "PHX",
 "away": "LAC",
 "day": "2026-12-01",
 "home_spread": -6.5,
 "p_cover": 0.4963,
-"line_total": 221.5,
-"p_over": 0.5348
+"line_total": 222.5,
+"p_over": 0.5283
 },
 "401910075": {
 "p_home": 0.6421,
 "margin": 5.25,
-"total": 215.56,
+"total": 216.26,
 "matchup": "UTAH @ GS",
 "home": "GS",
 "away": "UTAH",
 "day": "2026-12-01",
 "home_spread": -4.5,
 "p_cover": 0.5231,
-"line_total": 215.5,
-"p_over": 0.5012
+"line_total": 216.5,
+"p_over": 0.4948
 },
 "401910074": {
-"p_home": 0.5264,
-"margin": 1.62,
-"total": 215.27,
+"p_home": 0.5326,
+"margin": 1.32,
+"total": 215.67,
 "matchup": "MIN @ POR",
 "home": "POR",
 "away": "MIN",
 "day": "2026-12-01",
 "home_spread": -2.5,
-"p_cover": 0.4731,
-"line_total": 215.5,
-"p_over": 0.495
+"p_cover": 0.4638,
+"line_total": 216.5,
+"p_over": 0.482
 }
 },
 "singles": {
@@ -3304,10 +3304,10 @@
 "matchup": "MEM @ PHI",
 "market": "spread",
 "side": "MEM",
-"line": 3.5,
-"p": 0.5555,
-"dk": 1.9803921568627452,
-"label": "MEM +3.5"
+"line": 4.5,
+"p": 0.5646,
+"dk": 1.8620689655172413,
+"label": "MEM +4.5"
 }
 ]
 },

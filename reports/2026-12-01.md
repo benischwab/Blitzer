@@ -1,6 +1,20 @@
 # NBA-Tipps für die Nacht 01.12.–02.12.2026
 
-Stand: Di 01.12. 18:13 Uhr · 8 Spiele · Datenbasis: 303 Saisonspiele · Heimvorteil 1.8 Pkt · Liga-Schnitt 112.5 Pkt/Team
+Stand: Di 01.12. 22:24 Uhr · 8 Spiele · Datenbasis: 303 Saisonspiele · Heimvorteil 1.8 Pkt · Liga-Schnitt 112.5 Pkt/Team
+
+## Änderungen seit dem letzten Bericht
+- IND @ CLE: Norchad Omier fällt NEU aus
+- ATL @ MIA: Handicap MIA -1.5 → -4.5
+- ATL @ MIA: Total 233.5 → 235.5
+- ATL @ MIA: Sieg MIA 53% → 59%
+- NY @ CHI: Jordan Clarkson fällt NEU aus
+- NY @ CHI: Josh Hart fällt NEU aus
+- TOR @ HOU: Fred VanVleet fällt NEU aus
+- TOR @ HOU: Isaiah Crawford fällt NEU aus
+- LAC @ PHX: Yanic Konan Niederhauser fällt NEU aus
+- MIN @ POR: Robert Williams III fällt NEU aus
+- Neue Tipps: MEM +4.5 (MEM @ PHI)
+- Gestrichen: MEM +3.5 (MEM @ PHI)
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -10,20 +24,20 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 
 | Tipp | Spiel | Chance | DK-Quote | EV (DK) | Mindestquote |
 |---|---|---|---|---|---|
-| MEM +3.5 | MEM @ PHI | 56% | 1.98 | +10.0% | **1.85** |
-| Sieg HOU | TOR @ HOU | 68% | 1.46 | -0.4% | **1.51** | _(nur mit besserer Quote)_
+| MEM +4.5 | MEM @ PHI | 56% | 1.86 | +5.1% | **1.82** |
 | Sieg GS | UTAH @ GS | 64% | 1.54 | -1.1% | **1.60** | _(nur mit besserer Quote)_
+| Sieg CLE | IND @ CLE | 59% | 1.65 | -2.1% | **1.73** | _(nur mit besserer Quote)_
 
 **Sichere 2er-Kombi**
-- Sieg NY (NY @ CHI) — 72%, DK 1.31
-- Sieg HOU (TOR @ HOU) — 68%, DK 1.46
-- **Trefferchance 49%** · DK-Quote 1.91 (-5.9%) · **lohnt ab Sporttip-Gesamtquote 2.09** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
+- Sieg NY (NY @ CHI) — 71%, DK 1.31
+- Sieg PHX (LAC @ PHX) — 68%, DK 1.40
+- **Trefferchance 48%** · DK-Quote 1.83 (-11.2%) · **lohnt ab Sporttip-Gesamtquote 2.13** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
 
 **3er-Kombi (höhere Quote)**
-- Sieg NY (NY @ CHI) — 72%, DK 1.31
-- Sieg HOU (TOR @ HOU) — 68%, DK 1.46
+- Sieg NY (NY @ CHI) — 71%, DK 1.31
 - Sieg PHX (LAC @ PHX) — 68%, DK 1.40
-- **Trefferchance 33%** · DK-Quote 2.68 (-10.5%) · **lohnt ab Sporttip-Gesamtquote 3.08** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
+- Sieg HOU (TOR @ HOU) — 67%, DK 1.44
+- **Trefferchance 32%** · DK-Quote 2.64 (-14.5%) · **lohnt ab Sporttip-Gesamtquote 3.18** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
 
 **Sichere Spieler-Linien** (konstanteste Spieler, Chance ≈ 75 %)
 - Giannis Antetokounmpo (MIA, ATL @ MIA): über 40.5 P+R+A — 77% · lohnt ab Quote **1.34**
@@ -36,12 +50,12 @@ _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. L
 
 ## Auffälligkeiten (eigenes Modell ≠ Buchmacher)
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
+- MEM @ PHI: Handicap MEM +4.5 — Modell 69%
 - MEM @ PHI: Sieg MEM — Modell 57% vs. Markt 38%
-- MEM @ PHI: Handicap MEM +3.5 — Modell 66%
 - IND @ CLE: Under 238.5 — Modell-Total 230.9 (64%)
-- TOR @ HOU: Over 214.5 — Modell-Total 221.1 (62%)
-- TOR @ HOU: Handicap HOU -5.5 — Modell 60%
-- LAC @ PHX: Over 221.5 — Modell-Total 226.9 (60%)
+- MIN @ POR: Handicap MIN +2.5 — Modell 61%
+- MIN @ POR: Sieg MIN — Modell 54% vs. Markt 44%
+- LAC @ PHX: Over 222.5 — Modell-Total 226.9 (58%)
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 129/196 richtig (66%), Brier 0.210
@@ -80,7 +94,7 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 **Over/Under 238.5:** Over 45% (2.22) · Under 55% (1.82)
 **Total-Faustregel:** Over lohnt bis 232.5 · Under lohnt ab 239.5 (≥57%)
 **Form (letzte 5):** CLE NSNNN (-6.4) · IND NNSNN (-7.2)
-_CLE out: Nae'Qwan Tomlin*, Evan Mobley* · IND out: Tyrese Haliburton*, Johnny Furphy, Ben Sheppard · IND fraglich: T.J. McConnell*_ (* = Meldung der letzten 24 h)
+_CLE out: Norchad Omier*, Nae'Qwan Tomlin, Evan Mobley · IND out: Tyrese Haliburton*, Johnny Furphy, Ben Sheppard · IND fraglich: T.J. McConnell*_ (* = Meldung der letzten 24 h)
 > 📰 Cavs' Evan Mobley cleared, expected to return in 1-2 weeks
 > 📰 Pacers' Tyrese Haliburton (hamstring) set to return after 16-game absence
 
@@ -97,14 +111,14 @@ _CLE out: Nae'Qwan Tomlin*, Evan Mobley* · IND out: Tyrese Haliburton*, Johnny 
 
 ### MEM @ PHI — Mi 01:00 Uhr
 **Sieg:** PHI 56% (faire Quote 1.78) · MEM 44% (2.27) — Markt PHI 62%
-**Prognose:** PHI 113.0 – MEM 111.3 (Diff. PHI +1.7, Total 224.3)
-**Handicap** PHI -3.5: PHI deckt 44% · MEM +3.5 deckt 56%
-**Over/Under 225.5:** Over 48% (2.11) · Under 52% (1.90)
+**Prognose:** PHI 113.4 – MEM 111.0 (Diff. PHI +2.4, Total 224.3)
+**Handicap** PHI -4.5: PHI deckt 44% · MEM +4.5 deckt 56%
+**Over/Under 225.5:** Over 47% (2.11) · Under 53% (1.90)
 **Total-Faustregel:** Over lohnt bis 220.5 · Under lohnt ab 228.5 (≥57%)
 **Form (letzte 5):** PHI SNSSN (-4.2) · MEM NSSSN (+2.4)
 _PHI out: Dean Wade*, Jaylen Brown*, Ariel Hukporti · PHI fraglich: Dominick Barlow* · MEM out: Zach Edey*, Scotty Pippen Jr., Cameron Boozer, Jerami Grant, GG Jackson, Richie Saunders · MEM fraglich: Isaiah Stewart*_ (* = Meldung der letzten 24 h)
+> 📰 Nurse defends Embiid, rejects narrative that Sixers star is ducking Jokic
 > 📰 Five NBA blockbuster trades that shouldn't wait for February
-> 📰 The seven biggest surprises, trends of the 2026-27 NBA season
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
@@ -118,13 +132,13 @@ _PHI out: Dean Wade*, Jaylen Brown*, Ariel Hukporti · PHI fraglich: Dominick Ba
 | Jaylen Wells (MEM) | 26 | 11.6 (8.5 / 12.5) | 3.3 | 1.2 | 2.1 | 16.1 |
 
 ### ATL @ MIA — Mi 01:30 Uhr
-**Sieg:** MIA 53% (faire Quote 1.87) · ATL 47% (2.15) — Markt MIA 52%
-**Prognose:** MIA 117.8 – ATL 116.0 (Diff. MIA +1.8, Total 233.8)
-**Handicap** MIA -1.5: MIA deckt 51% · ATL +1.5 deckt 49%
-**Over/Under 233.5:** Over 51% (1.98) · Under 49% (2.02)
-**Total-Faustregel:** Over lohnt bis 229.5 · Under lohnt ab 237.5 (≥57%)
+**Sieg:** MIA 59% (faire Quote 1.69) · ATL 41% (2.46) — Markt MIA 60%
+**Prognose:** MIA 119.5 – ATL 115.6 (Diff. MIA +3.9, Total 235.2)
+**Handicap** MIA -4.5: MIA deckt 48% · ATL +4.5 deckt 52%
+**Over/Under 235.5:** Over 49% (2.03) · Under 51% (1.97)
+**Total-Faustregel:** Over lohnt bis 231.5 · Under lohnt ab 238.5 (≥57%)
 **Form (letzte 5):** MIA SSNSS (+3.6) · ATL SSSSS (+10.8)
-_MIA fraglich: Pelle Larsson*, Giannis Antetokounmpo* · ATL out: Jock Landale*, Asa Newell, CJ McCollum, Mouhamed Gueye, Henri Veesaar_ (* = Meldung der letzten 24 h)
+_MIA fraglich: Giannis Antetokounmpo*, Pelle Larsson* · ATL out: Jock Landale*, Asa Newell, CJ McCollum, Mouhamed Gueye, Henri Veesaar · ATL fraglich: Nickeil Alexander-Walker*_ (* = Meldung der letzten 24 h)
 > 📰 Five NBA blockbuster trades that shouldn't wait for February
 > 📰 Commissioner Adam Silver says Miami perfect host for 2028 All-Star Weekend
 
@@ -140,19 +154,18 @@ _MIA fraglich: Pelle Larsson*, Giannis Antetokounmpo* · ATL out: Jock Landale*,
 | Aaron Wiggins (ATL) | 25 | 14.0 (11.5 / 14.5) | 3.1 | 2.6 | 2.9 | 19.5 |
 
 ### NY @ CHI — Mi 02:00 Uhr
-**Sieg:** CHI 28% (faire Quote 3.60) · NY 72% (1.39) — Markt CHI 27%
-**Prognose:** CHI 106.7 – NY 114.9 (Diff. NY +8.2, Total 221.6)
-**Handicap** CHI +8.5: CHI deckt 51% · NY -8.5 deckt 49%
-**Over/Under 221.5:** Over 50% (1.99) · Under 50% (2.01)
+**Sieg:** CHI 29% (faire Quote 3.49) · NY 71% (1.40) — Markt CHI 27%
+**Prognose:** CHI 106.7 – NY 114.5 (Diff. NY +7.8, Total 221.3)
+**Handicap** CHI +8.5: CHI deckt 52% · NY -8.5 deckt 48%
+**Over/Under 221.5:** Over 49% (2.02) · Under 51% (1.98)
 **Total-Faustregel:** Over lohnt bis 217.5 · Under lohnt ab 225.5 (≥57%)
 **Form (letzte 5):** CHI NNSSS (+1.4) · NY SSSNN (+0.0)
-_CHI out: Norman Powell*, Caleb Wilson · CHI fraglich: Leonard Miller*, Josh Giddey* · NY out: Andre Drummond* · NY fraglich: Jordan Clarkson*, Josh Hart*_ (* = Meldung der letzten 24 h)
+_CHI out: Norman Powell, Caleb Wilson · CHI fraglich: Leonard Miller · NY out: Josh Hart*, Jordan Clarkson*, Andre Drummond*_ (* = Meldung der letzten 24 h)
 > 📰 Defending champ Knicks won't visit White House, sources say
-> 📰 New York faces Chicago, aims for 4th straight road win
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
-| Matas Buzelis (CHI) | 30 | 16.2 (13.5 / 16.5) | 5.2 | 1.5 | 2.2 | 23.0 |
+| Matas Buzelis (CHI) | 30 | 16.2 (13.5 / 16.5) | 5.2 | 1.5 | 2.2 | 23.1 |
 | Jalen Smith (CHI) | 26 | 13.3 (10.5 / 13.5) | 7.8 | 2.5 | 2.1 | 23.6 |
 | Buddy Hield (CHI) | 22 | 12.0 (8.5 / 11.5) | 3.6 | 2.8 | 2.9 | 18.5 |
 | Josh Giddey (CHI) | 29 | 10.2 (7.5 / 10.5) | 7.1 | 9.7 | 1.0 | 26.7 |
@@ -162,13 +175,13 @@ _CHI out: Norman Powell*, Caleb Wilson · CHI fraglich: Leonard Miller*, Josh Gi
 | Landry Shamet (NY) | 29 | 12.8 (10.5 / 13.5) | 2.0 | 1.7 | 2.6 | 16.3 |
 
 ### TOR @ HOU — Mi 02:30 Uhr
-**Sieg:** HOU 68% (faire Quote 1.47) · TOR 32% (3.14) — Markt HOU 66%
-**Prognose:** HOU 111.6 – TOR 104.9 (Diff. HOU +6.6, Total 216.5)
-**Handicap** HOU -5.5: HOU deckt 53% · TOR +5.5 deckt 47%
-**Over/Under 214.5:** Over 54% (1.84) · Under 46% (2.19)
-**Total-Faustregel:** Over lohnt bis 212.5 · Under lohnt ab 220.5 (≥57%)
+**Sieg:** HOU 67% (faire Quote 1.49) · TOR 33% (3.03) — Markt HOU 67%
+**Prognose:** HOU 111.1 – TOR 104.6 (Diff. HOU +6.5, Total 215.7)
+**Handicap** HOU -6.5: HOU deckt 50% · TOR +6.5 deckt 50%
+**Over/Under 214.5:** Over 52% (1.91) · Under 48% (2.10)
+**Total-Faustregel:** Over lohnt bis 211.5 · Under lohnt ab 219.5 (≥57%)
 **Form (letzte 5):** HOU NSSSS (+11.6) · TOR NSNSS (+6.2)
-_HOU spielt Back-to-Back · HOU fraglich: Fred VanVleet*, Isaiah Crawford* · TOR out: Kawhi Leonard, RJ Barrett · TOR fraglich: Allen Graves*_ (* = Meldung der letzten 24 h)
+_HOU spielt Back-to-Back · HOU out: Isaiah Crawford*, Fred VanVleet* · TOR out: Kawhi Leonard, RJ Barrett · TOR fraglich: Allen Graves*_ (* = Meldung der letzten 24 h)
 > 📰 Houston hosts Toronto following Barnes' 41-point performance
 > 📰 Sengun powers the Rockets past the Lakers 110-105 for their 4th straight win
 
@@ -185,14 +198,13 @@ _HOU spielt Back-to-Back · HOU fraglich: Fred VanVleet*, Isaiah Crawford* · TO
 
 ### LAC @ PHX — Mi 03:00 Uhr
 **Sieg:** PHX 68% (faire Quote 1.47) · LAC 32% (3.11) — Markt PHX 69%
-**Prognose:** PHX 114.7 – LAC 108.4 (Diff. PHX +6.4, Total 223.1)
+**Prognose:** PHX 115.1 – LAC 108.7 (Diff. PHX +6.4, Total 223.8)
 **Handicap** PHX -6.5: PHX deckt 50% · LAC +6.5 deckt 50%
-**Over/Under 221.5:** Over 53% (1.87) · Under 47% (2.15)
-**Total-Faustregel:** Over lohnt bis 219.5 · Under lohnt ab 226.5 (≥57%)
+**Over/Under 222.5:** Over 53% (1.89) · Under 47% (2.12)
+**Total-Faustregel:** Over lohnt bis 220.5 · Under lohnt ab 227.5 (≥57%)
 **Form (letzte 5):** PHX SSNNN (-1.8) · LAC NNNNN (-8.6)
-_PHX out: Mark Williams · LAC out: Bradley Beal, Jordan Miller · LAC fraglich: Yanic Konan Niederhauser*_ (* = Meldung der letzten 24 h)
+_PHX out: Mark Williams · LAC out: Yanic Konan Niederhauser*, Bradley Beal, Jordan Miller_ (* = Meldung der letzten 24 h)
 > 📰 Five NBA blockbuster trades that shouldn't wait for February
-> 📰 Suns face the Clippers on 3-game losing streak
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
@@ -207,13 +219,12 @@ _PHX out: Mark Williams · LAC out: Bradley Beal, Jordan Miller · LAC fraglich:
 
 ### UTAH @ GS — Mi 04:00 Uhr
 **Sieg:** GS 64% (faire Quote 1.56) · UTAH 36% (2.79) — Markt GS 62%
-**Prognose:** GS 110.4 – UTAH 105.2 (Diff. GS +5.3, Total 215.6)
+**Prognose:** GS 110.8 – UTAH 105.5 (Diff. GS +5.3, Total 216.3)
 **Handicap** GS -4.5: GS deckt 52% · UTAH +4.5 deckt 48%
-**Over/Under 215.5:** Over 50% (2.00) · Under 50% (2.00)
-**Total-Faustregel:** Over lohnt bis 211.5 · Under lohnt ab 219.5 (≥57%)
+**Over/Under 216.5:** Over 49% (2.02) · Under 51% (1.98)
+**Total-Faustregel:** Over lohnt bis 212.5 · Under lohnt ab 220.5 (≥57%)
 **Form (letzte 5):** GS NSSNS (-5.6) · UTAH NNNNS (-6.6)
-_GS out: Stephen Curry*, Kristaps Porzingis, Moses Moody, Jimmy Butler III · GS fraglich: Gui Santos*, Brandin Podziemski*, De'Anthony Melton* · UTAH out: Svi Mykhailiuk*, Lauri Markkanen, Jaren Jackson Jr._ (* = Meldung der letzten 24 h)
-> 📰 Golden State plays Utah, seeks 10th straight home win
+_GS out: Stephen Curry, Kristaps Porzingis, Moses Moody, Jimmy Butler III · GS fraglich: Gui Santos*, Brandin Podziemski*, De'Anthony Melton* · UTAH out: Svi Mykhailiuk*, Lauri Markkanen, Jaren Jackson Jr._ (* = Meldung der letzten 24 h)
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
@@ -227,13 +238,13 @@ _GS out: Stephen Curry*, Kristaps Porzingis, Moses Moody, Jimmy Butler III · GS
 | Jaxson Hayes (UTAH) | 22 | 8.8 (6.5 / 9.5) | 6.3 | 1.3 | 0.0 | 16.4 |
 
 ### MIN @ POR — Mi 05:00 Uhr
-**Sieg:** POR 53% (faire Quote 1.90) · MIN 47% (2.11) — Markt POR 54%
-**Prognose:** POR 108.4 – MIN 106.8 (Diff. POR +1.6, Total 215.3)
-**Handicap** POR -2.5: POR deckt 47% · MIN +2.5 deckt 53%
-**Over/Under 215.5:** Over 50% (2.02) · Under 50% (1.98)
+**Sieg:** POR 53% (faire Quote 1.88) · MIN 47% (2.14) — Markt POR 56%
+**Prognose:** POR 108.5 – MIN 107.2 (Diff. POR +1.3, Total 215.7)
+**Handicap** POR -2.5: POR deckt 46% · MIN +2.5 deckt 54%
+**Over/Under 216.5:** Over 48% (2.07) · Under 52% (1.93)
 **Total-Faustregel:** Over lohnt bis 211.5 · Under lohnt ab 219.5 (≥57%)
 **Form (letzte 5):** POR NSSSS (+9.2) · MIN SSSNS (+11.0)
-_POR out: Chris Youngblood*, Yang Hansen*, Damian Lillard*, Vit Krejci, Shaedon Sharpe · POR fraglich: Robert Williams III*, Deni Avdija* · MIN out: LaMelo Ball*, Jaylen Clark, Donte DiVincenzo, Anthony Edwards_ (* = Meldung der letzten 24 h)
+_POR out: Robert Williams III*, Chris Youngblood*, Yang Hansen*, Damian Lillard*, Vit Krejci, Shaedon Sharpe · POR fraglich: Deni Avdija* · MIN out: LaMelo Ball*, Jaylen Clark, Donte DiVincenzo, Anthony Edwards_ (* = Meldung der letzten 24 h)
 > 📰 Timberwolves rule LaMelo Ball (ankle) out for third straight game
 > 📰 The seven biggest surprises, trends of the 2026-27 NBA season
 
@@ -242,7 +253,7 @@ _POR out: Chris Youngblood*, Yang Hansen*, Damian Lillard*, Vit Krejci, Shaedon 
 | Deni Avdija (POR) | 32 | 22.7 (19.5 / 23.5) | 6.8 | 5.5 | 2.1 | 35.1 |
 | Jrue Holiday (POR) | 29 | 14.0 (11.5 / 14.5) | 3.9 | 4.6 | 2.4 | 22.5 |
 | Scoot Henderson (POR) | 26 | 11.7 (8.5 / 11.5) | 3.1 | 2.3 | 1.4 | 17.1 |
-| Donovan Clingan (POR) | 28 | 10.6 (8.5 / 11.5) | 11.7 | 2.3 | 1.0 | 24.5 |
+| Donovan Clingan (POR) | 28 | 10.7 (8.5 / 11.5) | 11.7 | 2.3 | 1.0 | 24.5 |
 | Ayo Dosunmu (MIN) | 33 | 20.3 (16.5 / 21.5) | 4.2 | 4.1 | 2.8 | 28.6 |
 | Jaden McDaniels (MIN) | 34 | 18.3 (14.5 / 18.5) | 6.3 | 3.6 | 1.7 | 28.3 |
 | Jonathan Kuminga (MIN) | 32 | 13.4 (11.5 / 14.5) | 5.3 | 2.5 | 1.3 | 21.3 |

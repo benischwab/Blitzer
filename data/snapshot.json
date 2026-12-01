@@ -8,6 +8,7 @@
 "Evan Mobley",
 "Johnny Furphy",
 "Nae'Qwan Tomlin",
+"Norchad Omier",
 "Tyrese Haliburton"
 ],
 "dtd": [
@@ -36,7 +37,7 @@
 "Dominick Barlow",
 "Isaiah Stewart"
 ],
-"spread": -3.5,
+"spread": -4.5,
 "total": 225.5,
 "p_home": 0.5603
 },
@@ -53,11 +54,12 @@
 ],
 "dtd": [
 "Giannis Antetokounmpo",
+"Nickeil Alexander-Walker",
 "Pelle Larsson"
 ],
-"spread": -1.5,
-"total": 233.5,
-"p_home": 0.5341
+"spread": -4.5,
+"total": 235.5,
+"p_home": 0.5928
 },
 "401910071": {
 "matchup": "NY @ CHI",
@@ -66,34 +68,33 @@
 "out": [
 "Andre Drummond",
 "Caleb Wilson",
+"Jordan Clarkson",
+"Josh Hart",
 "Norman Powell"
 ],
 "dtd": [
-"Jordan Clarkson",
-"Josh Giddey",
-"Josh Hart",
 "Leonard Miller"
 ],
 "spread": 8.5,
 "total": 221.5,
-"p_home": 0.278
+"p_home": 0.2867
 },
 "401910072": {
 "matchup": "TOR @ HOU",
 "home": "HOU",
 "away": "TOR",
 "out": [
+"Fred VanVleet",
+"Isaiah Crawford",
 "Kawhi Leonard",
 "RJ Barrett"
 ],
 "dtd": [
-"Allen Graves",
-"Fred VanVleet",
-"Isaiah Crawford"
+"Allen Graves"
 ],
-"spread": -5.5,
+"spread": -6.5,
 "total": 214.5,
-"p_home": 0.6817
+"p_home": 0.6696
 },
 "401910073": {
 "matchup": "LAC @ PHX",
@@ -102,14 +103,13 @@
 "out": [
 "Bradley Beal",
 "Jordan Miller",
-"Mark Williams"
-],
-"dtd": [
+"Mark Williams",
 "Yanic Konan Niederhauser"
 ],
+"dtd": [],
 "spread": -6.5,
-"total": 221.5,
-"p_home": 0.679
+"total": 222.5,
+"p_home": 0.6785
 },
 "401910075": {
 "matchup": "UTAH @ GS",
@@ -130,7 +130,7 @@
 "Gui Santos"
 ],
 "spread": -4.5,
-"total": 215.5,
+"total": 216.5,
 "p_home": 0.6421
 },
 "401910074": {
@@ -144,20 +144,20 @@
 "Donte DiVincenzo",
 "Jaylen Clark",
 "LaMelo Ball",
+"Robert Williams III",
 "Shaedon Sharpe",
 "Vit Krejci",
 "Yang Hansen"
 ],
 "dtd": [
-"Deni Avdija",
-"Robert Williams III"
+"Deni Avdija"
 ],
 "spread": -2.5,
-"total": 215.5,
-"p_home": 0.5264
+"total": 216.5,
+"p_home": 0.5326
 },
 "_tips": [
-"MEM +3.5 (MEM @ PHI)"
+"MEM +4.5 (MEM @ PHI)"
 ],
 "_game_day": "2026-12-01"
 }

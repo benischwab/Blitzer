@@ -16,12 +16,11 @@
 ],
 "dtd": [
 "Kevin Huerter",
-"Paul Reed",
-"Zach Edey"
+"Paul Reed"
 ],
-"spread": -6.5,
+"spread": -3.5,
 "total": 215.5,
-"p_home": 0.6346
+"p_home": 0.5737
 },
 "401910077": {
 "matchup": "DEN @ PHI",
@@ -30,15 +29,18 @@
 "out": [
 "Ariel Hukporti",
 "Dean Wade",
+"Dominick Barlow",
 "Jaylen Brown",
+"Joel Embiid",
 "Spencer Jones"
 ],
 "dtd": [
-"Christian Braun"
+"Christian Braun",
+"LeBron James"
 ],
-"spread": 6.5,
+"spread": 8.5,
 "total": 227.5,
-"p_home": 0.3621
+"p_home": 0.3021
 },
 "401910078": {
 "matchup": "CHA @ BOS",
@@ -51,7 +53,7 @@
 "dtd": [],
 "spread": -12.5,
 "total": 204.5,
-"p_home": 0.827
+"p_home": 0.8258
 },
 "401910079": {
 "matchup": "ORL @ DAL",
@@ -73,7 +75,7 @@
 ],
 "spread": -1.5,
 "total": 219.5,
-"p_home": 0.5449
+"p_home": 0.5296
 },
 "401910080": {
 "matchup": "NY @ MIL",
@@ -81,37 +83,37 @@
 "away": "NY",
 "out": [
 "Andre Drummond",
+"Jordan Clarkson",
+"Kasparas Jakucionis",
 "Myles Turner"
 ],
 "dtd": [
 "Cormac Ryan",
 "Jaime Jaquez Jr.",
-"Jordan Clarkson",
 "Josh Hart"
 ],
-"spread": 6.5,
-"total": 220.5,
-"p_home": 0.3003
+"spread": 7.5,
+"total": 222.5,
+"p_home": 0.2894
 },
 "401910081": {
 "matchup": "LAL @ NO",
 "home": "NO",
 "away": "LAL",
 "out": [
-"Dejounte Murray"
+"Bennedict Mathurin",
+"Dejounte Murray",
+"Herbert Jones"
 ],
 "dtd": [
-"Bennedict Mathurin",
-"Herbert Jones",
 "Julian Reese",
 "Malik Dia",
-"Matisse Thybulle",
 "Trey Murphy III",
 "Yves Missi"
 ],
 "spread": 8.5,
-"total": 228.5,
-"p_home": 0.262
+"total": 230.5,
+"p_home": 0.2634
 },
 "401910082": {
 "matchup": "BKN @ OKC",
@@ -143,18 +145,21 @@
 "Jock Landale",
 "Johnny Furphy",
 "Mouhamed Gueye",
+"T.J. McConnell",
 "Tyrese Haliburton"
 ],
 "dtd": [],
-"spread": -5.5,
+"spread": -6.5,
 "total": 227.5,
-"p_home": 0.6545
+"p_home": 0.6777
 },
 "401910088": {
 "matchup": "TOR @ SA",
 "home": "SA",
 "away": "TOR",
 "out": [
+"Collin Murray-Boyles",
+"Immanuel Quickley",
 "Jayden Quaintance",
 "Kawhi Leonard",
 "RJ Barrett",
@@ -162,11 +167,12 @@
 "Tobias Harris"
 ],
 "dtd": [
-"Julian Champagnie"
+"Julian Champagnie",
+"Scottie Barnes"
 ],
-"spread": -13.5,
-"total": 215.5,
-"p_home": 0.7937
+"spread": -14.5,
+"total": 214.5,
+"p_home": 0.8438
 },
 "401910083": {
 "matchup": "SAC @ PHX",
@@ -177,10 +183,12 @@
 "Mark Williams",
 "Zach LaVine"
 ],
-"dtd": [],
+"dtd": [
+"Jalen Green"
+],
 "spread": -9.5,
 "total": 221.5,
-"p_home": 0.763
+"p_home": 0.7469
 },
 "401910084": {
 "matchup": "MIN @ LAC",
@@ -195,15 +203,16 @@
 "LaMelo Ball"
 ],
 "dtd": [
+"Rudy Gobert",
 "Yanic Konan Niederhauser"
 ],
 "spread": 5.5,
-"total": 214.5,
-"p_home": 0.3269
+"total": 216.5,
+"p_home": 0.3506
 },
 "_tips": [
-"TOR +13.5 (TOR @ SA)",
-"Under 227.5 (IND @ ATL)"
+"Under 227.5 (IND @ ATL)",
+"Under 227.5 (DEN @ PHI)"
 ],
 "_game_day": "2026-12-02"
 }

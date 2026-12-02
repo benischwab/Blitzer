@@ -1,17 +1,27 @@
-TIPPS (ab Mindestquote):
-• TOR +13.5 (TOR @ SA) 56% – ab 1.84
-• Under 227.5 (IND @ ATL) 56% – ab 1.85
-• 2er-Kombi: Sieg BOS + Sieg MIN – 56%, ab 1.85
-• 3er-Kombi: Sieg BOS + Sieg MIN + Sieg ATL – 36%, ab 2.83
+ÄNDERUNGEN:
+• MEM @ DET: Handicap DET -6.5 → -3.5
+• MEM @ DET: Sieg DET 63% → 57%
+• DEN @ PHI: Dominick Barlow fällt NEU aus
+• DEN @ PHI: Joel Embiid fällt NEU aus
+• DEN @ PHI: Handicap PHI +6.5 → +8.5
+• DEN @ PHI: Sieg PHI 36% → 30%
+• NY @ MIL: Jordan Clarkson fällt NEU aus
+• NY @ MIL: Kasparas Jakucionis fällt NEU aus
 
-01:00 MEM@DET: DET 63% · U215.5 51%
-01:00 DEN@PHI: DEN 64% · U227.5 53%
+TIPPS (ab Mindestquote):
+• Under 227.5 (IND @ ATL) 57% – ab 1.82
+• Under 227.5 (DEN @ PHI) 55% – ab 1.86
+• 2er-Kombi: Sieg BOS + Sieg ATL – 56%, ab 1.84
+• 3er-Kombi: Sieg BOS + Sieg NY + Sieg MIN – 38%, ab 2.70
+
+01:00 MEM@DET: DET 57% · U215.5 51%
+01:00 DEN@PHI: DEN 70% · U227.5 55%
 01:30 CHA@BOS: BOS 83% · O204.5 51%
-02:00 ORL@DAL: DAL 54% · O219.5 51%
-02:00 NY@MIL: NY 70% · U220.5 52%
-02:00 LAL@NO: LAL 74% · O228.5 52%
+02:00 ORL@DAL: DAL 53% · O219.5 51%
+02:00 NY@MIL: NY 71% · U222.5 54%
+02:00 LAL@NO: LAL 74% · O230.5 50%
 02:00 BKN@OKC: OKC 81% · O222.5 51%
-02:00 IND@ATL: ATL 65% · U227.5 56%
-02:00 TOR@SA: SA 79% · U215.5 50%
-03:00 SAC@PHX: PHX 76% · O221.5 50%
-04:30 MIN@LAC: MIN 67% · U214.5 50%
+02:00 IND@ATL: ATL 68% · U227.5 57%
+02:00 TOR@SA: SA 84% · U214.5 53%
+03:00 SAC@PHX: PHX 75% · U221.5 50%
+04:30 MIN@LAC: MIN 65% · U216.5 52%

@@ -1,24 +1,11 @@
 ÄNDERUNGEN:
-• IND @ CLE: James Harden fällt NEU aus
-• IND @ CLE: Tyrese Haliburton wieder dabei / nicht mehr out
-• IND @ CLE: Handicap CLE -3.5 → -1.5
-• IND @ CLE: Total 238.5 → 234.5
-• IND @ CLE: Sieg CLE 60% → 52%
-• NY @ CHI: Leonard Miller fällt NEU aus
-• Neue Tipps: MEM +3.5 (MEM @ PHI); Under 234.5 (IND @ CLE)
-• Gestrichen: MEM +4.5 (MEM @ PHI)
+• Gestrichen: MEM +3.5 (MEM @ PHI); Under 234.5 (IND @ CLE)
 
-TIPPS (ab Mindestquote):
-• MEM +3.5 (MEM @ PHI) 56% – ab 1.85
-• Under 234.5 (IND @ CLE) 55% – ab 1.86
 • 2er-Kombi: Sieg NY + Sieg PHX – 48%, ab 2.13
 • 3er-Kombi: Sieg NY + Sieg PHX + Sieg HOU – 32%, ab 3.21
 
-01:00 IND@CLE: CLE 52% · U234.5 55%
-01:00 MEM@PHI: PHI 55% · U225.5 53%
-01:30 ATL@MIA: MIA 57% · U235.5 51%
 02:00 NY@CHI: NY 71% · O220.5 50%
-02:30 TOR@HOU: HOU 66% · O214.5 52%
+02:30 TOR@HOU: HOU 66% · O215.5 52%
 03:00 LAC@PHX: PHX 68% · O222.5 53%
 04:00 UTAH@GS: GS 65% · U216.5 51%
-05:00 MIN@POR: POR 52% · U216.5 52%
+05:00 MIN@POR: POR 53% · U217.5 52%

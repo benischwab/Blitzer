@@ -1,57 +1,4 @@
 {
-"401910068": {
-"matchup": "IND @ CLE",
-"home": "CLE",
-"away": "IND",
-"out": [
-"Ben Sheppard",
-"Evan Mobley",
-"James Harden",
-"Johnny Furphy",
-"Nae'Qwan Tomlin",
-"Norchad Omier"
-],
-"dtd": [],
-"spread": -1.5,
-"total": 234.5,
-"p_home": 0.5169
-},
-"401910069": {
-"matchup": "MEM @ PHI",
-"home": "PHI",
-"away": "MEM",
-"out": [
-"Ariel Hukporti",
-"Cameron Boozer",
-"Dean Wade",
-"GG Jackson",
-"Jaylen Brown",
-"Jerami Grant",
-"Richie Saunders",
-"Scotty Pippen Jr.",
-"Zach Edey"
-],
-"dtd": [],
-"spread": -3.5,
-"total": 225.5,
-"p_home": 0.5549
-},
-"401910070": {
-"matchup": "ATL @ MIA",
-"home": "MIA",
-"away": "ATL",
-"out": [
-"Asa Newell",
-"CJ McCollum",
-"Henri Veesaar",
-"Jock Landale",
-"Mouhamed Gueye"
-],
-"dtd": [],
-"spread": -3.5,
-"total": 235.5,
-"p_home": 0.5695
-},
 "401910071": {
 "matchup": "NY @ CHI",
 "home": "CHI",
@@ -79,11 +26,9 @@
 "Kawhi Leonard",
 "RJ Barrett"
 ],
-"dtd": [
-"Allen Graves"
-],
+"dtd": [],
 "spread": -5.5,
-"total": 214.5,
+"total": 215.5,
 "p_home": 0.6622
 },
 "401910073": {
@@ -143,12 +88,9 @@
 "Deni Avdija"
 ],
 "spread": -2.5,
-"total": 216.5,
-"p_home": 0.5241
+"total": 217.5,
+"p_home": 0.5326
 },
-"_tips": [
-"MEM +3.5 (MEM @ PHI)",
-"Under 234.5 (IND @ CLE)"
-],
+"_tips": [],
 "_game_day": "2026-12-01"
 }

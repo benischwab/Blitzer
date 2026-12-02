@@ -1,16 +1,9 @@
 # NBA-Tipps für die Nacht 01.12.–02.12.2026
 
-Stand: Mi 02.12. 00:49 Uhr · 8 Spiele · Datenbasis: 303 Saisonspiele · Heimvorteil 1.8 Pkt · Liga-Schnitt 112.5 Pkt/Team
+Stand: Mi 02.12. 02:04 Uhr · 5 Spiele · Datenbasis: 303 Saisonspiele · Heimvorteil 1.8 Pkt · Liga-Schnitt 112.5 Pkt/Team
 
 ## Änderungen seit dem letzten Bericht
-- IND @ CLE: James Harden fällt NEU aus
-- IND @ CLE: Tyrese Haliburton wieder dabei / nicht mehr out
-- IND @ CLE: Handicap CLE -3.5 → -1.5
-- IND @ CLE: Total 238.5 → 234.5
-- IND @ CLE: Sieg CLE 60% → 52%
-- NY @ CHI: Leonard Miller fällt NEU aus
-- Neue Tipps: MEM +3.5 (MEM @ PHI); Under 234.5 (IND @ CLE)
-- Gestrichen: MEM +4.5 (MEM @ PHI)
+- Gestrichen: MEM +3.5 (MEM @ PHI); Under 234.5 (IND @ CLE)
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -20,9 +13,9 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 
 | Tipp | Spiel | Chance | DK-Quote | EV (DK) | Mindestquote |
 |---|---|---|---|---|---|
-| MEM +3.5 | MEM @ PHI | 56% | 1.94 | +7.9% | **1.85** |
-| Under 234.5 | IND @ CLE | 55% | 1.93 | +6.4% | **1.86** |
 | Sieg GS | UTAH @ GS | 65% | 1.52 | -1.4% | **1.59** | _(nur mit besserer Quote)_
+| Sieg HOU | TOR @ HOU | 66% | 1.46 | -3.3% | **1.56** | _(nur mit besserer Quote)_
+| Sieg PHX | LAC @ PHX | 68% | 1.40 | -4.9% | **1.52** | _(nur mit besserer Quote)_
 
 **Sichere 2er-Kombi**
 - Sieg NY (NY @ CHI) — 71%, DK 1.31
@@ -36,22 +29,21 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 - **Trefferchance 32%** · DK-Quote 2.68 (-14.1%) · **lohnt ab Sporttip-Gesamtquote 3.21** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
 
 **Sichere Spieler-Linien** (konstanteste Spieler, Chance ≈ 75 %)
-- Giannis Antetokounmpo (MIA, ATL @ MIA): über 40.5 P+R+A — 77% · lohnt ab Quote **1.34**
 - Karl-Anthony Towns (NY, NY @ CHI): über 34.5 P+R+A — 76% · lohnt ab Quote **1.36**
 - Jalen Brunson (NY, NY @ CHI): über 29.5 P+R+A — 76% · lohnt ab Quote **1.36**
-- Nickeil Alexander-Walker (ATL, ATL @ MIA): über 22.5 P+R+A — 78% · lohnt ab Quote **1.33**
-- Donovan Mitchell (CLE, IND @ CLE): über 28.5 P+R+A — 79% · lohnt ab Quote **1.31**
+- Devin Booker (PHX, LAC @ PHX): über 26.5 P+R+A — 78% · lohnt ab Quote **1.32**
+- Amen Thompson (HOU, TOR @ HOU): über 22.5 P+R+A — 76% · lohnt ab Quote **1.36**
+- Darius Garland (LAC, LAC @ PHX): über 21.5 P+R+A — 79% · lohnt ab Quote **1.31**
 
 _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. Lieber 2er als 4er+, und nur, wenn die Sporttip-Gesamtquote über der Mindestquote liegt._
 
 ## Auffälligkeiten (eigenes Modell ≠ Buchmacher)
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
-- MEM @ PHI: Sieg MEM — Modell 57% vs. Markt 39%
-- MEM @ PHI: Handicap MEM +3.5 — Modell 66%
-- IND @ CLE: Under 234.5 — Modell-Total 226.4 (65%)
 - MIN @ POR: Handicap MIN +2.5 — Modell 61%
-- MIN @ POR: Sieg MIN — Modell 54% vs. Markt 45%
+- MIN @ POR: Sieg MIN — Modell 54% vs. Markt 44%
 - LAC @ PHX: Over 222.5 — Modell-Total 226.9 (58%)
+- NY @ CHI: Sieg CHI — Modell 33% vs. Markt 27%
+- UTAH @ GS: Sieg GS — Modell 69% vs. Markt 63%
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 129/196 richtig (66%), Brier 0.210
@@ -83,72 +75,6 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 
 ## Spiele
 
-### IND @ CLE — Mi 01:00 Uhr
-**Sieg:** CLE 52% (faire Quote 1.93) · IND 48% (2.07) — Markt CLE 53%
-**Prognose:** CLE 116.5 – IND 115.5 (Diff. CLE +1.0, Total 232.1)
-**Handicap** CLE -1.5: CLE deckt 49% · IND +1.5 deckt 51%
-**Over/Under 234.5:** Over 45% (2.23) · Under 55% (1.81)
-**Total-Faustregel:** Over lohnt bis 228.5 · Under lohnt ab 235.5 (≥57%)
-**Form (letzte 5):** CLE NSNNN (-6.4) · IND NNSNN (-7.2)
-_CLE out: James Harden*, Norchad Omier*, Nae'Qwan Tomlin, Evan Mobley · IND out: Johnny Furphy, Ben Sheppard_ (* = Meldung der letzten 24 h)
-> 📰 Cavaliers' James Harden out for Pacers game with illness
-> 📰 Cavs' Evan Mobley cleared, expected to return in 1-2 weeks
-
-| Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
-|---|---|---|---|---|---|---|
-| Donovan Mitchell (CLE) | 33 | 26.4 (23.5 / 27.5) | 4.2 | 5.3 | 2.3 | 35.9 |
-| Jarrett Allen (CLE) | 28 | 13.4 (10.5 / 13.5) | 8.3 | 1.8 | 0.1 | 23.5 |
-| Meleek Thomas (CLE) | 23 | 12.8 (10.5 / 13.5) | 2.6 | 1.9 | 2.3 | 17.3 |
-| Peyton Watson (CLE) | 27 | 10.5 (8.5 / 11.5) | 4.8 | 2.3 | 1.5 | 17.6 |
-| Pascal Siakam (IND) | 32 | 21.7 (19.5 / 22.5) | 5.5 | 3.4 | 1.7 | 30.6 |
-| Andrew Nembhard (IND) | 33 | 15.2 (13.5 / 16.5) | 2.4 | 7.3 | 2.1 | 24.9 |
-| Kelly Oubre Jr. (IND) | 26 | 14.3 (11.5 / 14.5) | 3.8 | 0.8 | 1.4 | 18.7 |
-| Ivica Zubac (IND) | 26 | 11.5 (8.5 / 11.5) | 10.9 | 2.0 | 0.0 | 24.5 |
-
-### MEM @ PHI — Mi 01:00 Uhr
-**Sieg:** PHI 55% (faire Quote 1.80) · MEM 45% (2.25) — Markt PHI 61%
-**Prognose:** PHI 113.0 – MEM 111.3 (Diff. PHI +1.7, Total 224.3)
-**Handicap** PHI -3.5: PHI deckt 44% · MEM +3.5 deckt 56%
-**Over/Under 225.5:** Over 47% (2.11) · Under 53% (1.90)
-**Total-Faustregel:** Over lohnt bis 220.5 · Under lohnt ab 228.5 (≥57%)
-**Form (letzte 5):** PHI SNSSN (-4.2) · MEM NSSSN (+2.4)
-_PHI out: Dean Wade, Jaylen Brown, Ariel Hukporti · MEM out: Zach Edey, Scotty Pippen Jr., Cameron Boozer, Jerami Grant, GG Jackson, Richie Saunders_
-> 📰 Nurse defends Embiid, rejects narrative that Sixers star is ducking Jokic
-> 📰 Five NBA blockbuster trades that shouldn't wait for February
-
-| Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
-|---|---|---|---|---|---|---|
-| Tyrese Maxey (PHI) | 34 | 23.1 (20.5 / 24.5) | 2.8 | 6.0 | 2.2 | 31.9 |
-| Joel Embiid (PHI) | 31 | 20.4 (17.5 / 21.5) | 9.1 | 4.1 | 0.5 | 33.6 |
-| LeBron James (PHI) | 32 | 18.2 (16.5 / 19.5) | 6.9 | 6.8 | 1.6 | 31.9 |
-| VJ Edgecombe (PHI) | 34 | 13.8 (11.5 / 14.5) | 5.8 | 5.2 | 1.5 | 24.9 |
-| Ty Jerome (MEM) | 29 | 21.5 (18.5 / 22.5) | 3.3 | 4.9 | 2.6 | 29.7 |
-| Cedric Coward (MEM) | 29 | 16.8 (14.5 / 17.5) | 8.0 | 3.3 | 2.1 | 28.2 |
-| Cam Spencer (MEM) | 25 | 13.1 (10.5 / 13.5) | 3.0 | 5.8 | 1.9 | 21.9 |
-| Jaylen Wells (MEM) | 26 | 11.6 (8.5 / 12.5) | 3.3 | 1.2 | 2.1 | 16.1 |
-
-### ATL @ MIA — Mi 01:30 Uhr
-**Sieg:** MIA 57% (faire Quote 1.76) · ATL 43% (2.32) — Markt MIA 57%
-**Prognose:** MIA 119.2 – ATL 116.0 (Diff. MIA +3.2, Total 235.2)
-**Handicap** MIA -3.5: MIA deckt 49% · ATL +3.5 deckt 51%
-**Over/Under 235.5:** Over 49% (2.03) · Under 51% (1.97)
-**Total-Faustregel:** Over lohnt bis 231.5 · Under lohnt ab 238.5 (≥57%)
-**Form (letzte 5):** MIA SSNSS (+3.6) · ATL SSSSS (+10.8)
-_ATL out: Jock Landale, Asa Newell, CJ McCollum, Mouhamed Gueye, Henri Veesaar_
-> 📰 Five NBA blockbuster trades that shouldn't wait for February
-> 📰 Commissioner Adam Silver says Miami perfect host for 2028 All-Star Weekend
-
-| Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
-|---|---|---|---|---|---|---|
-| Giannis Antetokounmpo (MIA) | 32 | 28.5 (26.5 / 29.5) | 13.5 | 5.1 | 0.4 | 47.1 |
-| Bam Adebayo (MIA) | 34 | 19.9 (16.5 / 20.5) | 8.4 | 3.4 | 1.0 | 31.8 |
-| Davion Mitchell (MIA) | 36 | 16.6 (14.5 / 17.5) | 2.6 | 8.8 | 2.3 | 27.9 |
-| Klay Thompson (MIA) | 25 | 13.8 (10.5 / 14.5) | 1.8 | 2.6 | 3.5 | 18.2 |
-| Nickeil Alexander-Walker (ATL) | 31 | 21.7 (19.5 / 22.5) | 3.5 | 2.9 | 3.4 | 27.8 |
-| Jalen Johnson (ATL) | 34 | 20.9 (18.5 / 21.5) | 9.8 | 6.2 | 1.0 | 36.9 |
-| Onyeka Okongwu (ATL) | 31 | 14.3 (11.5 / 14.5) | 8.4 | 2.4 | 1.9 | 25.1 |
-| Aaron Wiggins (ATL) | 25 | 14.0 (11.5 / 14.5) | 3.1 | 2.6 | 2.9 | 19.5 |
-
 ### NY @ CHI — Mi 02:00 Uhr
 **Sieg:** CHI 29% (faire Quote 3.49) · NY 71% (1.40) — Markt CHI 27%
 **Prognose:** CHI 106.4 – NY 114.2 (Diff. NY +7.8, Total 220.6)
@@ -172,12 +98,12 @@ _CHI out: Leonard Miller*, Norman Powell, Caleb Wilson · NY out: Josh Hart*, Jo
 
 ### TOR @ HOU — Mi 02:30 Uhr
 **Sieg:** HOU 66% (faire Quote 1.51) · TOR 34% (2.96) — Markt HOU 66%
-**Prognose:** HOU 110.7 – TOR 104.9 (Diff. HOU +5.8, Total 215.7)
+**Prognose:** HOU 111.1 – TOR 105.3 (Diff. HOU +5.8, Total 216.4)
 **Handicap** HOU -5.5: HOU deckt 51% · TOR +5.5 deckt 49%
-**Over/Under 214.5:** Over 52% (1.91) · Under 48% (2.10)
-**Total-Faustregel:** Over lohnt bis 211.5 · Under lohnt ab 219.5 (≥57%)
+**Over/Under 215.5:** Over 52% (1.93) · Under 48% (2.08)
+**Total-Faustregel:** Over lohnt bis 212.5 · Under lohnt ab 220.5 (≥57%)
 **Form (letzte 5):** HOU NSSSS (+11.6) · TOR NSNSS (+6.2)
-_HOU spielt Back-to-Back · HOU out: Isaiah Crawford*, Fred VanVleet* · TOR out: Kawhi Leonard, RJ Barrett · TOR fraglich: Allen Graves_ (* = Meldung der letzten 24 h)
+_HOU spielt Back-to-Back · HOU out: Isaiah Crawford*, Fred VanVleet* · TOR out: Kawhi Leonard*, RJ Barrett*_ (* = Meldung der letzten 24 h)
 > 📰 Houston hosts Toronto following Barnes' 41-point performance
 > 📰 Sengun powers the Rockets past the Lakers 110-105 for their 4th straight win
 
@@ -234,15 +160,14 @@ _GS out: Stephen Curry, Kristaps Porzingis, Moses Moody, Jimmy Butler III · GS 
 | Jaxson Hayes (UTAH) | 22 | 8.8 (6.5 / 9.5) | 6.3 | 1.3 | 0.0 | 16.4 |
 
 ### MIN @ POR — Mi 05:00 Uhr
-**Sieg:** POR 52% (faire Quote 1.91) · MIN 48% (2.10) — Markt POR 55%
-**Prognose:** POR 108.5 – MIN 107.2 (Diff. POR +1.3, Total 215.7)
+**Sieg:** POR 53% (faire Quote 1.88) · MIN 47% (2.14) — Markt POR 56%
+**Prognose:** POR 108.8 – MIN 107.5 (Diff. POR +1.3, Total 216.4)
 **Handicap** POR -2.5: POR deckt 46% · MIN +2.5 deckt 54%
-**Over/Under 216.5:** Over 48% (2.07) · Under 52% (1.93)
-**Total-Faustregel:** Over lohnt bis 211.5 · Under lohnt ab 219.5 (≥57%)
+**Over/Under 217.5:** Over 48% (2.10) · Under 52% (1.91)
+**Total-Faustregel:** Over lohnt bis 212.5 · Under lohnt ab 220.5 (≥57%)
 **Form (letzte 5):** POR NSSSS (+9.2) · MIN SSSNS (+11.0)
-_POR out: Robert Williams III*, Chris Youngblood*, Yang Hansen*, Damian Lillard*, Vit Krejci, Shaedon Sharpe · POR fraglich: Deni Avdija* · MIN out: LaMelo Ball, Jaylen Clark, Donte DiVincenzo, Anthony Edwards_ (* = Meldung der letzten 24 h)
+_POR out: Robert Williams III*, Chris Youngblood, Yang Hansen, Damian Lillard, Vit Krejci, Shaedon Sharpe · POR fraglich: Deni Avdija · MIN out: LaMelo Ball, Jaylen Clark, Donte DiVincenzo, Anthony Edwards_ (* = Meldung der letzten 24 h)
 > 📰 Timberwolves rule LaMelo Ball (ankle) out for third straight game
-> 📰 The seven biggest surprises, trends of the 2026-27 NBA season
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|

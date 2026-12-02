@@ -2559,15 +2559,15 @@
 "401910072": {
 "p_home": 0.6622,
 "margin": 5.81,
-"total": 215.65,
+"total": 216.35,
 "matchup": "TOR @ HOU",
 "home": "HOU",
 "away": "TOR",
 "day": "2026-12-01",
 "home_spread": -5.5,
 "p_cover": 0.5096,
-"line_total": 214.5,
-"p_over": 0.5248
+"line_total": 215.5,
+"p_over": 0.5183
 },
 "401910073": {
 "p_home": 0.6784,
@@ -2596,17 +2596,17 @@
 "p_over": 0.4948
 },
 "401910074": {
-"p_home": 0.5241,
+"p_home": 0.5326,
 "margin": 1.32,
-"total": 215.67,
+"total": 216.37,
 "matchup": "MIN @ POR",
 "home": "POR",
 "away": "MIN",
 "day": "2026-12-01",
 "home_spread": -2.5,
 "p_cover": 0.4638,
-"line_total": 216.5,
-"p_over": 0.482
+"line_total": 217.5,
+"p_over": 0.4756
 }
 },
 "singles": {

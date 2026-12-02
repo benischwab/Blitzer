@@ -1,27 +1,28 @@
 ÄNDERUNGEN:
-• MEM @ DET: Handicap DET -6.5 → -3.5
-• MEM @ DET: Sieg DET 63% → 57%
-• DEN @ PHI: Dominick Barlow fällt NEU aus
-• DEN @ PHI: Joel Embiid fällt NEU aus
-• DEN @ PHI: Handicap PHI +6.5 → +8.5
-• DEN @ PHI: Sieg PHI 36% → 30%
-• NY @ MIL: Jordan Clarkson fällt NEU aus
-• NY @ MIL: Kasparas Jakucionis fällt NEU aus
+• DEN @ PHI: LeBron James fällt NEU aus
+• ORL @ DAL: Caleb Martin fällt NEU aus
+• NY @ MIL: Total 222.5 → 224.5
+• IND @ ATL: Jock Landale wieder dabei / nicht mehr out
+• TOR @ SA: Handicap SA -14.5 → -16.5
+• TOR @ SA: Total 214.5 → 212.5
+• MIN @ LAC: Brandon Ingram fällt NEU aus
+• MIN @ LAC: Yanic Konan Niederhauser fällt NEU aus
 
 TIPPS (ab Mindestquote):
-• Under 227.5 (IND @ ATL) 57% – ab 1.82
-• Under 227.5 (DEN @ PHI) 55% – ab 1.86
-• 2er-Kombi: Sieg BOS + Sieg ATL – 56%, ab 1.84
-• 3er-Kombi: Sieg BOS + Sieg NY + Sieg MIN – 38%, ab 2.70
+• Under 228.5 (DEN @ PHI) 58% – ab 1.78
+• Under 227.5 (IND @ ATL) 56% – ab 1.82
+• Under 224.5 (NY @ MIL) 56% – ab 1.85
+• 2er-Kombi: Sieg SA + Sieg MIN – 57%, ab 1.81
+• 3er-Kombi: Sieg OKC + Sieg DEN + Sieg MIN – 39%, ab 2.64
 
 01:00 MEM@DET: DET 57% · U215.5 51%
-01:00 DEN@PHI: DEN 70% · U227.5 55%
+01:00 DEN@PHI: DEN 72% · U228.5 58%
 01:30 CHA@BOS: BOS 83% · O204.5 51%
-02:00 ORL@DAL: DAL 53% · O219.5 51%
-02:00 NY@MIL: NY 71% · U222.5 54%
+02:00 ORL@DAL: DAL 52% · U219.5 50%
+02:00 NY@MIL: NY 72% · U224.5 56%
 02:00 LAL@NO: LAL 74% · O230.5 50%
-02:00 BKN@OKC: OKC 81% · O222.5 51%
-02:00 IND@ATL: ATL 68% · U227.5 57%
-02:00 TOR@SA: SA 84% · U214.5 53%
+02:00 BKN@OKC: OKC 81% · O223.5 51%
+02:00 IND@ATL: ATL 68% · U227.5 56%
+02:00 TOR@SA: SA 86% · U212.5 52%
 03:00 SAC@PHX: PHX 75% · U221.5 50%
-04:30 MIN@LAC: MIN 65% · U216.5 52%
+04:30 MIN@LAC: MIN 67% · U216.5 53%

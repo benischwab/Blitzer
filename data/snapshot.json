@@ -14,10 +14,7 @@
 "Scotty Pippen Jr.",
 "Taurean Prince"
 ],
-"dtd": [
-"Kevin Huerter",
-"Paul Reed"
-],
+"dtd": [],
 "spread": -3.5,
 "total": 215.5,
 "p_home": 0.5737
@@ -32,15 +29,13 @@
 "Dominick Barlow",
 "Jaylen Brown",
 "Joel Embiid",
+"LeBron James",
 "Spencer Jones"
 ],
-"dtd": [
-"Christian Braun",
-"LeBron James"
-],
+"dtd": [],
 "spread": 8.5,
-"total": 227.5,
-"p_home": 0.3021
+"total": 228.5,
+"p_home": 0.2789
 },
 "401910078": {
 "matchup": "CHA @ BOS",
@@ -60,6 +55,7 @@
 "home": "DAL",
 "away": "ORL",
 "out": [
+"Caleb Martin",
 "Dereck Lively II",
 "Izaiyah Nelson",
 "Jonathan Isaac",
@@ -70,12 +66,10 @@
 "Tarik Biberovic",
 "Tobi Lawal"
 ],
-"dtd": [
-"Caleb Martin"
-],
+"dtd": [],
 "spread": -1.5,
 "total": 219.5,
-"p_home": 0.5296
+"p_home": 0.5165
 },
 "401910080": {
 "matchup": "NY @ MIL",
@@ -89,12 +83,11 @@
 ],
 "dtd": [
 "Cormac Ryan",
-"Jaime Jaquez Jr.",
-"Josh Hart"
+"Jaime Jaquez Jr."
 ],
 "spread": 7.5,
-"total": 222.5,
-"p_home": 0.2894
+"total": 224.5,
+"p_home": 0.283
 },
 "401910081": {
 "matchup": "LAL @ NO",
@@ -113,7 +106,7 @@
 ],
 "spread": 8.5,
 "total": 230.5,
-"p_home": 0.2634
+"p_home": 0.2594
 },
 "401910082": {
 "matchup": "BKN @ OKC",
@@ -130,7 +123,7 @@
 ],
 "dtd": [],
 "spread": -12.5,
-"total": 222.5,
+"total": 223.5,
 "p_home": 0.8127
 },
 "401910085": {
@@ -142,7 +135,6 @@
 "Ben Sheppard",
 "CJ McCollum",
 "Henri Veesaar",
-"Jock Landale",
 "Johnny Furphy",
 "Mouhamed Gueye",
 "T.J. McConnell",
@@ -151,7 +143,7 @@
 "dtd": [],
 "spread": -6.5,
 "total": 227.5,
-"p_home": 0.6777
+"p_home": 0.6805
 },
 "401910088": {
 "matchup": "TOR @ SA",
@@ -170,9 +162,9 @@
 "Julian Champagnie",
 "Scottie Barnes"
 ],
-"spread": -14.5,
-"total": 214.5,
-"p_home": 0.8438
+"spread": -16.5,
+"total": 212.5,
+"p_home": 0.8555
 },
 "401910083": {
 "matchup": "SAC @ PHX",
@@ -197,22 +189,25 @@
 "out": [
 "Anthony Edwards",
 "Bradley Beal",
+"Brandon Ingram",
 "Donte DiVincenzo",
 "Jaylen Clark",
 "Jordan Miller",
-"LaMelo Ball"
+"LaMelo Ball",
+"Yanic Konan Niederhauser"
 ],
 "dtd": [
 "Rudy Gobert",
-"Yanic Konan Niederhauser"
+"Rui Hachimura"
 ],
-"spread": 5.5,
+"spread": 4.5,
 "total": 216.5,
-"p_home": 0.3506
+"p_home": 0.3343
 },
 "_tips": [
+"Under 228.5 (DEN @ PHI)",
 "Under 227.5 (IND @ ATL)",
-"Under 227.5 (DEN @ PHI)"
+"Under 224.5 (NY @ MIL)"
 ],
 "_game_day": "2026-12-02"
 }

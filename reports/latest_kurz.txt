@@ -1,11 +1,10 @@
-ÄNDERUNGEN:
-• Gestrichen: MEM +3.5 (MEM @ PHI); Under 234.5 (IND @ CLE)
-
-• 2er-Kombi: Sieg NY + Sieg PHX – 48%, ab 2.13
-• 3er-Kombi: Sieg NY + Sieg PHX + Sieg HOU – 32%, ab 3.21
-
-02:00 NY@CHI: NY 71% · O220.5 50%
-02:30 TOR@HOU: HOU 66% · O215.5 52%
-03:00 LAC@PHX: PHX 68% · O222.5 53%
-04:00 UTAH@GS: GS 65% · U216.5 51%
-05:00 MIN@POR: POR 53% · U217.5 52%
+Sieger 3/8 richtig · Ø-Fehler Total 16 Pkt · O/U 6/8
+❌ IND 124–107 CLE (Prog. CLE 52%)
+✅ MEM 97–103 PHI (Prog. PHI 55%)
+✅ ATL 100–105 MIA (Prog. MIA 57%)
+❌ NY 117–123 CHI (Prog. NY 71%)
+✅ TOR 114–119 HOU (Prog. HOU 66%)
+❌ LAC 104–94 PHX (Prog. PHX 68%)
+❌ UTAH 114–110 GS (Prog. GS 65%)
+❌ MIN 113–104 POR (Prog. POR 53%)
+Tipps: 1/2 · -0.07 Fr.

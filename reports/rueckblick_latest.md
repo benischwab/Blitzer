@@ -1,21 +1,19 @@
-## Rückblick: Nacht 30.11.–01.12.
+## Rückblick: Nacht 01.12.–02.12.
 
 | Spiel | Prognose | Resultat | Sieger | Total (Prog./Ist) | O/U-Linie |
 |---|---|---|---|---|---|
-| WSH @ CHA | WSH 51% · WSH 108–108 CHA | WSH 103–115 CHA | ❌ | 217 / 218 (+1) | – |
-| DEN @ DET | DET 74% · DEN 95–104 DET | DEN 99–112 DET | ✅ | 199 / 211 (+12) | – |
-| OKC @ BKN | OKC 73% · OKC 117–108 BKN | OKC 109–101 BKN | ✅ | 225 / 210 (-15) | Under 225.5 (51%) ✅ |
-| LAL @ HOU | HOU 66% · LAL 109–115 HOU | LAL 105–110 HOU | ✅ | 223 / 215 (-8) | Over 221.5 (54%) ❌ |
-| BOS @ DAL | BOS 52% · BOS 108–107 DAL | BOS 125–101 DAL | ✅ | 215 / 226 (+11) | Under 218.5 (57%) ❌ |
-| SA @ MIL | SA 75% · SA 115–107 MIL | SA 125–132 MIL | ❌ | 223 / 257 (+34) | Under 228.5 (62%) ❌ |
-| NO @ SAC | NO 51% · NO 114–114 SAC | NO 113–105 SAC | ✅ | 228 / 218 (-10) | Under 230.5 (55%) ✅ |
+| IND @ CLE | CLE 52% · IND 116–117 CLE | IND 124–107 CLE | ❌ | 232 / 231 (-1) | Under 234.5 (55%) ✅ |
+| MEM @ PHI | PHI 55% · MEM 111–113 PHI | MEM 97–103 PHI | ✅ | 224 / 200 (-24) | Under 225.5 (52%) ✅ |
+| ATL @ MIA | MIA 57% · ATL 116–119 MIA | ATL 100–105 MIA | ✅ | 235 / 205 (-30) | Under 235.5 (51%) ✅ |
+| NY @ CHI | NY 71% · NY 114–106 CHI | NY 117–123 CHI | ❌ | 221 / 240 (+19) | Over 220.5 (50%) ✅ |
+| TOR @ HOU | HOU 66% · TOR 105–111 HOU | TOR 114–119 HOU | ✅ | 216 / 233 (+17) | Over 215.5 (52%) ✅ |
+| LAC @ PHX | PHX 68% · LAC 109–115 PHX | LAC 104–94 PHX | ❌ | 224 / 198 (-26) | Over 222.5 (53%) ❌ |
+| UTAH @ GS | GS 65% · UTAH 106–111 GS | UTAH 114–110 GS | ❌ | 216 / 224 (+8) | Under 216.5 (51%) ❌ |
+| MIN @ POR | POR 53% · MIN 108–109 POR | MIN 113–104 POR | ❌ | 216 / 217 (+1) | Under 217.5 (52%) ✅ |
 
-**Sieger richtig:** 5/7 (71%) · **Mittlerer Fehler:** Differenz 9.0 Pkt, Total 13.1 Pkt · **Over/Under:** 2/5
+**Sieger richtig:** 3/8 (38%) · **Mittlerer Fehler:** Differenz 9.3 Pkt, Total 15.7 Pkt · **Over/Under:** 6/8
 
 **Tipps dieser Nacht:**
-- ❌ Under 228.5 (SA @ MIL) (Quote 1.94)
-- ❌ Under 218.5 (BOS @ DAL) (Quote 1.91)
-- ✅ Under 230.5 (NO @ SAC) (Quote 1.95)
-- ❌ Kombi: Under 228.5 (SA @ MIL) + Sieg OKC (OKC @ BKN) (Quote 2.52)
-- ❌ Kombi: Under 228.5 (SA @ MIL) + Sieg HOU (LAL @ HOU) + Sieg OKC (OKC @ BKN) (Quote 3.75)
-- **Ergebnis:** 1/5 getroffen · -3.05 Fr. bei 1 Fr. pro Tipp (DK-Quoten)
+- ❌ MEM +3.5 (MEM @ PHI) (Quote 1.94)
+- ✅ Under 234.5 (IND @ CLE) (Quote 1.93)
+- **Ergebnis:** 1/2 getroffen · -0.07 Fr. bei 1 Fr. pro Tipp (DK-Quoten)

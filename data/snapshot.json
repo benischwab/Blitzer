@@ -1,96 +1,209 @@
 {
-"401910071": {
-"matchup": "NY @ CHI",
-"home": "CHI",
+"401910076": {
+"matchup": "MEM @ DET",
+"home": "DET",
+"away": "MEM",
+"out": [
+"Cade Cunningham",
+"Cameron Boozer",
+"Ebuka Okorie",
+"GG Jackson",
+"Jalen Duren",
+"Jerami Grant",
+"Richie Saunders",
+"Scotty Pippen Jr.",
+"Taurean Prince"
+],
+"dtd": [
+"Kevin Huerter",
+"Paul Reed",
+"Zach Edey"
+],
+"spread": -6.5,
+"total": 215.5,
+"p_home": 0.6346
+},
+"401910077": {
+"matchup": "DEN @ PHI",
+"home": "PHI",
+"away": "DEN",
+"out": [
+"Ariel Hukporti",
+"Dean Wade",
+"Jaylen Brown",
+"Spencer Jones"
+],
+"dtd": [
+"Christian Braun"
+],
+"spread": 6.5,
+"total": 227.5,
+"p_home": 0.3621
+},
+"401910078": {
+"matchup": "CHA @ BOS",
+"home": "BOS",
+"away": "CHA",
+"out": [
+"Dennis Schroder",
+"Kon Knueppel"
+],
+"dtd": [],
+"spread": -12.5,
+"total": 204.5,
+"p_home": 0.827
+},
+"401910079": {
+"matchup": "ORL @ DAL",
+"home": "DAL",
+"away": "ORL",
+"out": [
+"Dereck Lively II",
+"Izaiyah Nelson",
+"Jonathan Isaac",
+"Marcus Sasser",
+"Noah Penda",
+"Paolo Banchero",
+"Sergio de Larrea",
+"Tarik Biberovic",
+"Tobi Lawal"
+],
+"dtd": [
+"Caleb Martin"
+],
+"spread": -1.5,
+"total": 219.5,
+"p_home": 0.5449
+},
+"401910080": {
+"matchup": "NY @ MIL",
+"home": "MIL",
 "away": "NY",
 "out": [
 "Andre Drummond",
-"Caleb Wilson",
+"Myles Turner"
+],
+"dtd": [
+"Cormac Ryan",
+"Jaime Jaquez Jr.",
 "Jordan Clarkson",
-"Josh Hart",
-"Leonard Miller",
-"Norman Powell"
+"Josh Hart"
+],
+"spread": 6.5,
+"total": 220.5,
+"p_home": 0.3003
+},
+"401910081": {
+"matchup": "LAL @ NO",
+"home": "NO",
+"away": "LAL",
+"out": [
+"Dejounte Murray"
+],
+"dtd": [
+"Bennedict Mathurin",
+"Herbert Jones",
+"Julian Reese",
+"Malik Dia",
+"Matisse Thybulle",
+"Trey Murphy III",
+"Yves Missi"
+],
+"spread": 8.5,
+"total": 228.5,
+"p_home": 0.262
+},
+"401910082": {
+"matchup": "BKN @ OKC",
+"home": "OKC",
+"away": "BKN",
+"out": [
+"Cason Wallace",
+"Chet Holmgren",
+"Jalen Williams",
+"Jaylin Williams",
+"Moritz Wagner",
+"Nolan Traore",
+"Thomas Sorber"
 ],
 "dtd": [],
-"spread": 8.5,
-"total": 220.5,
-"p_home": 0.2867
+"spread": -12.5,
+"total": 222.5,
+"p_home": 0.8127
 },
-"401910072": {
-"matchup": "TOR @ HOU",
-"home": "HOU",
-"away": "TOR",
+"401910085": {
+"matchup": "IND @ ATL",
+"home": "ATL",
+"away": "IND",
 "out": [
-"Fred VanVleet",
-"Isaiah Crawford",
-"Kawhi Leonard",
-"RJ Barrett"
+"Asa Newell",
+"Ben Sheppard",
+"CJ McCollum",
+"Henri Veesaar",
+"Jock Landale",
+"Johnny Furphy",
+"Mouhamed Gueye",
+"Tyrese Haliburton"
 ],
 "dtd": [],
 "spread": -5.5,
-"total": 215.5,
-"p_home": 0.6622
+"total": 227.5,
+"p_home": 0.6545
 },
-"401910073": {
-"matchup": "LAC @ PHX",
-"home": "PHX",
-"away": "LAC",
+"401910088": {
+"matchup": "TOR @ SA",
+"home": "SA",
+"away": "TOR",
 "out": [
-"Bradley Beal",
-"Jordan Miller",
-"Mark Williams",
-"Yanic Konan Niederhauser"
-],
-"dtd": [],
-"spread": -6.5,
-"total": 222.5,
-"p_home": 0.6784
-},
-"401910075": {
-"matchup": "UTAH @ GS",
-"home": "GS",
-"away": "UTAH",
-"out": [
-"Jaren Jackson Jr.",
-"Jimmy Butler III",
-"Kristaps Porzingis",
-"Lauri Markkanen",
-"Moses Moody",
-"Stephen Curry",
-"Svi Mykhailiuk"
+"Jayden Quaintance",
+"Kawhi Leonard",
+"RJ Barrett",
+"Stephon Castle",
+"Tobias Harris"
 ],
 "dtd": [
-"Brandin Podziemski",
-"De'Anthony Melton",
-"Gui Santos"
+"Julian Champagnie"
 ],
-"spread": -4.5,
-"total": 216.5,
-"p_home": 0.6471
+"spread": -13.5,
+"total": 215.5,
+"p_home": 0.7937
 },
-"401910074": {
-"matchup": "MIN @ POR",
-"home": "POR",
+"401910083": {
+"matchup": "SAC @ PHX",
+"home": "PHX",
+"away": "SAC",
+"out": [
+"Ben Simmons",
+"Mark Williams",
+"Zach LaVine"
+],
+"dtd": [],
+"spread": -9.5,
+"total": 221.5,
+"p_home": 0.763
+},
+"401910084": {
+"matchup": "MIN @ LAC",
+"home": "LAC",
 "away": "MIN",
 "out": [
 "Anthony Edwards",
-"Chris Youngblood",
-"Damian Lillard",
+"Bradley Beal",
 "Donte DiVincenzo",
 "Jaylen Clark",
-"LaMelo Ball",
-"Robert Williams III",
-"Shaedon Sharpe",
-"Vit Krejci",
-"Yang Hansen"
+"Jordan Miller",
+"LaMelo Ball"
 ],
 "dtd": [
-"Deni Avdija"
+"Yanic Konan Niederhauser"
 ],
-"spread": -2.5,
-"total": 217.5,
-"p_home": 0.5326
+"spread": 5.5,
+"total": 214.5,
+"p_home": 0.3269
 },
-"_tips": [],
-"_game_day": "2026-12-01"
+"_tips": [
+"TOR +13.5 (TOR @ SA)",
+"Under 227.5 (IND @ ATL)"
+],
+"_game_day": "2026-12-02"
 }

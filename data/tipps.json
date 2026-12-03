@@ -2648,98 +2648,74 @@
 "p_over": 0.5131
 },
 "401910079": {
-"p_home": 0.5165,
-"margin": 1.63,
-"total": 219.34,
+"p_home": 0.5526,
+"margin": 1.92,
+"total": 218.97,
 "matchup": "ORL @ DAL",
 "home": "DAL",
 "away": "ORL",
-"day": "2026-12-02",
-"home_spread": -1.5,
-"p_cover": 0.5038,
-"line_total": 219.5,
-"p_over": 0.4966
+"day": "2026-12-02"
 },
 "401910080": {
-"p_home": 0.283,
-"margin": -7.68,
-"total": 221.86,
+"p_home": 0.399,
+"margin": -3.71,
+"total": 211.31,
 "matchup": "NY @ MIL",
 "home": "MIL",
 "away": "NY",
-"day": "2026-12-02",
-"home_spread": 7.5,
-"p_cover": 0.4944,
-"line_total": 224.5,
-"p_over": 0.4433
+"day": "2026-12-02"
 },
 "401910081": {
-"p_home": 0.2594,
-"margin": -8.76,
-"total": 230.59,
+"p_home": 0.2592,
+"margin": -9.36,
+"total": 230.81,
 "matchup": "LAL @ NO",
 "home": "NO",
 "away": "LAL",
-"day": "2026-12-02",
-"home_spread": 8.5,
-"p_cover": 0.492,
-"line_total": 230.5,
-"p_over": 0.502
+"day": "2026-12-02"
 },
 "401910082": {
-"p_home": 0.8127,
-"margin": 12.43,
-"total": 223.86,
+"p_home": 0.8011,
+"margin": 12.26,
+"total": 224.72,
 "matchup": "BKN @ OKC",
 "home": "OKC",
 "away": "BKN",
-"day": "2026-12-02",
-"home_spread": -12.5,
-"p_cover": 0.4978,
-"line_total": 223.5,
-"p_over": 0.5079
+"day": "2026-12-02"
 },
 "401910085": {
-"p_home": 0.6805,
-"margin": 6.73,
-"total": 224.5,
+"p_home": 0.6921,
+"margin": 7.27,
+"total": 217.49,
 "matchup": "IND @ ATL",
 "home": "ATL",
 "away": "IND",
-"day": "2026-12-02",
-"home_spread": -6.5,
-"p_cover": 0.5071,
-"line_total": 227.5,
-"p_over": 0.4355
+"day": "2026-12-02"
 },
 "401910088": {
-"p_home": 0.8555,
-"margin": 15.35,
-"total": 211.57,
+"p_home": 0.8877,
+"margin": 17.61,
+"total": 204.47,
 "matchup": "TOR @ SA",
 "home": "SA",
 "away": "TOR",
-"day": "2026-12-02",
-"home_spread": -16.5,
-"p_cover": 0.4649,
-"line_total": 212.5,
-"p_over": 0.4799
+"day": "2026-12-02"
 },
 "401910083": {
-"p_home": 0.7469,
-"margin": 9.49,
-"total": 221.5,
+"p_home": 0.7227,
+"margin": 8.55,
+"total": 219.86,
 "matchup": "SAC @ PHX",
 "home": "PHX",
 "away": "SAC",
 "day": "2026-12-02",
 "home_spread": -9.5,
-"p_cover": 0.4998,
-"line_total": 221.5,
-"p_over": 0.5
+"p_cover": 0.4708,
+"line_total": 220.5,
+"p_over": 0.4861
 },
 "401910084": {
-"p_home": 0.3343,
+"p_home": 0.3344,
 "margin": -6.05,
 "total": 215.18,
 "matchup": "MIN @ LAC",
@@ -3473,26 +3449,6 @@
 "p": 0.5794,
 "dk": 1.9090909090909092,
 "label": "Under 228.5"
-},
-{
-"game_id": "401910085",
-"matchup": "IND @ ATL",
-"market": "total",
-"side": "under",
-"line": 227.5,
-"p": 0.5645,
-"dk": 1.9090909090909092,
-"label": "Under 227.5"
-},
-{
-"game_id": "401910080",
-"matchup": "NY @ MIL",
-"market": "total",
-"side": "under",
-"line": 224.5,
-"p": 0.5567,
-"dk": 1.8695652173913042,
-"label": "Under 224.5"
 }
 ]
 },

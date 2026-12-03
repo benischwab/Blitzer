@@ -1,28 +1,18 @@
 ÄNDERUNGEN:
-• DEN @ PHI: LeBron James fällt NEU aus
-• ORL @ DAL: Caleb Martin fällt NEU aus
-• NY @ MIL: Total 222.5 → 224.5
-• IND @ ATL: Jock Landale wieder dabei / nicht mehr out
-• TOR @ SA: Handicap SA -14.5 → -16.5
-• TOR @ SA: Total 214.5 → 212.5
-• MIN @ LAC: Brandon Ingram fällt NEU aus
-• MIN @ LAC: Yanic Konan Niederhauser fällt NEU aus
+• NY @ MIL: Karl-Anthony Towns fällt NEU aus
+• NY @ MIL: Sieg MIL 28% → 40%
+• TOR @ SA: Scottie Barnes fällt NEU aus
+• SAC @ PHX: Jalen Green fällt NEU aus
+• Gestrichen: Under 228.5 (DEN @ PHI); Under 227.5 (IND @ ATL); Under 224.5 (NY @ MIL)
 
-TIPPS (ab Mindestquote):
-• Under 228.5 (DEN @ PHI) 58% – ab 1.78
-• Under 227.5 (IND @ ATL) 56% – ab 1.82
-• Under 224.5 (NY @ MIL) 56% – ab 1.85
-• 2er-Kombi: Sieg SA + Sieg MIN – 57%, ab 1.81
-• 3er-Kombi: Sieg OKC + Sieg DEN + Sieg MIN – 39%, ab 2.64
+• 2er-Kombi: Sieg OKC + Sieg ATL – 55%, ab 1.86
+• 3er-Kombi: Sieg OKC + Sieg LAL + Sieg NY – 36%, ab 2.89
 
-01:00 MEM@DET: DET 57% · U215.5 51%
-01:00 DEN@PHI: DEN 72% · U228.5 58%
-01:30 CHA@BOS: BOS 83% · O204.5 51%
-02:00 ORL@DAL: DAL 52% · U219.5 50%
-02:00 NY@MIL: NY 72% · U224.5 56%
-02:00 LAL@NO: LAL 74% · O230.5 50%
-02:00 BKN@OKC: OKC 81% · O223.5 51%
-02:00 IND@ATL: ATL 68% · U227.5 56%
-02:00 TOR@SA: SA 86% · U212.5 52%
-03:00 SAC@PHX: PHX 75% · U221.5 50%
+02:00 ORL@DAL: DAL 55%
+02:00 NY@MIL: NY 60%
+02:00 LAL@NO: LAL 74%
+02:00 BKN@OKC: OKC 80%
+02:00 IND@ATL: ATL 69%
+02:00 TOR@SA: SA 89%
+03:00 SAC@PHX: PHX 72% · U220.5 51%
 04:30 MIN@LAC: MIN 67% · U216.5 53%

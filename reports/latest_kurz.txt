@@ -1,18 +1,13 @@
-ÄNDERUNGEN:
-• NY @ MIL: Karl-Anthony Towns fällt NEU aus
-• NY @ MIL: Sieg MIL 28% → 40%
-• TOR @ SA: Scottie Barnes fällt NEU aus
-• SAC @ PHX: Jalen Green fällt NEU aus
-• Gestrichen: Under 228.5 (DEN @ PHI); Under 227.5 (IND @ ATL); Under 224.5 (NY @ MIL)
-
-• 2er-Kombi: Sieg OKC + Sieg ATL – 55%, ab 1.86
-• 3er-Kombi: Sieg OKC + Sieg LAL + Sieg NY – 36%, ab 2.89
-
-02:00 ORL@DAL: DAL 55%
-02:00 NY@MIL: NY 60%
-02:00 LAL@NO: LAL 74%
-02:00 BKN@OKC: OKC 80%
-02:00 IND@ATL: ATL 69%
-02:00 TOR@SA: SA 89%
-03:00 SAC@PHX: PHX 72% · U220.5 51%
-04:30 MIN@LAC: MIN 67% · U216.5 53%
+Sieger 6/11 richtig · Ø-Fehler Total 16 Pkt · O/U 3/5
+✅ MEM 89–97 DET (Prog. DET 57%)
+❌ DEN 103–119 PHI (Prog. DEN 72%)
+✅ CHA 99–105 BOS (Prog. BOS 83%)
+❌ ORL 104–96 DAL (Prog. DAL 55%)
+❌ NY 103–114 MIL (Prog. NY 60%)
+✅ LAL 129–123 NO (Prog. LAL 74%)
+❌ BKN 119–111 OKC (Prog. OKC 80%)
+❌ IND 127–119 ATL (Prog. ATL 69%)
+✅ TOR 109–120 SA (Prog. SA 89%)
+✅ SAC 101–116 PHX (Prog. PHX 72%)
+✅ MIN 124–122 LAC (Prog. MIN 67%)
+Tipps: 1/1 · +0.91 Fr.

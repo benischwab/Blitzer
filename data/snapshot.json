@@ -1,153 +1,42 @@
 {
-"401910079": {
-"matchup": "ORL @ DAL",
-"home": "DAL",
-"away": "ORL",
+"401909450": {
+"matchup": "PHI @ ATL",
+"home": "ATL",
+"away": "PHI",
 "out": [
-"Caleb Martin",
+"Ariel Hukporti",
+"Asa Newell",
+"CJ McCollum",
+"Dean Wade",
+"Henri Veesaar",
+"Jaylen Brown",
+"Mouhamed Gueye"
+],
+"dtd": [],
+"spread": 1.5,
+"total": 227.5,
+"p_home": 0.5163
+},
+"401909451": {
+"matchup": "SA @ DAL",
+"home": "DAL",
+"away": "SA",
+"out": [
 "Dereck Lively II",
-"Izaiyah Nelson",
-"Jonathan Isaac",
-"Marcus Sasser",
-"Noah Penda",
-"Paolo Banchero",
+"Jayden Quaintance",
 "Sergio de Larrea",
 "Tarik Biberovic",
-"Tobi Lawal"
-],
-"dtd": [],
-"spread": null,
-"total": null,
-"p_home": 0.5526
-},
-"401910080": {
-"matchup": "NY @ MIL",
-"home": "MIL",
-"away": "NY",
-"out": [
-"Andre Drummond",
-"Jordan Clarkson",
-"Karl-Anthony Towns",
-"Kasparas Jakucionis",
-"Myles Turner"
-],
-"dtd": [
-"Cormac Ryan"
-],
-"spread": null,
-"total": null,
-"p_home": 0.399
-},
-"401910081": {
-"matchup": "LAL @ NO",
-"home": "NO",
-"away": "LAL",
-"out": [
-"Bennedict Mathurin",
-"Dejounte Murray",
-"Herbert Jones"
-],
-"dtd": [
-"Julian Reese",
-"Malik Dia"
-],
-"spread": null,
-"total": null,
-"p_home": 0.2592
-},
-"401910082": {
-"matchup": "BKN @ OKC",
-"home": "OKC",
-"away": "BKN",
-"out": [
-"Cason Wallace",
-"Chet Holmgren",
-"Jalen Williams",
-"Jaylin Williams",
-"Moritz Wagner",
-"Nolan Traore",
-"Thomas Sorber"
-],
-"dtd": [],
-"spread": null,
-"total": null,
-"p_home": 0.8011
-},
-"401910085": {
-"matchup": "IND @ ATL",
-"home": "ATL",
-"away": "IND",
-"out": [
-"Asa Newell",
-"Ben Sheppard",
-"CJ McCollum",
-"Henri Veesaar",
-"Johnny Furphy",
-"Mouhamed Gueye",
-"T.J. McConnell",
-"Tyrese Haliburton"
-],
-"dtd": [],
-"spread": null,
-"total": null,
-"p_home": 0.6921
-},
-"401910088": {
-"matchup": "TOR @ SA",
-"home": "SA",
-"away": "TOR",
-"out": [
-"Collin Murray-Boyles",
-"Immanuel Quickley",
-"Jayden Quaintance",
-"Kawhi Leonard",
-"RJ Barrett",
-"Scottie Barnes",
-"Stephon Castle",
+"Tobi Lawal",
 "Tobias Harris"
 ],
-"dtd": [],
-"spread": null,
-"total": null,
-"p_home": 0.8877
-},
-"401910083": {
-"matchup": "SAC @ PHX",
-"home": "PHX",
-"away": "SAC",
-"out": [
-"Ben Simmons",
-"Jalen Green",
-"Mark Williams",
-"Zach LaVine"
-],
-"dtd": [],
-"spread": -9.5,
-"total": 220.5,
-"p_home": 0.7227
-},
-"401910084": {
-"matchup": "MIN @ LAC",
-"home": "LAC",
-"away": "MIN",
-"out": [
-"Anthony Edwards",
-"Bradley Beal",
-"Brandon Ingram",
-"Donte DiVincenzo",
-"Jaylen Clark",
-"Jordan Miller",
-"LaMelo Ball",
-"Yanic Konan Niederhauser"
-],
 "dtd": [
-"Rudy Gobert",
-"Rui Hachimura"
+"Caleb Martin",
+"Marcus Sasser"
 ],
-"spread": 4.5,
-"total": 216.5,
-"p_home": 0.3344
+"spread": 8.5,
+"total": 223.5,
+"p_home": 0.2784
 },
 "_tips": [],
-"_game_day": "2026-12-02"
+"_game_day": "2026-12-04"
 }

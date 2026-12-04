@@ -2730,28 +2730,28 @@
 "401909450": {
 "p_home": 0.5163,
 "margin": -0.0,
-"total": 225.82,
+"total": 225.12,
 "matchup": "PHI @ ATL",
 "home": "ATL",
 "away": "PHI",
 "day": "2026-12-04",
 "home_spread": 1.5,
 "p_cover": 0.5459,
-"line_total": 227.5,
-"p_over": 0.4637
+"line_total": 226.5,
+"p_over": 0.4702
 },
 "401909451": {
 "p_home": 0.2784,
 "margin": -7.84,
-"total": 223.52,
+"total": 224.22,
 "matchup": "SA @ DAL",
 "home": "DAL",
 "away": "SA",
 "day": "2026-12-04",
 "home_spread": 8.5,
 "p_cover": 0.5203,
-"line_total": 223.5,
-"p_over": 0.5004
+"line_total": 224.5,
+"p_over": 0.494
 }
 },
 "singles": {

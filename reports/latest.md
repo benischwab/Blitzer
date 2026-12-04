@@ -1,6 +1,6 @@
 # NBA-Tipps für die Nacht 04.12.–05.12.2026
 
-Stand: Fr 04.12. 09:45 Uhr · 2 Spiele · Datenbasis: 325 Saisonspiele · Heimvorteil 1.6 Pkt · Liga-Schnitt 112.4 Pkt/Team
+Stand: Fr 04.12. 10:57 Uhr · 2 Spiele · Datenbasis: 325 Saisonspiele · Heimvorteil 1.6 Pkt · Liga-Schnitt 112.4 Pkt/Team
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -31,7 +31,7 @@ _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. L
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
 - PHI @ ATL: Handicap ATL +1.5 — Modell 63%
 - PHI @ ATL: Sieg ATL — Modell 60% vs. Markt 48%
-- PHI @ ATL: Under 227.5 — Modell-Total 221.9 (61%)
+- PHI @ ATL: Under 226.5 — Modell-Total 221.9 (59%)
 - SA @ DAL: Sieg DAL — Modell 33% vs. Markt 26%
 
 ## Bilanz bisheriger Tipps
@@ -66,10 +66,10 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 
 ### PHI @ ATL — Sa 01:00 Uhr
 **Sieg:** ATL 52% (faire Quote 1.94) · PHI 48% (2.07) — Markt ATL 48%
-**Prognose:** ATL 112.9 – PHI 112.9 (Diff. PHI +0.0, Total 225.8)
+**Prognose:** ATL 112.6 – PHI 112.6 (Diff. PHI +0.0, Total 225.1)
 **Handicap** ATL +1.5: ATL deckt 55% · PHI -1.5 deckt 45%
-**Over/Under 227.5:** Over 46% (2.16) · Under 54% (1.86)
-**Total-Faustregel:** Over lohnt bis 222.5 · Under lohnt ab 229.5 (≥57%)
+**Over/Under 226.5:** Over 47% (2.13) · Under 53% (1.89)
+**Total-Faustregel:** Over lohnt bis 221.5 · Under lohnt ab 228.5 (≥57%)
 **Form (letzte 5):** ATL SSSNN (+4.4) · PHI SSNSS (+3.0)
 _ATL out: Asa Newell, CJ McCollum, Mouhamed Gueye, Henri Veesaar · PHI out: Dean Wade*, Jaylen Brown*, Ariel Hukporti_ (* = Meldung der letzten 24 h)
 > 📰 2027 NBA mock draft: Projecting all 30 first-round picks
@@ -88,10 +88,10 @@ _ATL out: Asa Newell, CJ McCollum, Mouhamed Gueye, Henri Veesaar · PHI out: Dea
 
 ### SA @ DAL — Sa 03:30 Uhr
 **Sieg:** DAL 28% (faire Quote 3.59) · SA 72% (1.39) — Markt DAL 26%
-**Prognose:** DAL 107.8 – SA 115.7 (Diff. SA +7.8, Total 223.5)
+**Prognose:** DAL 108.2 – SA 116.0 (Diff. SA +7.8, Total 224.2)
 **Handicap** DAL +8.5: DAL deckt 52% · SA -8.5 deckt 48%
-**Over/Under 223.5:** Over 50% (2.00) · Under 50% (2.00)
-**Total-Faustregel:** Over lohnt bis 219.5 · Under lohnt ab 227.5 (≥57%)
+**Over/Under 224.5:** Over 49% (2.02) · Under 51% (1.98)
+**Total-Faustregel:** Over lohnt bis 220.5 · Under lohnt ab 227.5 (≥57%)
 **Form (letzte 5):** DAL SSSNN (-1.4) · SA NSSNS (+4.6)
 _DAL out: Tobi Lawal*, Tarik Biberovic, Dereck Lively II, Sergio de Larrea · DAL fraglich: Marcus Sasser*, Caleb Martin* · SA out: Jayden Quaintance*, Tobias Harris*_ (* = Meldung der letzten 24 h)
 > 📰 Klay Thompson passes Ray Allen: The sharpshooter's journey to No. 3 all time

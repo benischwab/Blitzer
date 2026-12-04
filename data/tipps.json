@@ -2728,7 +2728,7 @@
 "p_over": 0.4716
 },
 "401909450": {
-"p_home": 0.5163,
+"p_home": 0.5271,
 "margin": -0.0,
 "total": 225.12,
 "matchup": "PHI @ ATL",
@@ -2741,15 +2741,15 @@
 "p_over": 0.4702
 },
 "401909451": {
-"p_home": 0.2785,
-"margin": -7.84,
+"p_home": 0.285,
+"margin": -7.83,
 "total": 224.22,
 "matchup": "SA @ DAL",
 "home": "DAL",
 "away": "SA",
 "day": "2026-12-04",
 "home_spread": 8.5,
-"p_cover": 0.5203,
+"p_cover": 0.5205,
 "line_total": 224.5,
 "p_over": 0.494
 }

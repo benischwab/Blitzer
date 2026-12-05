@@ -5,14 +5,13 @@
 "away": "BOS",
 "out": [
 "Cade Cunningham",
-"Ebuka Okorie",
 "Jalen Duren",
 "Taurean Prince"
 ],
 "dtd": [],
-"spread": 4.5,
-"total": 206.5,
-"p_home": 0.4013
+"spread": 5.5,
+"total": 205.5,
+"p_home": 0.3859
 },
 "401909453": {
 "matchup": "MEM @ POR",
@@ -23,19 +22,17 @@
 "Damian Lillard",
 "GG Jackson",
 "Jerami Grant",
+"Jrue Holiday",
 "Richie Saunders",
-"Robert Williams III",
 "Scotty Pippen Jr.",
 "Shaedon Sharpe",
 "Vit Krejci",
 "Yang Hansen"
 ],
-"dtd": [
-"Jrue Holiday"
-],
+"dtd": [],
 "spread": -3.5,
-"total": 224.5,
-"p_home": 0.572
+"total": 223.5,
+"p_home": 0.5583
 },
 "_tips": [],
 "_game_day": "2026-12-05"

@@ -2754,30 +2754,30 @@
 "p_over": 0.4836
 },
 "401909452": {
-"p_home": 0.4013,
-"margin": -3.6,
-"total": 206.59,
+"p_home": 0.3859,
+"margin": -4.29,
+"total": 205.88,
 "matchup": "BOS @ DET",
 "home": "DET",
 "away": "BOS",
 "day": "2026-12-05",
-"home_spread": 4.5,
-"p_cover": 0.5276,
-"line_total": 206.5,
-"p_over": 0.5019
+"home_spread": 5.5,
+"p_cover": 0.537,
+"line_total": 205.5,
+"p_over": 0.5083
 },
 "401909453": {
-"p_home": 0.572,
-"margin": 2.69,
-"total": 222.86,
+"p_home": 0.5583,
+"margin": 1.93,
+"total": 221.4,
 "matchup": "MEM @ POR",
 "home": "POR",
 "away": "MEM",
 "day": "2026-12-05",
 "home_spread": -3.5,
-"p_cover": 0.4753,
-"line_total": 224.5,
-"p_over": 0.4646
+"p_cover": 0.4518,
+"line_total": 223.5,
+"p_over": 0.4548
 }
 },
 "singles": {

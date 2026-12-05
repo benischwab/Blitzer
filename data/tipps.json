@@ -2741,17 +2741,17 @@
 "p_over": 0.4702
 },
 "401909451": {
-"p_home": 0.285,
-"margin": -7.83,
-"total": 224.22,
+"p_home": 0.2692,
+"margin": -8.31,
+"total": 223.74,
 "matchup": "SA @ DAL",
 "home": "DAL",
 "away": "SA",
 "day": "2026-12-04",
 "home_spread": 8.5,
-"p_cover": 0.5205,
+"p_cover": 0.5057,
 "line_total": 224.5,
-"p_over": 0.494
+"p_over": 0.4836
 }
 },
 "singles": {

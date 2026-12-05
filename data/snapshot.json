@@ -1,41 +1,21 @@
 {
-"401909450": {
-"matchup": "PHI @ ATL",
-"home": "ATL",
-"away": "PHI",
-"out": [
-"Ariel Hukporti",
-"Asa Newell",
-"CJ McCollum",
-"Dean Wade",
-"Henri Veesaar",
-"Jaylen Brown",
-"Mouhamed Gueye"
-],
-"dtd": [],
-"spread": 1.5,
-"total": 226.5,
-"p_home": 0.5271
-},
 "401909451": {
 "matchup": "SA @ DAL",
 "home": "DAL",
 "away": "SA",
 "out": [
+"Caleb Martin",
 "Dereck Lively II",
 "Jayden Quaintance",
+"Marcus Sasser",
 "Sergio de Larrea",
 "Tarik Biberovic",
-"Tobi Lawal",
 "Tobias Harris"
 ],
-"dtd": [
-"Caleb Martin",
-"Marcus Sasser"
-],
+"dtd": [],
 "spread": 8.5,
 "total": 224.5,
-"p_home": 0.285
+"p_home": 0.2692
 },
 "_tips": [],
 "_game_day": "2026-12-04"

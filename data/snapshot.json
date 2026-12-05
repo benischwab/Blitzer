@@ -1,22 +1,42 @@
 {
-"401909451": {
-"matchup": "SA @ DAL",
-"home": "DAL",
-"away": "SA",
+"401909452": {
+"matchup": "BOS @ DET",
+"home": "DET",
+"away": "BOS",
 "out": [
-"Caleb Martin",
-"Dereck Lively II",
-"Jayden Quaintance",
-"Marcus Sasser",
-"Sergio de Larrea",
-"Tarik Biberovic",
-"Tobias Harris"
+"Cade Cunningham",
+"Ebuka Okorie",
+"Jalen Duren",
+"Taurean Prince"
 ],
 "dtd": [],
-"spread": 8.5,
+"spread": 4.5,
+"total": 206.5,
+"p_home": 0.4013
+},
+"401909453": {
+"matchup": "MEM @ POR",
+"home": "POR",
+"away": "MEM",
+"out": [
+"Cameron Boozer",
+"Damian Lillard",
+"GG Jackson",
+"Jerami Grant",
+"Richie Saunders",
+"Robert Williams III",
+"Scotty Pippen Jr.",
+"Shaedon Sharpe",
+"Vit Krejci",
+"Yang Hansen"
+],
+"dtd": [
+"Jrue Holiday"
+],
+"spread": -3.5,
 "total": 224.5,
-"p_home": 0.2692
+"p_home": 0.5825
 },
 "_tips": [],
-"_game_day": "2026-12-04"
+"_game_day": "2026-12-05"
 }

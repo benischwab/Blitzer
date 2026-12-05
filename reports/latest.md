@@ -1,11 +1,6 @@
-# NBA-Tipps für die Nacht 04.12.–05.12.2026
+# NBA-Tipps für die Nacht 05.12.–06.12.2026
 
-Stand: Sa 05.12. 02:57 Uhr · 1 Spiele · Datenbasis: 325 Saisonspiele · Heimvorteil 1.6 Pkt · Liga-Schnitt 112.4 Pkt/Team
-
-## Änderungen seit dem letzten Bericht
-- SA @ DAL: Caleb Martin fällt NEU aus
-- SA @ DAL: Marcus Sasser fällt NEU aus
-- SA @ DAL: Tobi Lawal wieder dabei / nicht mehr out
+Stand: Sa 05.12. 04:37 Uhr · 2 Spiele · Datenbasis: 325 Saisonspiele · Heimvorteil 1.6 Pkt · Liga-Schnitt 112.4 Pkt/Team
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -15,7 +10,8 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 
 | Tipp | Spiel | Chance | DK-Quote | EV (DK) | Mindestquote |
 |---|---|---|---|---|---|
-| – | Noch keine Buchmacher-Linien verfügbar | | | | |
+| Sieg BOS | BOS @ DET | 60% | 1.54 | -7.8% | **1.72** | _(nur mit besserer Quote)_
+| Sieg POR | MEM @ POR | 58% | 1.58 | -8.1% | **1.77** | _(nur mit besserer Quote)_
 
 **Sichere 2er-Kombi**
 - Keine passende Kombi heute.
@@ -24,17 +20,20 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 - Keine passende Kombi heute.
 
 **Sichere Spieler-Linien** (konstanteste Spieler, Chance ≈ 75 %)
-- Victor Wembanyama (SA, SA @ DAL): über 38.5 P+R+A — 77% · lohnt ab Quote **1.34**
-- Cooper Flagg (DAL, SA @ DAL): über 29.5 P+R+A — 76% · lohnt ab Quote **1.36**
-- Dylan Harper (SA, SA @ DAL): über 22.5 P+R+A — 76% · lohnt ab Quote **1.35**
-- Stephon Castle (SA, SA @ DAL): über 23.5 P+R+A — 78% · lohnt ab Quote **1.32**
-- Kyrie Irving (DAL, SA @ DAL): über 20.5 P+R+A — 75% · lohnt ab Quote **1.37**
+- Jayson Tatum (BOS, BOS @ DET): über 31.5 P+R+A — 78% · lohnt ab Quote **1.32**
+- Cedric Coward (MEM, MEM @ POR): über 22.5 P+R+A — 77% · lohnt ab Quote **1.34**
+- Paul Reed (DET, BOS @ DET): über 15.5 P+R+A — 77% · lohnt ab Quote **1.34**
+- Deni Avdija (POR, MEM @ POR): über 28.5 P+R+A — 78% · lohnt ab Quote **1.33**
+- Jrue Holiday (POR, MEM @ POR): über 16.5 P+R+A — 80% · lohnt ab Quote **1.29**
 
 _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. Lieber 2er als 4er+, und nur, wenn die Sporttip-Gesamtquote über der Mindestquote liegt._
 
 ## Auffälligkeiten (eigenes Modell ≠ Buchmacher)
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
-- Keine grossen Abweichungen – Markt und Modell sind sich einig.
+- MEM @ POR: Under 224.5 — Modell-Total 219.0 (60%)
+- MEM @ POR: Sieg MEM — Modell 48% vs. Markt 39%
+- BOS @ DET: Sieg DET — Modell 46% vs. Markt 38%
+- BOS @ DET: Handicap DET +4.5 — Modell 58%
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 138/215 richtig (64%), Brier 0.216
@@ -66,27 +65,49 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 
 ## Spiele
 
-### SA @ DAL — Sa 03:30 Uhr
-**Sieg:** DAL 27% (faire Quote 3.71) · SA 73% (1.37) — Markt DAL 26%
-**Prognose:** DAL 107.7 – SA 116.0 (Diff. SA +8.3, Total 223.7)
-**Handicap** DAL +8.5: DAL deckt 51% · SA -8.5 deckt 49%
-**Over/Under 224.5:** Over 48% (2.07) · Under 52% (1.94)
-**Total-Faustregel:** Over lohnt bis 219.5 · Under lohnt ab 227.5 (≥57%)
-**Form (letzte 5):** DAL SSSNN (-1.4) · SA NSSNS (+4.6)
-_DAL out: Marcus Sasser*, Caleb Martin*, Tarik Biberovic, Dereck Lively II, Sergio de Larrea · SA out: Tobias Harris*, Jayden Quaintance_ (* = Meldung der letzten 24 h)
-> 📰 Klay Thompson passes Ray Allen: The sharpshooter's journey to No. 3 all time
-> 📰 2027 NBA mock draft: Projecting all 30 first-round picks
+### BOS @ DET — So 01:30 Uhr
+**Sieg:** DET 40% (faire Quote 2.49) · BOS 60% (1.67) — Markt DET 38%
+**Prognose:** DET 101.5 – BOS 105.1 (Diff. BOS +3.6, Total 206.6)
+**Handicap** DET +4.5: DET deckt 53% · BOS -4.5 deckt 47%
+**Over/Under 206.5:** Over 50% (1.99) · Under 50% (2.01)
+**Total-Faustregel:** Over lohnt bis 202.5 · Under lohnt ab 210.5 (≥57%)
+**Form (letzte 5):** DET SSNSS (+9.4) · BOS SNNSS (+4.6)
+_DET out: Ebuka Okorie*, Cade Cunningham*, Jalen Duren, Taurean Prince_ (* = Meldung der letzten 24 h)
+> 📰 2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates
+> 📰 Pistons' Cade Cunningham ruled out for NBA Cup game vs. Celtics
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
-| Cooper Flagg (DAL) | 34 | 23.9 (20.5 / 24.5) | 6.4 | 7.1 | 1.6 | 37.6 |
-| Kyrie Irving (DAL) | 32 | 18.9 (15.5 / 19.5) | 3.8 | 5.0 | 2.5 | 27.8 |
-| P.J. Washington (DAL) | 29 | 13.0 (10.5 / 13.5) | 6.5 | 1.2 | 2.1 | 20.7 |
-| Naji Marshall (DAL) | 23 | 9.6 (7.5 / 10.5) | 2.5 | 3.0 | 0.9 | 15.1 |
-| Victor Wembanyama (SA) | 32 | 32.6 (28.5 / 33.5) | 12.9 | 3.3 | 2.3 | 48.7 |
-| Dylan Harper (SA) | 30 | 19.7 (16.5 / 20.5) | 5.1 | 4.4 | 1.1 | 29.2 |
-| Stephon Castle (SA) | 32 | 19.2 (16.5 / 20.5) | 5.6 | 7.5 | 2.8 | 32.3 |
-| Devin Vassell (SA) | 31 | 12.3 (9.5 / 12.5) | 3.8 | 3.3 | 2.1 | 19.4 |
+| Isaiah Joe (DET) | 25 | 14.7 (11.5 / 15.5) | 2.4 | 2.7 | 3.0 | 20.0 |
+| Daniss Jenkins (DET) | 33 | 13.3 (9.5 / 13.5) | 3.7 | 4.4 | 1.7 | 21.4 |
+| John Collins (DET) | 25 | 11.9 (7.5 / 11.5) | 5.0 | 0.8 | 1.6 | 17.8 |
+| Paul Reed (DET) | 26 | 11.0 (8.5 / 11.5) | 6.9 | 2.0 | 0.4 | 19.9 |
+| Jayson Tatum (BOS) | 35 | 23.9 (21.5 / 24.5) | 7.7 | 6.8 | 2.4 | 38.4 |
+| Paul George (BOS) | 30 | 17.5 (13.5 / 17.5) | 4.6 | 4.0 | 2.9 | 26.2 |
+| Derrick White (BOS) | 30 | 12.3 (10.5 / 12.5) | 3.2 | 4.7 | 1.9 | 20.2 |
+| Payton Pritchard (BOS) | 28 | 12.2 (9.5 / 12.5) | 2.9 | 4.3 | 2.4 | 19.5 |
+
+### MEM @ POR — So 04:00 Uhr
+**Sieg:** POR 58% (faire Quote 1.72) · MEM 42% (2.39) — Markt POR 61%
+**Prognose:** POR 112.8 – MEM 110.1 (Diff. POR +2.7, Total 222.9)
+**Handicap** POR -3.5: POR deckt 48% · MEM +3.5 deckt 52%
+**Over/Under 224.5:** Over 46% (2.15) · Under 54% (1.87)
+**Total-Faustregel:** Over lohnt bis 219.5 · Under lohnt ab 226.5 (≥57%)
+**Form (letzte 5):** POR SSSNS (+6.0) · MEM SSNNN (+0.2)
+_POR out: Yang Hansen*, Robert Williams III*, Damian Lillard*, Vit Krejci, Shaedon Sharpe · POR fraglich: Jrue Holiday* · MEM out: Scotty Pippen Jr., Cameron Boozer, Jerami Grant, GG Jackson, Richie Saunders_ (* = Meldung der letzten 24 h)
+> 📰 2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates
+> 📰 Trail Blazers president of business operations Dewayne Hankins to step down
+
+| Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
+|---|---|---|---|---|---|---|
+| Deni Avdija (POR) | 32 | 23.3 (20.5 / 24.5) | 7.7 | 6.1 | 2.1 | 37.1 |
+| Jrue Holiday (POR) | 29 | 13.7 (11.5 / 14.5) | 3.9 | 4.7 | 2.3 | 22.4 |
+| Scoot Henderson (POR) | 26 | 13.2 (9.5 / 13.5) | 3.0 | 2.2 | 1.5 | 18.6 |
+| Toumani Camara (POR) | 32 | 12.7 (9.5 / 12.5) | 4.9 | 1.4 | 2.5 | 18.9 |
+| Ty Jerome (MEM) | 29 | 19.6 (16.5 / 20.5) | 3.4 | 4.7 | 2.1 | 27.8 |
+| Cedric Coward (MEM) | 29 | 16.5 (14.5 / 17.5) | 7.8 | 3.4 | 2.2 | 27.6 |
+| Cam Spencer (MEM) | 25 | 13.1 (10.5 / 13.5) | 3.1 | 5.8 | 1.8 | 22.0 |
+| Jaylen Wells (MEM) | 26 | 10.6 (7.5 / 10.5) | 3.3 | 1.1 | 1.9 | 15.1 |
 
 ---
 _Wahrscheinlichkeiten = 70% Buchmacherlinie (DraftKings via ESPN) + 30% eigenes Modell (Team-Ratings, Heimvorteil, Back-to-Back, Ausfälle). Spieler-Linien: 'Over bis X' = bis zu dieser Linie liegt P(Over) ≥ 57%. Keine Garantie – Wetten mit Verlustrisiko, nur mit Geld, das du verlieren kannst._

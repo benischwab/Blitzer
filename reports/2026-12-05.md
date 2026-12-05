@@ -1,6 +1,6 @@
 # NBA-Tipps für die Nacht 05.12.–06.12.2026
 
-Stand: Sa 05.12. 04:37 Uhr · 2 Spiele · Datenbasis: 325 Saisonspiele · Heimvorteil 1.6 Pkt · Liga-Schnitt 112.4 Pkt/Team
+Stand: Sa 05.12. 05:34 Uhr · 2 Spiele · Datenbasis: 325 Saisonspiele · Heimvorteil 1.6 Pkt · Liga-Schnitt 112.4 Pkt/Team
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -10,8 +10,8 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 
 | Tipp | Spiel | Chance | DK-Quote | EV (DK) | Mindestquote |
 |---|---|---|---|---|---|
+| Sieg POR | MEM @ POR | 57% | 1.62 | -7.5% | **1.80** | _(nur mit besserer Quote)_
 | Sieg BOS | BOS @ DET | 60% | 1.54 | -7.8% | **1.72** | _(nur mit besserer Quote)_
-| Sieg POR | MEM @ POR | 58% | 1.58 | -8.1% | **1.77** | _(nur mit besserer Quote)_
 
 **Sichere 2er-Kombi**
 - Keine passende Kombi heute.
@@ -31,9 +31,9 @@ _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. L
 ## Auffälligkeiten (eigenes Modell ≠ Buchmacher)
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
 - MEM @ POR: Under 224.5 — Modell-Total 219.0 (60%)
-- MEM @ POR: Sieg MEM — Modell 48% vs. Markt 39%
 - BOS @ DET: Sieg DET — Modell 46% vs. Markt 38%
 - BOS @ DET: Handicap DET +4.5 — Modell 58%
+- MEM @ POR: Sieg MEM — Modell 48% vs. Markt 41%
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 138/215 richtig (64%), Brier 0.216
@@ -88,7 +88,7 @@ _DET out: Ebuka Okorie*, Cade Cunningham*, Jalen Duren, Taurean Prince_ (* = Mel
 | Payton Pritchard (BOS) | 28 | 12.2 (9.5 / 12.5) | 2.9 | 4.3 | 2.4 | 19.5 |
 
 ### MEM @ POR — So 04:00 Uhr
-**Sieg:** POR 58% (faire Quote 1.72) · MEM 42% (2.39) — Markt POR 61%
+**Sieg:** POR 57% (faire Quote 1.75) · MEM 43% (2.34) — Markt POR 59%
 **Prognose:** POR 112.8 – MEM 110.1 (Diff. POR +2.7, Total 222.9)
 **Handicap** POR -3.5: POR deckt 48% · MEM +3.5 deckt 52%
 **Over/Under 224.5:** Over 46% (2.15) · Under 54% (1.87)

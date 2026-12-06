@@ -1,18 +1,4 @@
 {
-"401909452": {
-"matchup": "BOS @ DET",
-"home": "DET",
-"away": "BOS",
-"out": [
-"Cade Cunningham",
-"Jalen Duren",
-"Taurean Prince"
-],
-"dtd": [],
-"spread": 5.5,
-"total": 205.5,
-"p_home": 0.3859
-},
 "401909453": {
 "matchup": "MEM @ POR",
 "home": "POR",
@@ -31,7 +17,7 @@
 ],
 "dtd": [],
 "spread": -3.5,
-"total": 223.5,
+"total": 222.5,
 "p_home": 0.5583
 },
 "_tips": [],

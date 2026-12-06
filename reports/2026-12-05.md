@@ -1,6 +1,6 @@
 # NBA-Tipps für die Nacht 05.12.–06.12.2026
 
-Stand: Sa 05.12. 23:25 Uhr · 2 Spiele · Datenbasis: 327 Saisonspiele · Heimvorteil 1.7 Pkt · Liga-Schnitt 112.4 Pkt/Team
+Stand: So 06.12. 02:04 Uhr · 1 Spiele · Datenbasis: 327 Saisonspiele · Heimvorteil 1.7 Pkt · Liga-Schnitt 112.4 Pkt/Team
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -10,8 +10,7 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 
 | Tipp | Spiel | Chance | DK-Quote | EV (DK) | Mindestquote |
 |---|---|---|---|---|---|
-| Sieg BOS | BOS @ DET | 61% | 1.49 | -8.6% | **1.68** | _(nur mit besserer Quote)_
-| Sieg POR | MEM @ POR | 56% | 1.59 | -11.3% | **1.84** | _(nur mit besserer Quote)_
+| Sieg POR | MEM @ POR | 56% | 1.59 | -11.3% | **1.85** | _(nur mit besserer Quote)_
 
 **Sichere 2er-Kombi**
 - Keine passende Kombi heute.
@@ -20,11 +19,11 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 - Keine passende Kombi heute.
 
 **Sichere Spieler-Linien** (konstanteste Spieler, Chance ≈ 75 %)
-- Jayson Tatum (BOS, BOS @ DET): über 31.5 P+R+A — 78% · lohnt ab Quote **1.32**
 - Cedric Coward (MEM, MEM @ POR): über 22.5 P+R+A — 77% · lohnt ab Quote **1.34**
-- Paul Reed (DET, BOS @ DET): über 15.5 P+R+A — 77% · lohnt ab Quote **1.34**
 - Deni Avdija (POR, MEM @ POR): über 28.5 P+R+A — 78% · lohnt ab Quote **1.33**
 - Donovan Clingan (POR, MEM @ POR): über 9.5 Reb — 75% · lohnt ab Quote **1.37**
+- Cam Spencer (MEM, MEM @ POR): über 16.5 P+R+A — 77% · lohnt ab Quote **1.33**
+- Ty Jerome (MEM, MEM @ POR): über 19.5 P+R+A — 79% · lohnt ab Quote **1.31**
 
 _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. Lieber 2er als 4er+, und nur, wenn die Sporttip-Gesamtquote über der Mindestquote liegt._
 
@@ -32,9 +31,7 @@ _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. L
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
 - MEM @ POR: Sieg MEM — Modell 55% vs. Markt 40%
 - MEM @ POR: Handicap MEM +3.5 — Modell 64%
-- MEM @ POR: Under 223.5 — Modell-Total 216.5 (63%)
-- BOS @ DET: Handicap DET +5.5 — Modell 61%
-- BOS @ DET: Sieg DET — Modell 46% vs. Markt 35%
+- MEM @ POR: Under 222.5 — Modell-Total 216.5 (61%)
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 140/217 richtig (65%), Brier 0.215
@@ -53,34 +50,12 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 
 ## Spiele
 
-### BOS @ DET — So 01:30 Uhr
-**Sieg:** DET 39% (faire Quote 2.59) · BOS 61% (1.63) — Markt DET 35%
-**Prognose:** DET 100.8 – BOS 105.1 (Diff. BOS +4.3, Total 205.9)
-**Handicap** DET +5.5: DET deckt 54% · BOS -5.5 deckt 46%
-**Over/Under 205.5:** Over 51% (1.97) · Under 49% (2.03)
-**Total-Faustregel:** Over lohnt bis 202.5 · Under lohnt ab 209.5 (≥57%)
-**Form (letzte 5):** DET SSNSS (+9.4) · BOS SNNSS (+4.6)
-_DET out: Cade Cunningham, Jalen Duren, Taurean Prince_
-> 📰 2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates
-> 📰 Pistons' Cade Cunningham ruled out for NBA Cup game vs. Celtics
-
-| Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
-|---|---|---|---|---|---|---|
-| Isaiah Joe (DET) | 25 | 14.7 (11.5 / 15.5) | 2.4 | 2.7 | 3.0 | 20.0 |
-| Daniss Jenkins (DET) | 33 | 13.3 (9.5 / 13.5) | 3.7 | 4.4 | 1.7 | 21.4 |
-| John Collins (DET) | 25 | 11.9 (7.5 / 11.5) | 5.0 | 0.8 | 1.6 | 17.8 |
-| Paul Reed (DET) | 26 | 11.0 (8.5 / 11.5) | 6.9 | 2.0 | 0.4 | 19.8 |
-| Jayson Tatum (BOS) | 35 | 23.9 (21.5 / 24.5) | 7.7 | 6.8 | 2.4 | 38.4 |
-| Paul George (BOS) | 30 | 17.5 (13.5 / 17.5) | 4.6 | 4.0 | 2.9 | 26.2 |
-| Derrick White (BOS) | 30 | 12.3 (10.5 / 12.5) | 3.2 | 4.7 | 1.9 | 20.2 |
-| Payton Pritchard (BOS) | 28 | 12.2 (9.5 / 12.5) | 2.9 | 4.3 | 2.4 | 19.5 |
-
 ### MEM @ POR — So 04:00 Uhr
 **Sieg:** POR 56% (faire Quote 1.79) · MEM 44% (2.26) — Markt POR 60%
-**Prognose:** POR 111.7 – MEM 109.7 (Diff. POR +1.9, Total 221.4)
+**Prognose:** POR 111.3 – MEM 109.4 (Diff. POR +1.9, Total 220.7)
 **Handicap** POR -3.5: POR deckt 45% · MEM +3.5 deckt 55%
-**Over/Under 223.5:** Over 45% (2.20) · Under 55% (1.83)
-**Total-Faustregel:** Over lohnt bis 217.5 · Under lohnt ab 225.5 (≥57%)
+**Over/Under 222.5:** Over 46% (2.17) · Under 54% (1.86)
+**Total-Faustregel:** Over lohnt bis 216.5 · Under lohnt ab 224.5 (≥57%)
 **Form (letzte 5):** POR SSSNS (+6.0) · MEM SSNNN (+0.2)
 _POR out: Jrue Holiday*, Yang Hansen*, Damian Lillard*, Vit Krejci, Shaedon Sharpe · MEM out: Scotty Pippen Jr., Cameron Boozer, Jerami Grant, GG Jackson, Richie Saunders_ (* = Meldung der letzten 24 h)
 > 📰 2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates

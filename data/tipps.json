@@ -2778,6 +2778,97 @@
 "p_cover": 0.4518,
 "line_total": 222.5,
 "p_over": 0.4613
+},
+"401937096": {
+"p_home": 0.7743,
+"margin": 9.67,
+"total": 223.09,
+"matchup": "PHX @ HOU",
+"home": "HOU",
+"away": "PHX",
+"day": "2026-12-06",
+"home_spread": -9.5,
+"p_cover": 0.5051,
+"line_total": 221.5,
+"p_over": 0.5343
+},
+"401937097": {
+"p_home": 0.5877,
+"margin": 3.27,
+"total": 226.73,
+"matchup": "MIL @ UTAH",
+"home": "UTAH",
+"away": "MIL",
+"day": "2026-12-06",
+"home_spread": -3.5,
+"p_cover": 0.4928,
+"line_total": 229.5,
+"p_over": 0.4405
+},
+"401937098": {
+"p_home": 0.5466,
+"margin": 2.18,
+"total": 222.75,
+"matchup": "ORL @ CLE",
+"home": "CLE",
+"away": "ORL",
+"day": "2026-12-06",
+"home_spread": -2.5,
+"p_cover": 0.4903,
+"line_total": 221.5,
+"p_over": 0.527
+},
+"401937099": {
+"p_home": 0.7824,
+"margin": 10.02,
+"total": 217.93,
+"matchup": "WSH @ NY",
+"home": "NY",
+"away": "WSH",
+"day": "2026-12-06",
+"home_spread": -10.5,
+"p_cover": 0.4853,
+"line_total": 217.5,
+"p_over": 0.5092
+},
+"401937100": {
+"p_home": 0.7345,
+"margin": 8.5,
+"total": 218.9,
+"matchup": "LAC @ MIN",
+"home": "MIN",
+"away": "LAC",
+"day": "2026-12-06",
+"home_spread": -7.5,
+"p_cover": 0.5307,
+"line_total": 218.5,
+"p_over": 0.5087
+},
+"401937101": {
+"p_home": 0.4509,
+"margin": -2.23,
+"total": 224.59,
+"matchup": "LAL @ OKC",
+"home": "OKC",
+"away": "LAL",
+"day": "2026-12-06",
+"home_spread": 2.5,
+"p_cover": 0.5083,
+"line_total": 224.5,
+"p_over": 0.5019
+},
+"401937102": {
+"p_home": 0.8437,
+"margin": 12.78,
+"total": 228.21,
+"matchup": "SAC @ DEN",
+"home": "DEN",
+"away": "SAC",
+"day": "2026-12-06",
+"home_spread": -13.5,
+"p_cover": 0.4778,
+"line_total": 229.5,
+"p_over": 0.4722
 }
 },
 "singles": {
@@ -3504,7 +3595,19 @@
 }
 ],
 "2026-12-04": [],
-"2026-12-05": []
+"2026-12-05": [],
+"2026-12-06": [
+{
+"game_id": "401937097",
+"matchup": "MIL @ UTAH",
+"market": "total",
+"side": "under",
+"line": 229.5,
+"p": 0.5595,
+"dk": 1.8771929824561404,
+"label": "Under 229.5"
+}
+]
 },
 "combos": {
 "2026-11-04": [],
@@ -3689,6 +3792,7 @@
 "2026-12-01": [],
 "2026-12-02": [],
 "2026-12-04": [],
-"2026-12-05": []
+"2026-12-05": [],
+"2026-12-06": []
 }
 }

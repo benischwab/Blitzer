@@ -1,25 +1,127 @@
 {
-"401909453": {
-"matchup": "MEM @ POR",
-"home": "POR",
-"away": "MEM",
+"401937096": {
+"matchup": "PHX @ HOU",
+"home": "HOU",
+"away": "PHX",
 "out": [
-"Cameron Boozer",
-"Damian Lillard",
-"GG Jackson",
-"Jerami Grant",
-"Jrue Holiday",
-"Richie Saunders",
-"Scotty Pippen Jr.",
-"Shaedon Sharpe",
-"Vit Krejci",
-"Yang Hansen"
+"Dejounte Murray",
+"Mark Williams"
+],
+"dtd": [
+"Isaiah Crawford",
+"Tari Eason"
+],
+"spread": -9.5,
+"total": 221.5,
+"p_home": 0.7743
+},
+"401937097": {
+"matchup": "MIL @ UTAH",
+"home": "UTAH",
+"away": "MIL",
+"out": [
+"Jaren Jackson Jr.",
+"Josh Green",
+"Kasparas Jakucionis",
+"Lauri Markkanen",
+"Myles Turner",
+"Svi Mykhailiuk"
 ],
 "dtd": [],
 "spread": -3.5,
-"total": 222.5,
-"p_home": 0.5583
+"total": 229.5,
+"p_home": 0.5877
 },
-"_tips": [],
-"_game_day": "2026-12-05"
+"401937098": {
+"matchup": "ORL @ CLE",
+"home": "CLE",
+"away": "ORL",
+"out": [
+"Evan Mobley",
+"Izaiyah Nelson",
+"Jonathan Isaac",
+"Nae'Qwan Tomlin",
+"Noah Penda",
+"Norchad Omier",
+"Paolo Banchero"
+],
+"dtd": [
+"Jarrett Allen"
+],
+"spread": -2.5,
+"total": 221.5,
+"p_home": 0.5466
+},
+"401937099": {
+"matchup": "WSH @ NY",
+"home": "NY",
+"away": "WSH",
+"out": [
+"Jamir Watkins",
+"Jordan Clarkson",
+"Justin Champagnie",
+"Tristan Vukcevic"
+],
+"dtd": [
+"Deandre Ayton",
+"Felix Okpara",
+"Jaden Akins",
+"OG Anunoby"
+],
+"spread": -10.5,
+"total": 217.5,
+"p_home": 0.7824
+},
+"401937100": {
+"matchup": "LAC @ MIN",
+"home": "MIN",
+"away": "LAC",
+"out": [
+"Anthony Edwards",
+"Bradley Beal",
+"Donte DiVincenzo",
+"Jaylen Clark",
+"Jordan Miller",
+"LaMelo Ball",
+"Yanic Konan Niederhauser"
+],
+"dtd": [],
+"spread": -7.5,
+"total": 218.5,
+"p_home": 0.7345
+},
+"401937101": {
+"matchup": "LAL @ OKC",
+"home": "OKC",
+"away": "LAL",
+"out": [
+"Cason Wallace",
+"Chet Holmgren",
+"Jalen Williams",
+"Jaylin Williams",
+"Thomas Sorber"
+],
+"dtd": [],
+"spread": 2.5,
+"total": 224.5,
+"p_home": 0.4509
+},
+"401937102": {
+"matchup": "SAC @ DEN",
+"home": "DEN",
+"away": "SAC",
+"out": [
+"Ben Simmons",
+"Spencer Jones",
+"Zach LaVine"
+],
+"dtd": [],
+"spread": -13.5,
+"total": 229.5,
+"p_home": 0.8437
+},
+"_tips": [
+"Under 229.5 (MIL @ UTAH)"
+],
+"_game_day": "2026-12-06"
 }

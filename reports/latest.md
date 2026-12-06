@@ -1,6 +1,6 @@
 # NBA-Tipps für die Nacht 05.12.–06.12.2026
 
-Stand: So 06.12. 02:04 Uhr · 1 Spiele · Datenbasis: 327 Saisonspiele · Heimvorteil 1.7 Pkt · Liga-Schnitt 112.4 Pkt/Team
+Stand: So 06.12. 04:11 Uhr · 1 Spiele · Datenbasis: 327 Saisonspiele · Heimvorteil 1.7 Pkt · Liga-Schnitt 112.4 Pkt/Team
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -57,7 +57,7 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 **Over/Under 222.5:** Over 46% (2.17) · Under 54% (1.86)
 **Total-Faustregel:** Over lohnt bis 216.5 · Under lohnt ab 224.5 (≥57%)
 **Form (letzte 5):** POR SSSNS (+6.0) · MEM SSNNN (+0.2)
-_POR out: Jrue Holiday*, Yang Hansen*, Damian Lillard*, Vit Krejci, Shaedon Sharpe · MEM out: Scotty Pippen Jr., Cameron Boozer, Jerami Grant, GG Jackson, Richie Saunders_ (* = Meldung der letzten 24 h)
+_POR out: Jrue Holiday*, Yang Hansen, Damian Lillard, Vit Krejci, Shaedon Sharpe · MEM out: Scotty Pippen Jr., Cameron Boozer, Jerami Grant, GG Jackson, Richie Saunders_ (* = Meldung der letzten 24 h)
 > 📰 2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates
 > 📰 Trail Blazers president of business operations Dewayne Hankins to step down
 

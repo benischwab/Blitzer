@@ -1,20 +1,4 @@
 {
-"401937096": {
-"matchup": "PHX @ HOU",
-"home": "HOU",
-"away": "PHX",
-"out": [
-"Dejounte Murray",
-"Mark Williams"
-],
-"dtd": [
-"Isaiah Crawford",
-"Tari Eason"
-],
-"spread": -9.5,
-"total": 221.5,
-"p_home": 0.7743
-},
 "401937097": {
 "matchup": "MIL @ UTAH",
 "home": "UTAH",
@@ -22,15 +6,14 @@
 "out": [
 "Jaren Jackson Jr.",
 "Josh Green",
-"Kasparas Jakucionis",
 "Lauri Markkanen",
 "Myles Turner",
 "Svi Mykhailiuk"
 ],
 "dtd": [],
-"spread": -3.5,
-"total": 229.5,
-"p_home": 0.5877
+"spread": null,
+"total": null,
+"p_home": 0.5301
 },
 "401937098": {
 "matchup": "ORL @ CLE",
@@ -40,37 +23,36 @@
 "Evan Mobley",
 "Izaiyah Nelson",
 "Jonathan Isaac",
+"Meleek Thomas",
 "Nae'Qwan Tomlin",
 "Noah Penda",
 "Norchad Omier",
 "Paolo Banchero"
 ],
-"dtd": [
-"Jarrett Allen"
-],
-"spread": -2.5,
+"dtd": [],
+"spread": -1.5,
 "total": 221.5,
-"p_home": 0.5466
+"p_home": 0.498
 },
 "401937099": {
 "matchup": "WSH @ NY",
 "home": "NY",
 "away": "WSH",
 "out": [
+"Deandre Ayton",
 "Jamir Watkins",
 "Jordan Clarkson",
 "Justin Champagnie",
+"OG Anunoby",
 "Tristan Vukcevic"
 ],
 "dtd": [
-"Deandre Ayton",
 "Felix Okpara",
-"Jaden Akins",
-"OG Anunoby"
+"Jaden Akins"
 ],
-"spread": -10.5,
-"total": 217.5,
-"p_home": 0.7824
+"spread": -9.5,
+"total": 216.5,
+"p_home": 0.7357
 },
 "401937100": {
 "matchup": "LAC @ MIN",
@@ -80,15 +62,16 @@
 "Anthony Edwards",
 "Bradley Beal",
 "Donte DiVincenzo",
+"Jaden McDaniels",
 "Jaylen Clark",
 "Jordan Miller",
 "LaMelo Ball",
 "Yanic Konan Niederhauser"
 ],
 "dtd": [],
-"spread": -7.5,
-"total": 218.5,
-"p_home": 0.7345
+"spread": -6.5,
+"total": 217.5,
+"p_home": 0.6899
 },
 "401937101": {
 "matchup": "LAL @ OKC",
@@ -102,9 +85,9 @@
 "Thomas Sorber"
 ],
 "dtd": [],
-"spread": 2.5,
+"spread": -1.5,
 "total": 224.5,
-"p_home": 0.4509
+"p_home": 0.5048
 },
 "401937102": {
 "matchup": "SAC @ DEN",
@@ -116,12 +99,10 @@
 "Zach LaVine"
 ],
 "dtd": [],
-"spread": -13.5,
-"total": 229.5,
-"p_home": 0.8437
+"spread": -14.5,
+"total": 230.5,
+"p_home": 0.8392
 },
-"_tips": [
-"Under 229.5 (MIL @ UTAH)"
-],
+"_tips": [],
 "_game_day": "2026-12-06"
 }

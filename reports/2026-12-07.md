@@ -1,6 +1,9 @@
 # NBA-Tipps für die Nacht 07.12.–08.12.2026
 
-Stand: Mo 07.12. 04:23 Uhr · 4 Spiele · Datenbasis: 329 Saisonspiele · Heimvorteil 1.6 Pkt · Liga-Schnitt 112.3 Pkt/Team
+Stand: Mo 07.12. 05:23 Uhr · 4 Spiele · Datenbasis: 329 Saisonspiele · Heimvorteil 1.6 Pkt · Liga-Schnitt 112.3 Pkt/Team
+
+## Änderungen seit dem letzten Bericht
+- GS @ NO: Total 228.5 → 230.5
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -10,9 +13,9 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 
 | Tipp | Spiel | Chance | DK-Quote | EV (DK) | Mindestquote |
 |---|---|---|---|---|---|
-| Sieg CHI | BKN @ CHI | 58% | 1.69 | -2.5% | **1.79** | _(nur mit besserer Quote)_
-| Sieg TOR | CHA @ TOR | 66% | 1.47 | -3.0% | **1.56** | _(nur mit besserer Quote)_
-| Sieg GS | GS @ NO | 58% | 1.66 | -4.0% | **1.78** | _(nur mit besserer Quote)_
+| Sieg CHI | BKN @ CHI | 57% | 1.70 | -2.3% | **1.80** | _(nur mit besserer Quote)_
+| Sieg TOR | CHA @ TOR | 66% | 1.46 | -3.2% | **1.55** | _(nur mit besserer Quote)_
+| Sieg GS | GS @ NO | 57% | 1.68 | -3.7% | **1.79** | _(nur mit besserer Quote)_
 
 **Sichere 2er-Kombi**
 - Keine passende Kombi heute.
@@ -33,6 +36,7 @@ _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. L
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
 - MIA @ IND: Handicap MIA +1.5 — Modell 64%
 - MIA @ IND: Sieg MIA — Modell 60% vs. Markt 49%
+- BKN @ CHI: Over 230.5 — Modell-Total 235.2 (59%)
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 141/219 richtig (64%), Brier 0.216
@@ -52,7 +56,7 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 ## Spiele
 
 ### MIA @ IND — Di 01:00 Uhr
-**Sieg:** IND 48% (faire Quote 2.09) · MIA 52% (1.92) — Markt IND 51%
+**Sieg:** IND 48% (faire Quote 2.08) · MIA 52% (1.92) — Markt IND 51%
 **Prognose:** IND 117.6 – MIA 117.7 (Diff. MIA +0.0, Total 235.3)
 **Handicap** IND -1.5: IND deckt 45% · MIA +1.5 deckt 55%
 **Over/Under 236.5:** Over 47% (2.11) · Under 53% (1.90)
@@ -73,13 +77,14 @@ _IND out: Johnny Furphy*, Quenton Jackson, Ben Sheppard · MIA fraglich: Pelle L
 | Klay Thompson (MIA) | 26 | 15.7 (12.5 / 16.5) | 2.1 | 2.3 | 3.9 | 20.1 |
 
 ### CHA @ TOR — Di 01:30 Uhr
-**Sieg:** TOR 66% (faire Quote 1.51) · CHA 34% (2.96) — Markt TOR 66%
-**Prognose:** TOR 109.0 – CHA 102.5 (Diff. TOR +6.5, Total 211.4)
-**Handicap** TOR -6.5: TOR deckt 50% · CHA +6.5 deckt 50%
+**Sieg:** TOR 66% (faire Quote 1.51) · CHA 34% (2.97) — Markt TOR 66%
+**Prognose:** TOR 108.6 – CHA 102.8 (Diff. TOR +5.8, Total 211.5)
+**Handicap** TOR -5.5: TOR deckt 51% · CHA +5.5 deckt 49%
 **Over/Under 210.5:** Over 52% (1.92) · Under 48% (2.09)
 **Total-Faustregel:** Over lohnt bis 207.5 · Under lohnt ab 215.5 (≥57%)
 **Form (letzte 5):** TOR NSSNN (+3.2) · CHA NNNSN (-0.8)
 _TOR out: Trayce Jackson-Davis*, RJ Barrett*, Kawhi Leonard · CHA out: Kon Knueppel · CHA fraglich: Coby White*_ (* = Meldung der letzten 24 h)
+> 📰 Jontay Porter says NBA knew about his gambling prior to Raptors signing
 > 📰 Charlotte faces Toronto, looks to stop road losing streak
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
@@ -94,11 +99,11 @@ _TOR out: Trayce Jackson-Davis*, RJ Barrett*, Kawhi Leonard · CHA out: Kon Knue
 | Grayson Allen (CHA) | 27 | 13.9 (10.5 / 14.5) | 3.6 | 3.3 | 3.0 | 20.8 |
 
 ### BKN @ CHI — Di 02:00 Uhr
-**Sieg:** CHI 58% (faire Quote 1.74) · BKN 42% (2.36) — Markt CHI 57%
-**Prognose:** CHI 118.1 – BKN 114.6 (Diff. CHI +3.5, Total 232.6)
+**Sieg:** CHI 57% (faire Quote 1.74) · BKN 43% (2.34) — Markt CHI 56%
+**Prognose:** CHI 117.7 – BKN 114.2 (Diff. CHI +3.5, Total 231.9)
 **Handicap** CHI -3.5: CHI deckt 50% · BKN +3.5 deckt 50%
-**Over/Under 231.5:** Over 52% (1.91) · Under 48% (2.10)
-**Total-Faustregel:** Over lohnt bis 228.5 · Under lohnt ab 236.5 (≥57%)
+**Over/Under 230.5:** Over 53% (1.88) · Under 47% (2.13)
+**Total-Faustregel:** Over lohnt bis 228.5 · Under lohnt ab 235.5 (≥57%)
 **Form (letzte 5):** CHI SSSSN (+2.2) · BKN SNSNS (-3.0)
 _CHI out: Norman Powell*, Caleb Wilson · BKN out: Moritz Wagner*, Nolan Traore · BKN fraglich: Egor Demin*_ (* = Meldung der letzten 24 h)
 > 📰 Randle, Nets to visit Giddey, Bulls
@@ -115,11 +120,11 @@ _CHI out: Norman Powell*, Caleb Wilson · BKN out: Moritz Wagner*, Nolan Traore 
 | Egor Demin (BKN) | 22 | 11.0 (7.5 / 11.5) | 2.1 | 3.2 | 1.8 | 16.3 |
 
 ### GS @ NO — Di 02:00 Uhr
-**Sieg:** NO 42% (faire Quote 2.38) · GS 58% (1.73) — Markt NO 42%
-**Prognose:** NO 112.7 – GS 116.0 (Diff. GS +3.3, Total 228.7)
+**Sieg:** NO 43% (faire Quote 2.35) · GS 57% (1.74) — Markt NO 43%
+**Prognose:** NO 113.4 – GS 116.7 (Diff. GS +3.3, Total 230.1)
 **Handicap** NO +3.5: NO deckt 51% · GS -3.5 deckt 49%
-**Over/Under 228.5:** Over 50% (1.98) · Under 50% (2.02)
-**Total-Faustregel:** Over lohnt bis 224.5 · Under lohnt ab 232.5 (≥57%)
+**Over/Under 230.5:** Over 49% (2.04) · Under 51% (1.96)
+**Total-Faustregel:** Over lohnt bis 226.5 · Under lohnt ab 233.5 (≥57%)
 **Form (letzte 5):** NO NSNSN (-0.8) · GS SSNSN (-0.8)
 _NO fraglich: Bennedict Mathurin*, Karlo Matkovic*, Julian Reese · GS out: Stephen Curry, Kristaps Porzingis, Moses Moody, Jimmy Butler III_ (* = Meldung der letzten 24 h)
 > 📰 Golden State faces New Orleans on 6-game road skid

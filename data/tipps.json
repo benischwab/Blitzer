@@ -2867,7 +2867,7 @@
 "p_over": 0.4667
 },
 "401937103": {
-"p_home": 0.479,
+"p_home": 0.4797,
 "margin": -0.03,
 "total": 235.33,
 "matchup": "MIA @ IND",
@@ -2880,43 +2880,43 @@
 "p_over": 0.4748
 },
 "401937104": {
-"p_home": 0.662,
-"margin": 6.54,
+"p_home": 0.6638,
+"margin": 5.84,
 "total": 211.45,
 "matchup": "CHA @ TOR",
 "home": "TOR",
 "away": "CHA",
 "day": "2026-12-07",
-"home_spread": -6.5,
-"p_cover": 0.5014,
+"home_spread": -5.5,
+"p_cover": 0.5105,
 "line_total": 210.5,
 "p_over": 0.5205
 },
 "401937105": {
-"p_home": 0.5757,
+"p_home": 0.5732,
 "margin": 3.5,
-"total": 232.62,
+"total": 231.92,
 "matchup": "BKN @ CHI",
 "home": "CHI",
 "away": "BKN",
 "day": "2026-12-07",
 "home_spread": -3.5,
 "p_cover": 0.5001,
-"line_total": 231.5,
-"p_over": 0.5242
+"line_total": 230.5,
+"p_over": 0.5306
 },
 "401937106": {
-"p_home": 0.421,
+"p_home": 0.4251,
 "margin": -3.32,
-"total": 228.68,
+"total": 230.08,
 "matchup": "GS @ NO",
 "home": "NO",
 "away": "GS",
 "day": "2026-12-07",
 "home_spread": 3.5,
 "p_cover": 0.5056,
-"line_total": 228.5,
-"p_over": 0.504
+"line_total": 230.5,
+"p_over": 0.491
 }
 },
 "singles": {

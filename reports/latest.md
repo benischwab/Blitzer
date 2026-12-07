@@ -1,6 +1,6 @@
-# NBA-Tipps für die Nacht 06.12.–07.12.2026
+# NBA-Tipps für die Nacht 07.12.–08.12.2026
 
-Stand: Mo 07.12. 02:21 Uhr · 1 Spiele · Datenbasis: 329 Saisonspiele · Heimvorteil 1.6 Pkt · Liga-Schnitt 112.3 Pkt/Team
+Stand: Mo 07.12. 04:23 Uhr · 4 Spiele · Datenbasis: 329 Saisonspiele · Heimvorteil 1.6 Pkt · Liga-Schnitt 112.3 Pkt/Team
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -10,7 +10,9 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 
 | Tipp | Spiel | Chance | DK-Quote | EV (DK) | Mindestquote |
 |---|---|---|---|---|---|
-| – | Noch keine Buchmacher-Linien verfügbar | | | | |
+| Sieg CHI | BKN @ CHI | 58% | 1.69 | -2.5% | **1.79** | _(nur mit besserer Quote)_
+| Sieg TOR | CHA @ TOR | 66% | 1.47 | -3.0% | **1.56** | _(nur mit besserer Quote)_
+| Sieg GS | GS @ NO | 58% | 1.66 | -4.0% | **1.78** | _(nur mit besserer Quote)_
 
 **Sichere 2er-Kombi**
 - Keine passende Kombi heute.
@@ -19,19 +21,18 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 - Keine passende Kombi heute.
 
 **Sichere Spieler-Linien** (konstanteste Spieler, Chance ≈ 75 %)
-- Nikola Jokic (DEN, SAC @ DEN): über 37.5 P+R+A — 77% · lohnt ab Quote **1.34**
-- Darius Acuff Jr. (SAC, SAC @ DEN): über 28.5 P+R+A — 75% · lohnt ab Quote **1.37**
-- Jamal Murray (DEN, SAC @ DEN): über 28.5 P+R+A — 76% · lohnt ab Quote **1.36**
-- Domantas Sabonis (SAC, SAC @ DEN): über 24.5 P+R+A — 77% · lohnt ab Quote **1.34**
-- Cameron Johnson (DEN, SAC @ DEN): über 14.5 P+R+A — 76% · lohnt ab Quote **1.35**
+- Giannis Antetokounmpo (MIA, MIA @ IND): über 40.5 P+R+A — 77% · lohnt ab Quote **1.33**
+- Julius Randle (BKN, BKN @ CHI): über 27.5 P+R+A — 78% · lohnt ab Quote **1.33**
+- Davion Mitchell (MIA, MIA @ IND): über 22.5 P+R+A — 79% · lohnt ab Quote **1.30**
+- Zion Williamson (NO, GS @ NO): über 25.5 P+R+A — 78% · lohnt ab Quote **1.33**
+- Brandin Podziemski (GS, GS @ NO): über 19.5 P+R+A — 79% · lohnt ab Quote **1.30**
 
 _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. Lieber 2er als 4er+, und nur, wenn die Sporttip-Gesamtquote über der Mindestquote liegt._
 
 ## Auffälligkeiten (eigenes Modell ≠ Buchmacher)
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
-- SAC @ DEN: Under 230.5 — Modell-Total 225.3 (60%)
-- SAC @ DEN: Handicap SAC +14.5 — Modell 60%
-- SAC @ DEN: Sieg SAC — Modell 23% vs. Markt 14%
+- MIA @ IND: Handicap MIA +1.5 — Modell 64%
+- MIA @ IND: Sieg MIA — Modell 60% vs. Markt 49%
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 141/219 richtig (64%), Brier 0.216
@@ -50,25 +51,90 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 
 ## Spiele
 
-### SAC @ DEN — Mo 03:00 Uhr
-**Sieg:** DEN 84% (faire Quote 1.20) · SAC 16% (6.11) — Markt DEN 86%
-**Prognose:** DEN 121.2 – SAC 107.8 (Diff. DEN +13.4, Total 229.0)
-**Handicap** DEN -14.5: DEN deckt 47% · SAC +14.5 deckt 53%
-**Over/Under 230.5:** Over 47% (2.14) · Under 53% (1.88)
-**Total-Faustregel:** Over lohnt bis 225.5 · Under lohnt ab 232.5 (≥57%)
-**Form (letzte 5):** DEN NSNNN (-9.6) · SAC NNNNN (-15.2)
-_DEN out: Spencer Jones · SAC out: Zach LaVine, Ben Simmons_
+### MIA @ IND — Di 01:00 Uhr
+**Sieg:** IND 48% (faire Quote 2.09) · MIA 52% (1.92) — Markt IND 51%
+**Prognose:** IND 117.6 – MIA 117.7 (Diff. MIA +0.0, Total 235.3)
+**Handicap** IND -1.5: IND deckt 45% · MIA +1.5 deckt 55%
+**Over/Under 236.5:** Over 47% (2.11) · Under 53% (1.90)
+**Total-Faustregel:** Over lohnt bis 231.5 · Under lohnt ab 239.5 (≥57%)
+**Form (letzte 5):** IND SNNSS (+1.0) · MIA NSSSS (+2.0)
+_IND out: Johnny Furphy*, Quenton Jackson, Ben Sheppard · MIA fraglich: Pelle Larsson*, Giannis Antetokounmpo*_ (* = Meldung der letzten 24 h)
+> 📰 Miami faces Indiana on 4-game win streak
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
-| Jamal Murray (DEN) | 36 | 28.5 (24.5 / 29.5) | 4.3 | 4.8 | 3.2 | 37.3 |
-| Nikola Jokic (DEN) | 37 | 24.9 (22.5 / 25.5) | 11.6 | 8.8 | 1.4 | 45.4 |
-| Christian Braun (DEN) | 33 | 14.3 (11.5 / 14.5) | 4.9 | 2.8 | 1.7 | 22.0 |
-| Cameron Johnson (DEN) | 30 | 13.9 (11.5 / 14.5) | 3.2 | 2.6 | 2.2 | 19.6 |
-| Darius Acuff Jr. (SAC) | 37 | 25.4 (22.5 / 26.5) | 3.4 | 6.9 | 2.9 | 35.6 |
-| Domantas Sabonis (SAC) | 31 | 15.5 (12.5 / 16.5) | 12.7 | 4.9 | 0.2 | 33.2 |
-| De'Andre Hunter (SAC) | 35 | 13.8 (10.5 / 14.5) | 4.1 | 2.4 | 1.7 | 20.3 |
-| Keegan Murray (SAC) | 32 | 11.1 (8.5 / 11.5) | 4.8 | 1.6 | 0.9 | 17.4 |
+| Pascal Siakam (IND) | 32 | 23.6 (20.5 / 24.5) | 5.4 | 3.4 | 1.9 | 32.2 |
+| Kelly Oubre Jr. (IND) | 26 | 14.5 (12.5 / 15.5) | 3.7 | 1.0 | 1.5 | 19.2 |
+| Andrew Nembhard (IND) | 33 | 13.7 (11.5 / 14.5) | 2.3 | 7.6 | 2.0 | 23.6 |
+| Aaron Nesmith (IND) | 30 | 10.9 (8.5 / 11.5) | 4.1 | 2.4 | 1.3 | 17.4 |
+| Giannis Antetokounmpo (MIA) | 33 | 28.9 (26.5 / 30.5) | 13.0 | 4.9 | 0.6 | 46.8 |
+| Bam Adebayo (MIA) | 34 | 19.5 (16.5 / 20.5) | 9.0 | 4.1 | 1.0 | 32.6 |
+| Davion Mitchell (MIA) | 36 | 16.8 (14.5 / 17.5) | 2.5 | 9.1 | 2.3 | 28.3 |
+| Klay Thompson (MIA) | 26 | 15.7 (12.5 / 16.5) | 2.1 | 2.3 | 3.9 | 20.1 |
+
+### CHA @ TOR — Di 01:30 Uhr
+**Sieg:** TOR 66% (faire Quote 1.51) · CHA 34% (2.96) — Markt TOR 66%
+**Prognose:** TOR 109.0 – CHA 102.5 (Diff. TOR +6.5, Total 211.4)
+**Handicap** TOR -6.5: TOR deckt 50% · CHA +6.5 deckt 50%
+**Over/Under 210.5:** Over 52% (1.92) · Under 48% (2.09)
+**Total-Faustregel:** Over lohnt bis 207.5 · Under lohnt ab 215.5 (≥57%)
+**Form (letzte 5):** TOR NSSNN (+3.2) · CHA NNNSN (-0.8)
+_TOR out: Trayce Jackson-Davis*, RJ Barrett*, Kawhi Leonard · CHA out: Kon Knueppel · CHA fraglich: Coby White*_ (* = Meldung der letzten 24 h)
+> 📰 Charlotte faces Toronto, looks to stop road losing streak
+
+| Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
+|---|---|---|---|---|---|---|
+| Scottie Barnes (TOR) | 36 | 29.0 (25.5 / 30.5) | 6.2 | 5.4 | 1.3 | 40.8 |
+| Immanuel Quickley (TOR) | 33 | 17.6 (15.5 / 18.5) | 3.7 | 7.9 | 2.8 | 29.2 |
+| Ja'Kobe Walter (TOR) | 31 | 11.4 (8.5 / 11.5) | 3.6 | 1.9 | 2.1 | 16.9 |
+| Jakob Poeltl (TOR) | 27 | 10.4 (7.5 / 10.5) | 7.8 | 2.4 | 0.0 | 20.6 |
+| Coby White (CHA) | 25 | 19.6 (15.5 / 20.5) | 2.8 | 3.9 | 2.7 | 26.3 |
+| Brandon Miller (CHA) | 32 | 18.6 (14.5 / 18.5) | 3.7 | 3.1 | 2.7 | 25.5 |
+| Naz Reid (CHA) | 33 | 17.6 (15.5 / 18.5) | 7.5 | 2.5 | 2.1 | 27.6 |
+| Grayson Allen (CHA) | 27 | 13.9 (10.5 / 14.5) | 3.6 | 3.3 | 3.0 | 20.8 |
+
+### BKN @ CHI — Di 02:00 Uhr
+**Sieg:** CHI 58% (faire Quote 1.74) · BKN 42% (2.36) — Markt CHI 57%
+**Prognose:** CHI 118.1 – BKN 114.6 (Diff. CHI +3.5, Total 232.6)
+**Handicap** CHI -3.5: CHI deckt 50% · BKN +3.5 deckt 50%
+**Over/Under 231.5:** Over 52% (1.91) · Under 48% (2.10)
+**Total-Faustregel:** Over lohnt bis 228.5 · Under lohnt ab 236.5 (≥57%)
+**Form (letzte 5):** CHI SSSSN (+2.2) · BKN SNSNS (-3.0)
+_CHI out: Norman Powell*, Caleb Wilson · BKN out: Moritz Wagner*, Nolan Traore · BKN fraglich: Egor Demin*_ (* = Meldung der letzten 24 h)
+> 📰 Randle, Nets to visit Giddey, Bulls
+
+| Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
+|---|---|---|---|---|---|---|
+| Matas Buzelis (CHI) | 30 | 18.7 (16.5 / 19.5) | 5.1 | 1.8 | 2.3 | 25.4 |
+| Jalen Smith (CHI) | 27 | 15.9 (13.5 / 16.5) | 7.4 | 2.8 | 2.7 | 26.0 |
+| Buddy Hield (CHI) | 23 | 13.1 (9.5 / 13.5) | 3.8 | 2.3 | 3.3 | 19.2 |
+| Josh Giddey (CHI) | 29 | 11.0 (8.5 / 11.5) | 6.8 | 9.5 | 1.1 | 27.5 |
+| Julius Randle (BKN) | 34 | 23.6 (21.5 / 24.5) | 5.7 | 4.5 | 1.8 | 33.7 |
+| Michael Porter Jr. (BKN) | 34 | 21.6 (18.5 / 22.5) | 6.7 | 2.2 | 3.6 | 30.3 |
+| Mikel Brown Jr. (BKN) | 25 | 14.2 (11.5 / 14.5) | 2.2 | 3.7 | 2.4 | 20.1 |
+| Egor Demin (BKN) | 22 | 11.0 (7.5 / 11.5) | 2.1 | 3.2 | 1.8 | 16.3 |
+
+### GS @ NO — Di 02:00 Uhr
+**Sieg:** NO 42% (faire Quote 2.38) · GS 58% (1.73) — Markt NO 42%
+**Prognose:** NO 112.7 – GS 116.0 (Diff. GS +3.3, Total 228.7)
+**Handicap** NO +3.5: NO deckt 51% · GS -3.5 deckt 49%
+**Over/Under 228.5:** Over 50% (1.98) · Under 50% (2.02)
+**Total-Faustregel:** Over lohnt bis 224.5 · Under lohnt ab 232.5 (≥57%)
+**Form (letzte 5):** NO NSNSN (-0.8) · GS SSNSN (-0.8)
+_NO fraglich: Bennedict Mathurin*, Karlo Matkovic*, Julian Reese · GS out: Stephen Curry, Kristaps Porzingis, Moses Moody, Jimmy Butler III_ (* = Meldung der letzten 24 h)
+> 📰 Golden State faces New Orleans on 6-game road skid
+> 📰 Sources: Warriors expect Stephen Curry back vs. Pelicans on Monday
+
+| Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
+|---|---|---|---|---|---|---|
+| Zion Williamson (NO) | 34 | 22.9 (20.5 / 23.5) | 6.2 | 3.3 | 0.4 | 32.4 |
+| Trey Murphy III (NO) | 33 | 18.3 (15.5 / 19.5) | 5.0 | 2.8 | 2.5 | 26.2 |
+| Jeremiah Fears (NO) | 33 | 16.5 (13.5 / 17.5) | 4.8 | 6.3 | 0.9 | 27.6 |
+| Saddiq Bey (NO) | 32 | 14.6 (11.5 / 15.5) | 4.9 | 2.8 | 2.0 | 22.3 |
+| Yaxel Lendeborg (GS) | 32 | 20.0 (16.5 / 20.5) | 7.5 | 3.5 | 2.0 | 31.0 |
+| Brandin Podziemski (GS) | 33 | 17.8 (15.5 / 18.5) | 4.1 | 3.5 | 3.0 | 25.3 |
+| De'Anthony Melton (GS) | 24 | 10.5 (6.5 / 10.5) | 3.8 | 3.9 | 2.4 | 18.2 |
+| Draymond Green (GS) | 25 | 4.8 (3.5 / 5.5) | 4.2 | 5.0 | 0.9 | 14.2 |
 
 ---
 _Wahrscheinlichkeiten = 70% Buchmacherlinie (DraftKings via ESPN) + 30% eigenes Modell (Team-Ratings, Heimvorteil, Back-to-Back, Ausfälle). Spieler-Linien: 'Over bis X' = bis zu dieser Linie liegt P(Over) ≥ 57%. Keine Garantie – Wetten mit Verlustrisiko, nur mit Geld, das du verlieren kannst._

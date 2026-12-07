@@ -1,18 +1,74 @@
 {
-"401937102": {
-"matchup": "SAC @ DEN",
-"home": "DEN",
-"away": "SAC",
+"401937103": {
+"matchup": "MIA @ IND",
+"home": "IND",
+"away": "MIA",
 "out": [
-"Ben Simmons",
-"Spencer Jones",
-"Zach LaVine"
+"Ben Sheppard",
+"Johnny Furphy",
+"Quenton Jackson"
 ],
-"dtd": [],
-"spread": -14.5,
-"total": 230.5,
-"p_home": 0.8364
+"dtd": [
+"Giannis Antetokounmpo",
+"Pelle Larsson"
+],
+"spread": -1.5,
+"total": 236.5,
+"p_home": 0.479
+},
+"401937104": {
+"matchup": "CHA @ TOR",
+"home": "TOR",
+"away": "CHA",
+"out": [
+"Kawhi Leonard",
+"Kon Knueppel",
+"RJ Barrett",
+"Trayce Jackson-Davis"
+],
+"dtd": [
+"Coby White"
+],
+"spread": -6.5,
+"total": 210.5,
+"p_home": 0.662
+},
+"401937105": {
+"matchup": "BKN @ CHI",
+"home": "CHI",
+"away": "BKN",
+"out": [
+"Caleb Wilson",
+"Moritz Wagner",
+"Nolan Traore",
+"Norman Powell"
+],
+"dtd": [
+"Egor Demin"
+],
+"spread": -3.5,
+"total": 231.5,
+"p_home": 0.5757
+},
+"401937106": {
+"matchup": "GS @ NO",
+"home": "NO",
+"away": "GS",
+"out": [
+"Jimmy Butler III",
+"Kristaps Porzingis",
+"Moses Moody",
+"Stephen Curry"
+],
+"dtd": [
+"Bennedict Mathurin",
+"Julian Reese",
+"Karlo Matkovic"
+],
+"spread": 3.5,
+"total": 228.5,
+"p_home": 0.421
 },
 "_tips": [],
-"_game_day": "2026-12-06"
+"_game_day": "2026-12-07"
 }

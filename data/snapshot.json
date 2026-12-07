@@ -1,94 +1,4 @@
 {
-"401937097": {
-"matchup": "MIL @ UTAH",
-"home": "UTAH",
-"away": "MIL",
-"out": [
-"Jaren Jackson Jr.",
-"Josh Green",
-"Lauri Markkanen",
-"Myles Turner",
-"Svi Mykhailiuk"
-],
-"dtd": [],
-"spread": null,
-"total": null,
-"p_home": 0.5301
-},
-"401937098": {
-"matchup": "ORL @ CLE",
-"home": "CLE",
-"away": "ORL",
-"out": [
-"Evan Mobley",
-"Izaiyah Nelson",
-"Jonathan Isaac",
-"Meleek Thomas",
-"Nae'Qwan Tomlin",
-"Noah Penda",
-"Norchad Omier",
-"Paolo Banchero"
-],
-"dtd": [],
-"spread": -1.5,
-"total": 221.5,
-"p_home": 0.498
-},
-"401937099": {
-"matchup": "WSH @ NY",
-"home": "NY",
-"away": "WSH",
-"out": [
-"Deandre Ayton",
-"Jamir Watkins",
-"Jordan Clarkson",
-"Justin Champagnie",
-"OG Anunoby",
-"Tristan Vukcevic"
-],
-"dtd": [
-"Felix Okpara",
-"Jaden Akins"
-],
-"spread": -9.5,
-"total": 216.5,
-"p_home": 0.7357
-},
-"401937100": {
-"matchup": "LAC @ MIN",
-"home": "MIN",
-"away": "LAC",
-"out": [
-"Anthony Edwards",
-"Bradley Beal",
-"Donte DiVincenzo",
-"Jaden McDaniels",
-"Jaylen Clark",
-"Jordan Miller",
-"LaMelo Ball",
-"Yanic Konan Niederhauser"
-],
-"dtd": [],
-"spread": -6.5,
-"total": 217.5,
-"p_home": 0.6899
-},
-"401937101": {
-"matchup": "LAL @ OKC",
-"home": "OKC",
-"away": "LAL",
-"out": [
-"Cason Wallace",
-"Chet Holmgren",
-"Jalen Williams",
-"Jaylin Williams",
-"Thomas Sorber"
-],
-"dtd": [],
-"spread": -1.5,
-"total": 224.5,
-"p_home": 0.5048
-},
 "401937102": {
 "matchup": "SAC @ DEN",
 "home": "DEN",
@@ -101,7 +11,7 @@
 "dtd": [],
 "spread": -14.5,
 "total": 230.5,
-"p_home": 0.8392
+"p_home": 0.8364
 },
 "_tips": [],
 "_game_day": "2026-12-06"

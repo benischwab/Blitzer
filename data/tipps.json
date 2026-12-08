@@ -2919,30 +2919,30 @@
 "p_over": 0.491
 },
 "401937079": {
-"p_home": 0.357,
-"margin": -5.38,
-"total": 215.38,
+"p_home": 0.3633,
+"margin": -5.35,
+"total": 215.36,
 "matchup": "BOS @ ATL",
 "home": "ATL",
 "away": "BOS",
 "day": "2026-12-08",
 "home_spread": 5.5,
-"p_cover": 0.5038,
+"p_cover": 0.5045,
 "line_total": 216.5,
-"p_over": 0.4758
+"p_over": 0.4755
 },
 "401937080": {
-"p_home": 0.3123,
-"margin": -6.43,
-"total": 220.51,
+"p_home": 0.3139,
+"margin": -6.38,
+"total": 220.49,
 "matchup": "SA @ MEM",
 "home": "MEM",
 "away": "SA",
 "day": "2026-12-08",
 "home_spread": 8.5,
-"p_cover": 0.5631,
+"p_cover": 0.5649,
 "line_total": 219.5,
-"p_over": 0.5217
+"p_over": 0.5213
 }
 },
 "singles": {
@@ -3679,8 +3679,8 @@
 "market": "spread",
 "side": "MEM",
 "line": 8.5,
-"p": 0.5631,
-"dk": 1.925925925925926,
+"p": 0.5649,
+"dk": 1.8928571428571428,
 "label": "MEM +8.5"
 }
 ]

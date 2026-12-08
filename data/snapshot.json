@@ -1,74 +1,43 @@
 {
-"401937103": {
-"matchup": "MIA @ IND",
-"home": "IND",
-"away": "MIA",
+"401937079": {
+"matchup": "BOS @ ATL",
+"home": "ATL",
+"away": "BOS",
 "out": [
-"Ben Sheppard",
-"Johnny Furphy",
-"Quenton Jackson"
+"Asa Newell",
+"CJ McCollum",
+"Henri Veesaar",
+"Luguentz Dort",
+"Mouhamed Gueye"
+],
+"dtd": [],
+"spread": 5.5,
+"total": 216.5,
+"p_home": 0.357
+},
+"401937080": {
+"matchup": "SA @ MEM",
+"home": "MEM",
+"away": "SA",
+"out": [
+"Cameron Boozer",
+"GG Jackson",
+"Jayden Quaintance",
+"Jerami Grant",
+"Richie Saunders",
+"Scotty Pippen Jr.",
+"Tobias Harris"
 ],
 "dtd": [
-"Giannis Antetokounmpo",
-"Pelle Larsson"
+"Cedric Coward",
+"Ty Jerome"
 ],
-"spread": -1.5,
-"total": 236.5,
-"p_home": 0.4797
+"spread": 8.5,
+"total": 219.5,
+"p_home": 0.3123
 },
-"401937104": {
-"matchup": "CHA @ TOR",
-"home": "TOR",
-"away": "CHA",
-"out": [
-"Kawhi Leonard",
-"Kon Knueppel",
-"RJ Barrett",
-"Trayce Jackson-Davis"
+"_tips": [
+"MEM +8.5 (SA @ MEM)"
 ],
-"dtd": [
-"Coby White"
-],
-"spread": -5.5,
-"total": 210.5,
-"p_home": 0.6638
-},
-"401937105": {
-"matchup": "BKN @ CHI",
-"home": "CHI",
-"away": "BKN",
-"out": [
-"Caleb Wilson",
-"Moritz Wagner",
-"Nolan Traore",
-"Norman Powell"
-],
-"dtd": [
-"Egor Demin"
-],
-"spread": -3.5,
-"total": 230.5,
-"p_home": 0.5732
-},
-"401937106": {
-"matchup": "GS @ NO",
-"home": "NO",
-"away": "GS",
-"out": [
-"Jimmy Butler III",
-"Kristaps Porzingis",
-"Moses Moody",
-"Stephen Curry"
-],
-"dtd": [
-"Bennedict Mathurin",
-"Julian Reese",
-"Karlo Matkovic"
-],
-"spread": 3.5,
-"total": 230.5,
-"p_home": 0.4251
-},
-"_tips": [],
-"_game_day": "2026-12-07"
+"_game_day": "2026-12-08"
 }

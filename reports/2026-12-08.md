@@ -1,6 +1,6 @@
 # NBA-Tipps für die Nacht 08.12.–09.12.2026
 
-Stand: Di 08.12. 08:38 Uhr · 2 Spiele · Datenbasis: 340 Saisonspiele · Heimvorteil 1.6 Pkt · Liga-Schnitt 112.4 Pkt/Team
+Stand: Di 08.12. 09:23 Uhr · 2 Spiele · Datenbasis: 340 Saisonspiele · Heimvorteil 1.6 Pkt · Liga-Schnitt 112.4 Pkt/Team
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -11,12 +11,12 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 | Tipp | Spiel | Chance | DK-Quote | EV (DK) | Mindestquote |
 |---|---|---|---|---|---|
 | MEM +8.5 | SA @ MEM | 56% | 1.89 | +6.9% | **1.82** |
-| Sieg BOS | BOS @ ATL | 64% | 1.51 | -4.0% | **1.62** | _(nur mit besserer Quote)_
+| Sieg BOS | BOS @ ATL | 64% | 1.49 | -4.4% | **1.60** | _(nur mit besserer Quote)_
 
 **Sichere 2er-Kombi**
 - Sieg SA (SA @ MEM) — 69%, DK 1.28
-- Sieg BOS (BOS @ ATL) — 64%, DK 1.51
-- **Trefferchance 44%** · DK-Quote 1.93 (-15.5%) · **lohnt ab Sporttip-Gesamtquote 2.36** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
+- Sieg BOS (BOS @ ATL) — 64%, DK 1.49
+- **Trefferchance 44%** · DK-Quote 1.91 (-15.9%) · **lohnt ab Sporttip-Gesamtquote 2.34** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
 
 **3er-Kombi (höhere Quote)**
 - Keine passende Kombi heute.
@@ -55,7 +55,7 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 ## Spiele
 
 ### BOS @ ATL — Mi 01:00 Uhr
-**Sieg:** ATL 36% (faire Quote 2.75) · BOS 64% (1.57) — Markt ATL 36%
+**Sieg:** ATL 36% (faire Quote 2.80) · BOS 64% (1.56) — Markt ATL 35%
 **Prognose:** ATL 105.0 – BOS 110.4 (Diff. BOS +5.4, Total 215.4)
 **Handicap** ATL +5.5: ATL deckt 50% · BOS -5.5 deckt 50%
 **Over/Under 216.5:** Over 48% (2.10) · Under 52% (1.91)

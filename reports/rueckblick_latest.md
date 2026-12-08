@@ -1,13 +1,10 @@
-## Rückblick: Nacht 06.12.–07.12.
+## Rückblick: Nacht 07.12.–08.12.
 
 | Spiel | Prognose | Resultat | Sieger | Total (Prog./Ist) | O/U-Linie |
 |---|---|---|---|---|---|
-| PHX @ HOU | HOU 77% · PHX 107–116 HOU | PHX 110–121 HOU | ✅ | 223 / 231 (+8) | Over 221.5 (53%) ✅ |
-| MIL @ UTAH | UTAH 53% · MIL 110–112 UTAH | MIL 109–136 UTAH | ✅ | 222 / 245 (+23) | – |
-| ORL @ CLE | ORL 50% · ORL 111–111 CLE | ORL 118–105 CLE | ✅ | 222 / 223 (+1) | Over 221.5 (51%) ✅ |
-| WSH @ NY | NY 74% · WSH 104–113 NY | WSH 115–112 NY | ❌ | 217 / 227 (+10) | Over 216.5 (50%) ✅ |
-| LAC @ MIN | MIN 69% · LAC 105–112 MIN | LAC 104–105 MIN | ✅ | 217 / 209 (-8) | Under 217.5 (51%) ✅ |
-| LAL @ OKC | OKC 50% · LAL 112–113 OKC | LAL 117–113 OKC | ❌ | 225 / 230 (+5) | Over 224.5 (50%) ✅ |
-| SAC @ DEN | DEN 84% · SAC 108–121 DEN | SAC 102–115 DEN | ✅ | 229 / 217 (-12) | Under 230.5 (53%) ✅ |
+| MIA @ IND | MIA 52% · MIA 118–118 IND | MIA 110–138 IND | ❌ | 235 / 248 (+13) | Under 236.5 (53%) ❌ |
+| CHA @ TOR | TOR 66% · CHA 103–109 TOR | CHA 111–117 TOR | ✅ | 211 / 228 (+17) | Over 210.5 (52%) ✅ |
+| BKN @ CHI | CHI 57% · BKN 114–118 CHI | BKN 118–91 CHI | ❌ | 232 / 209 (-23) | Over 230.5 (53%) ❌ |
+| GS @ NO | GS 57% · GS 117–113 NO | GS 120–119 NO | ✅ | 230 / 239 (+9) | Under 230.5 (51%) ❌ |
 
-**Sieger richtig:** 5/7 (71%) · **Mittlerer Fehler:** Differenz 9.0 Pkt, Total 9.7 Pkt · **Over/Under:** 6/6
+**Sieger richtig:** 2/4 (50%) · **Mittlerer Fehler:** Differenz 15.3 Pkt, Total 15.3 Pkt · **Over/Under:** 1/4

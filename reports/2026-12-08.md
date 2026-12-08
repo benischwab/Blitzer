@@ -1,6 +1,6 @@
 # NBA-Tipps für die Nacht 08.12.–09.12.2026
 
-Stand: Di 08.12. 07:29 Uhr · 2 Spiele · Datenbasis: 340 Saisonspiele · Heimvorteil 1.6 Pkt · Liga-Schnitt 112.4 Pkt/Team
+Stand: Di 08.12. 08:38 Uhr · 2 Spiele · Datenbasis: 340 Saisonspiele · Heimvorteil 1.6 Pkt · Liga-Schnitt 112.4 Pkt/Team
 
 ## Wett-Vorschläge: sicher und profitabel
 

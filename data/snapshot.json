@@ -13,7 +13,7 @@
 ],
 "spread": null,
 "total": null,
-"p_home": 0.369
+"p_home": 0.3659
 },
 "401937108": {
 "matchup": "CHI @ ORL",
@@ -32,7 +32,7 @@
 ],
 "spread": null,
 "total": null,
-"p_home": 0.7021
+"p_home": 0.6989
 },
 "401937109": {
 "matchup": "IND @ WSH",
@@ -52,7 +52,7 @@
 ],
 "spread": null,
 "total": null,
-"p_home": 0.4691
+"p_home": 0.4672
 },
 "401938680": {
 "matchup": "DET @ PHI",
@@ -72,7 +72,7 @@
 ],
 "spread": null,
 "total": null,
-"p_home": 0.4701
+"p_home": 0.4659
 },
 "401937110": {
 "matchup": "NO @ BKN",
@@ -89,7 +89,7 @@
 ],
 "spread": null,
 "total": null,
-"p_home": 0.5473
+"p_home": 0.5433
 },
 "401937111": {
 "matchup": "CLE @ MIA",
@@ -107,7 +107,7 @@
 ],
 "spread": null,
 "total": null,
-"p_home": 0.6011
+"p_home": 0.5983
 },
 "401937112": {
 "matchup": "TOR @ MIL",
@@ -122,7 +122,7 @@
 "dtd": [],
 "spread": null,
 "total": null,
-"p_home": 0.3608
+"p_home": 0.3586
 },
 "401938765": {
 "matchup": "POR @ DAL",
@@ -144,7 +144,7 @@
 ],
 "spread": null,
 "total": null,
-"p_home": 0.4504
+"p_home": 0.4516
 },
 "401937113": {
 "matchup": "OKC @ PHX",
@@ -162,7 +162,7 @@
 "dtd": [],
 "spread": null,
 "total": null,
-"p_home": 0.4995
+"p_home": 0.4994
 },
 "401937114": {
 "matchup": "DEN @ GS",
@@ -180,7 +180,7 @@
 ],
 "spread": null,
 "total": null,
-"p_home": 0.5377
+"p_home": 0.5353
 },
 "401937115": {
 "matchup": "UTAH @ LAL",
@@ -198,7 +198,7 @@
 ],
 "spread": null,
 "total": null,
-"p_home": 0.7685
+"p_home": 0.7648
 },
 "401937116": {
 "matchup": "MIN @ SAC",
@@ -217,7 +217,7 @@
 ],
 "spread": null,
 "total": null,
-"p_home": 0.1777
+"p_home": 0.1779
 },
 "401937117": {
 "matchup": "HOU @ LAC",
@@ -231,7 +231,7 @@
 "dtd": [],
 "spread": null,
 "total": null,
-"p_home": 0.2717
+"p_home": 0.2686
 },
 "_tips": [],
 "_game_day": "2026-12-10"

@@ -1,24 +1,4 @@
-ÄNDERUNGEN:
-• NY @ CHA: Linien jetzt verfügbar (CHA +5.5, Total 206.5)
-• IND @ WSH: Linien jetzt verfügbar (WSH +4.5, Total 231.5)
-• IND @ WSH: Sieg WSH 47% → 41%
-• NO @ BKN: Linien jetzt verfügbar (BKN -1.5, Total 231.5)
-• OKC @ PHX: Linien jetzt verfügbar (PHX +2.5, Total 222.5)
-• OKC @ PHX: Sieg PHX 50% → 44%
-
-• 2er-Kombi: Sieg LAL + Sieg HOU – 56%, ab 1.84
-• 3er-Kombi: Sieg LAL + Sieg ORL + Sieg NY – 35%, ab 2.94
-
-01:00 NY@CHA: NY 66% · O206.5 51%
-01:00 CHI@ORL: ORL 70%
-01:00 IND@WSH: IND 59% · U231.5 52%
-01:00 DET@PHI: DET 53%
-01:30 NO@BKN: BKN 52% · O231.5 52%
-01:30 CLE@MIA: MIA 60%
-02:00 TOR@MIL: TOR 64%
-02:00 POR@DAL: POR 55%
-03:00 OKC@PHX: OKC 56% · O222.5 51%
-04:00 DEN@GS: GS 54%
-04:00 UTAH@LAL: LAL 76%
-04:00 MIN@SAC: MIN 82%
-04:30 HOU@LAC: HOU 73%
+Sieger 2/2 richtig · Ø-Fehler Total 13 Pkt · O/U 1/2
+✅ BOS 111–97 ATL (Prog. BOS 64%)
+✅ SA 109–91 MEM (Prog. SA 72%)
+Tipps: 0/1 · -1.00 Fr.

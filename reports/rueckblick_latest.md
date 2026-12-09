@@ -1,10 +1,12 @@
-## Rückblick: Nacht 07.12.–08.12.
+## Rückblick: Nacht 08.12.–09.12.
 
 | Spiel | Prognose | Resultat | Sieger | Total (Prog./Ist) | O/U-Linie |
 |---|---|---|---|---|---|
-| MIA @ IND | MIA 52% · MIA 118–118 IND | MIA 110–138 IND | ❌ | 235 / 248 (+13) | Under 236.5 (53%) ❌ |
-| CHA @ TOR | TOR 66% · CHA 103–109 TOR | CHA 111–117 TOR | ✅ | 211 / 228 (+17) | Over 210.5 (52%) ✅ |
-| BKN @ CHI | CHI 57% · BKN 114–118 CHI | BKN 118–91 CHI | ❌ | 232 / 209 (-23) | Over 230.5 (53%) ❌ |
-| GS @ NO | GS 57% · GS 117–113 NO | GS 120–119 NO | ✅ | 230 / 239 (+9) | Under 230.5 (51%) ❌ |
+| BOS @ ATL | BOS 64% · BOS 110–105 ATL | BOS 111–97 ATL | ✅ | 215 / 208 (-7) | Under 216.5 (52%) ✅ |
+| SA @ MEM | SA 72% · SA 113–105 MEM | SA 109–91 MEM | ✅ | 218 / 200 (-18) | Over 217.5 (51%) ❌ |
 
-**Sieger richtig:** 2/4 (50%) · **Mittlerer Fehler:** Differenz 15.3 Pkt, Total 15.3 Pkt · **Over/Under:** 1/4
+**Sieger richtig:** 2/2 (100%) · **Mittlerer Fehler:** Differenz 9.5 Pkt, Total 12.6 Pkt · **Over/Under:** 1/2
+
+**Tipps dieser Nacht:**
+- ❌ MEM +9.5 (SA @ MEM) (Quote 1.95)
+- **Ergebnis:** 0/1 getroffen · -1.00 Fr. bei 1 Fr. pro Tipp (DK-Quoten)

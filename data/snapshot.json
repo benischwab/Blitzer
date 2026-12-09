@@ -1,20 +1,4 @@
 {
-"401937079": {
-"matchup": "BOS @ ATL",
-"home": "ATL",
-"away": "BOS",
-"out": [
-"Asa Newell",
-"CJ McCollum",
-"Henri Veesaar",
-"Luguentz Dort",
-"Mouhamed Gueye"
-],
-"dtd": [],
-"spread": 5.5,
-"total": 216.5,
-"p_home": 0.3576
-},
 "401937080": {
 "matchup": "SA @ MEM",
 "home": "MEM",
@@ -24,20 +8,21 @@
 "GG Jackson",
 "Jayden Quaintance",
 "Jerami Grant",
+"Luke Kornet",
 "Richie Saunders",
 "Scotty Pippen Jr.",
-"Tobias Harris"
-],
-"dtd": [
-"Cedric Coward",
+"Tobias Harris",
 "Ty Jerome"
 ],
-"spread": 8.5,
-"total": 219.5,
-"p_home": 0.3139
+"dtd": [
+"Cedric Coward"
+],
+"spread": 9.5,
+"total": 217.5,
+"p_home": 0.2813
 },
 "_tips": [
-"MEM +8.5 (SA @ MEM)"
+"MEM +9.5 (SA @ MEM)"
 ],
 "_game_day": "2026-12-08"
 }

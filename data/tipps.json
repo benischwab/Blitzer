@@ -2932,17 +2932,17 @@
 "p_over": 0.4755
 },
 "401937080": {
-"p_home": 0.3139,
-"margin": -6.38,
-"total": 220.49,
+"p_home": 0.2813,
+"margin": -7.68,
+"total": 217.89,
 "matchup": "SA @ MEM",
 "home": "MEM",
 "away": "SA",
 "day": "2026-12-08",
-"home_spread": 8.5,
-"p_cover": 0.5649,
-"line_total": 219.5,
-"p_over": 0.5213
+"home_spread": 9.5,
+"p_cover": 0.5557,
+"line_total": 217.5,
+"p_over": 0.5083
 }
 },
 "singles": {
@@ -3678,10 +3678,10 @@
 "matchup": "SA @ MEM",
 "market": "spread",
 "side": "MEM",
-"line": 8.5,
-"p": 0.5649,
-"dk": 1.8928571428571428,
-"label": "MEM +8.5"
+"line": 9.5,
+"p": 0.5557,
+"dk": 1.9523809523809523,
+"label": "MEM +9.5"
 }
 ]
 },

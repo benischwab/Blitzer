@@ -2943,6 +2943,123 @@
 "p_cover": 0.5557,
 "line_total": 217.5,
 "p_over": 0.5083
+},
+"401937107": {
+"p_home": 0.369,
+"margin": -4.85,
+"total": 208.74,
+"matchup": "NY @ CHA",
+"home": "CHA",
+"away": "NY",
+"day": "2026-12-10"
+},
+"401937108": {
+"p_home": 0.7021,
+"margin": 7.69,
+"total": 225.17,
+"matchup": "CHI @ ORL",
+"home": "ORL",
+"away": "CHI",
+"day": "2026-12-10"
+},
+"401937109": {
+"p_home": 0.4691,
+"margin": -1.13,
+"total": 227.6,
+"matchup": "IND @ WSH",
+"home": "WSH",
+"away": "IND",
+"day": "2026-12-10"
+},
+"401938680": {
+"p_home": 0.4701,
+"margin": -1.09,
+"total": 214.83,
+"matchup": "DET @ PHI",
+"home": "PHI",
+"away": "DET",
+"day": "2026-12-10"
+},
+"401937110": {
+"p_home": 0.5473,
+"margin": 1.72,
+"total": 234.7,
+"matchup": "NO @ BKN",
+"home": "BKN",
+"away": "NO",
+"day": "2026-12-10"
+},
+"401937111": {
+"p_home": 0.6011,
+"margin": 3.72,
+"total": 240.33,
+"matchup": "CLE @ MIA",
+"home": "MIA",
+"away": "CLE",
+"day": "2026-12-10"
+},
+"401937112": {
+"p_home": 0.3608,
+"margin": -5.16,
+"total": 227.78,
+"matchup": "TOR @ MIL",
+"home": "MIL",
+"away": "TOR",
+"day": "2026-12-10"
+},
+"401938765": {
+"p_home": 0.4504,
+"margin": -1.81,
+"total": 219.44,
+"matchup": "POR @ DAL",
+"home": "DAL",
+"away": "POR",
+"day": "2026-12-10"
+},
+"401937113": {
+"p_home": 0.4995,
+"margin": -0.02,
+"total": 223.78,
+"matchup": "OKC @ PHX",
+"home": "PHX",
+"away": "OKC",
+"day": "2026-12-10"
+},
+"401937114": {
+"p_home": 0.5377,
+"margin": 1.37,
+"total": 224.5,
+"matchup": "DEN @ GS",
+"home": "GS",
+"away": "DEN",
+"day": "2026-12-10"
+},
+"401937115": {
+"p_home": 0.7685,
+"margin": 10.64,
+"total": 222.55,
+"matchup": "UTAH @ LAL",
+"home": "LAL",
+"away": "UTAH",
+"day": "2026-12-10"
+},
+"401937116": {
+"p_home": 0.1777,
+"margin": -13.4,
+"total": 217.65,
+"matchup": "MIN @ SAC",
+"home": "SAC",
+"away": "MIN",
+"day": "2026-12-10"
+},
+"401937117": {
+"p_home": 0.2717,
+"margin": -8.81,
+"total": 225.37,
+"matchup": "HOU @ LAC",
+"home": "LAC",
+"away": "HOU",
+"day": "2026-12-10"
 }
 },
 "singles": {
@@ -3683,7 +3800,8 @@
 "dk": 1.9523809523809523,
 "label": "MEM +9.5"
 }
-]
+],
+"2026-12-10": []
 },
 "combos": {
 "2026-11-04": [],
@@ -3871,6 +3989,7 @@
 "2026-12-05": [],
 "2026-12-06": [],
 "2026-12-07": [],
-"2026-12-08": []
+"2026-12-08": [],
+"2026-12-10": []
 }
 }

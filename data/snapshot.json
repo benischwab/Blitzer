@@ -11,9 +11,9 @@
 "Dalton Knecht",
 "OG Anunoby"
 ],
-"spread": null,
-"total": null,
-"p_home": 0.3659
+"spread": 5.5,
+"total": 206.5,
+"p_home": 0.3449
 },
 "401937108": {
 "matchup": "CHI @ ORL",
@@ -50,9 +50,9 @@
 "Deandre Ayton",
 "Felix Okpara"
 ],
-"spread": null,
-"total": null,
-"p_home": 0.4672
+"spread": 4.5,
+"total": 231.5,
+"p_home": 0.408
 },
 "401938680": {
 "matchup": "DET @ PHI",
@@ -72,7 +72,7 @@
 ],
 "spread": null,
 "total": null,
-"p_home": 0.4659
+"p_home": 0.466
 },
 "401937110": {
 "matchup": "NO @ BKN",
@@ -87,9 +87,9 @@
 "Julian Reese",
 "Karlo Matkovic"
 ],
-"spread": null,
-"total": null,
-"p_home": 0.5433
+"spread": -1.5,
+"total": 231.5,
+"p_home": 0.5207
 },
 "401937111": {
 "matchup": "CLE @ MIA",
@@ -160,9 +160,9 @@
 "Thomas Sorber"
 ],
 "dtd": [],
-"spread": null,
-"total": null,
-"p_home": 0.4994
+"spread": 2.5,
+"total": 222.5,
+"p_home": 0.4383
 },
 "401937114": {
 "matchup": "DEN @ GS",
@@ -231,7 +231,7 @@
 "dtd": [],
 "spread": null,
 "total": null,
-"p_home": 0.2686
+"p_home": 0.2687
 },
 "_tips": [],
 "_game_day": "2026-12-10"

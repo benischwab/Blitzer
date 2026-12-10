@@ -1,6 +1,6 @@
 # NBA-Tipps für die Nacht 10.12.–11.12.2026
 
-Stand: Do 10.12. 09:27 Uhr · 13 Spiele · Datenbasis: 342 Saisonspiele · Heimvorteil 1.5 Pkt · Liga-Schnitt 112.3 Pkt/Team
+Stand: Do 10.12. 11:20 Uhr · 13 Spiele · Datenbasis: 342 Saisonspiele · Heimvorteil 1.5 Pkt · Liga-Schnitt 112.3 Pkt/Team
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -15,9 +15,9 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 | Sieg NY | NY @ CHA | 64% | 1.51 | -4.1% | **1.62** | _(nur mit besserer Quote)_
 
 **Sichere 2er-Kombi**
-- Sieg HOU (HOU @ LAC) — 76%, DK 1.24
+- Sieg HOU (HOU @ LAC) — 76%, DK 1.25
 - Sieg ORL (CHI @ ORL) — 72%, DK 1.29
-- **Trefferchance 55%** · DK-Quote 1.61 (-12.1%) · **lohnt ab Sporttip-Gesamtquote 1.88** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
+- **Trefferchance 55%** · DK-Quote 1.61 (-12.0%) · **lohnt ab Sporttip-Gesamtquote 1.88** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
 
 **3er-Kombi (höhere Quote)**
 - Sieg MIN (MIN @ SAC) — 79%, DK 1.24
@@ -39,9 +39,9 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 - POR @ DAL: Under 226.5 — Modell-Total 218.0 (66%)
 - UTAH @ LAL: Under 222.5 — Modell-Total 215.5 (63%)
 - DEN @ GS: Under 231.5 — Modell-Total 224.6 (63%)
-- IND @ WSH: Handicap WSH +5.5 — Modell 62%
-- CHI @ ORL: Over 220.5 — Modell-Total 226.5 (61%)
 - IND @ WSH: Sieg WSH — Modell 47% vs. Markt 36%
+- MIN @ SAC: Handicap MIN -9.5 — Modell 60%
+- OKC @ PHX: Handicap PHX +3.5 — Modell 60%
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 150/232 richtig (65%), Brier 0.214
@@ -88,10 +88,10 @@ _CHA out: Kon Knueppel · NY out: Jordan Clarkson* · NY fraglich: OG Anunoby*, 
 
 ### CHI @ ORL — Fr 01:00 Uhr
 **Sieg:** ORL 72% (faire Quote 1.39) · CHI 28% (3.58) — Markt ORL 74%
-**Prognose:** ORL 114.7 – CHI 107.6 (Diff. ORL +7.1, Total 222.3)
+**Prognose:** ORL 115.1 – CHI 107.9 (Diff. ORL +7.1, Total 223.0)
 **Handicap** ORL -7.5: ORL deckt 49% · CHI +7.5 deckt 51%
-**Over/Under 220.5:** Over 54% (1.86) · Under 46% (2.17)
-**Total-Faustregel:** Over lohnt bis 218.5 · Under lohnt ab 226.5 (≥57%)
+**Over/Under 221.5:** Over 53% (1.88) · Under 47% (2.14)
+**Total-Faustregel:** Over lohnt bis 219.5 · Under lohnt ab 226.5 (≥57%)
 **Form (letzte 5):** ORL NSSSS (+7.0) · CHI SSSNN (-6.0)
 _ORL out: Izaiyah Nelson, Noah Penda, Jonathan Isaac, Paolo Banchero · CHI out: Caleb Wilson · CHI fraglich: Josh Giddey*_ (* = Meldung der letzten 24 h)
 > 📰 Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA
@@ -110,8 +110,8 @@ _ORL out: Izaiyah Nelson, Noah Penda, Jonathan Isaac, Paolo Banchero · CHI out:
 
 ### IND @ WSH — Fr 01:00 Uhr
 **Sieg:** WSH 39% (faire Quote 2.53) · IND 61% (1.65) — Markt WSH 36%
-**Prognose:** WSH 113.4 – IND 117.6 (Diff. IND +4.2, Total 231.0)
-**Handicap** WSH +5.5: WSH deckt 54% · IND -5.5 deckt 46%
+**Prognose:** WSH 113.8 – IND 117.3 (Diff. IND +3.5, Total 231.0)
+**Handicap** WSH +4.5: WSH deckt 53% · IND -4.5 deckt 47%
 **Over/Under 232.5:** Over 47% (2.13) · Under 53% (1.88)
 **Total-Faustregel:** Over lohnt bis 227.5 · Under lohnt ab 234.5 (≥57%)
 **Form (letzte 5):** WSH NNNNS (-10.6) · IND NNSSS (+5.6)
@@ -241,7 +241,7 @@ _DAL out: Dereck Lively II, Tarik Biberovic, Sergio de Larrea · DAL fraglich: W
 | Donovan Clingan (POR) | 29 | 11.9 (9.5 / 12.5) | 11.5 | 2.2 | 0.9 | 25.7 |
 
 ### OKC @ PHX — Fr 03:00 Uhr
-**Sieg:** PHX 43% (faire Quote 2.33) · OKC 57% (1.75) — Markt PHX 40%
+**Sieg:** PHX 43% (faire Quote 2.30) · OKC 57% (1.77) — Markt PHX 41%
 **Prognose:** PHX 109.5 – OKC 112.0 (Diff. OKC +2.5, Total 221.5)
 **Handicap** PHX +3.5: PHX deckt 53% · OKC -3.5 deckt 47%
 **Over/Under 220.5:** Over 52% (1.92) · Under 48% (2.09)
@@ -308,10 +308,10 @@ _LAL out: Luka Doncic* · LAL fraglich: Adou Thiero* · UTAH out: Lauri Markkane
 
 ### MIN @ SAC — Fr 04:00 Uhr
 **Sieg:** SAC 21% (faire Quote 4.77) · MIN 79% (1.27) — Markt SAC 22%
-**Prognose:** SAC 103.5 – MIN 114.1 (Diff. MIN +10.6, Total 217.6)
+**Prognose:** SAC 103.1 – MIN 113.8 (Diff. MIN +10.6, Total 216.9)
 **Handicap** SAC +9.5: SAC deckt 46% · MIN -9.5 deckt 54%
-**Over/Under 217.5:** Over 50% (1.99) · Under 50% (2.01)
-**Total-Faustregel:** Over lohnt bis 213.5 · Under lohnt ab 221.5 (≥57%)
+**Over/Under 216.5:** Over 51% (1.96) · Under 49% (2.04)
+**Total-Faustregel:** Over lohnt bis 213.5 · Under lohnt ab 220.5 (≥57%)
 **Form (letzte 5):** SAC NNNNN (-14.6) · MIN NSSSS (+5.0)
 _SAC out: Zach LaVine, Ben Simmons · MIN out: Jaylen Clark*, LaMelo Ball*, Donte DiVincenzo, Anthony Edwards · MIN fraglich: Joan Beringer*, Terrence Shannon Jr.*_ (* = Meldung der letzten 24 h)
 > 📰 Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA
@@ -329,11 +329,11 @@ _SAC out: Zach LaVine, Ben Simmons · MIN out: Jaylen Clark*, LaMelo Ball*, Dont
 | Terrence Shannon Jr. (MIN) | 26 | 15.1 (12.5 / 15.5) | 3.0 | 3.2 | 1.6 | 21.2 |
 
 ### HOU @ LAC — Fr 04:30 Uhr
-**Sieg:** LAC 24% (faire Quote 4.16) · HOU 76% (1.32) — Markt LAC 23%
-**Prognose:** LAC 107.0 – HOU 115.6 (Diff. HOU +8.6, Total 222.7)
+**Sieg:** LAC 24% (faire Quote 4.14) · HOU 76% (1.32) — Markt LAC 23%
+**Prognose:** LAC 106.7 – HOU 115.3 (Diff. HOU +8.6, Total 222.0)
 **Handicap** LAC +8.5: LAC deckt 50% · HOU -8.5 deckt 50%
-**Over/Under 221.5:** Over 53% (1.90) · Under 47% (2.11)
-**Total-Faustregel:** Over lohnt bis 218.5 · Under lohnt ab 226.5 (≥57%)
+**Over/Under 220.5:** Over 53% (1.88) · Under 47% (2.14)
+**Total-Faustregel:** Over lohnt bis 218.5 · Under lohnt ab 225.5 (≥57%)
 **Form (letzte 5):** LAC NNSNN (+0.8) · HOU SSSSS (+14.2)
 _LAC out: Yanic Konan Niederhauser*, Bradley Beal, Jordan Miller_ (* = Meldung der letzten 24 h)
 > 📰 Wemby headlines Big Perk's top players under 25

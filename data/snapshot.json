@@ -30,7 +30,7 @@
 "Josh Giddey"
 ],
 "spread": -7.5,
-"total": 220.5,
+"total": 221.5,
 "p_home": 0.721
 },
 "401937109": {
@@ -48,7 +48,7 @@
 "dtd": [
 "Felix Okpara"
 ],
-"spread": 5.5,
+"spread": 4.5,
 "total": 232.5,
 "p_home": 0.3948
 },
@@ -161,7 +161,7 @@
 "dtd": [],
 "spread": 3.5,
 "total": 220.5,
-"p_home": 0.4283
+"p_home": 0.4349
 },
 "401937114": {
 "matchup": "DEN @ GS",
@@ -215,7 +215,7 @@
 "Terrence Shannon Jr."
 ],
 "spread": 9.5,
-"total": 217.5,
+"total": 216.5,
 "p_home": 0.2097
 },
 "401937117": {
@@ -229,8 +229,8 @@
 ],
 "dtd": [],
 "spread": 8.5,
-"total": 221.5,
-"p_home": 0.2403
+"total": 220.5,
+"p_home": 0.2415
 },
 "_tips": [
 "Under 226.5 (POR @ DAL)"

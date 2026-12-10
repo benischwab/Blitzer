@@ -2947,7 +2947,7 @@
 "401937107": {
 "p_home": 0.3639,
 "margin": -4.63,
-"total": 208.61,
+"total": 208.62,
 "matchup": "NY @ CHA",
 "home": "CHA",
 "away": "NY",
@@ -2960,26 +2960,26 @@
 "401937108": {
 "p_home": 0.721,
 "margin": 7.12,
-"total": 222.3,
+"total": 223.0,
 "matchup": "CHI @ ORL",
 "home": "ORL",
 "away": "CHI",
 "day": "2026-12-10",
 "home_spread": -7.5,
 "p_cover": 0.4883,
-"line_total": 220.5,
-"p_over": 0.5388
+"line_total": 221.5,
+"p_over": 0.5323
 },
 "401937109": {
 "p_home": 0.3948,
-"margin": -4.2,
+"margin": -3.5,
 "total": 231.05,
 "matchup": "IND @ WSH",
 "home": "WSH",
 "away": "IND",
 "day": "2026-12-10",
-"home_spread": 5.5,
-"p_cover": 0.5398,
+"home_spread": 4.5,
+"p_cover": 0.5306,
 "line_total": 232.5,
 "p_over": 0.4687
 },
@@ -3007,7 +3007,7 @@
 "home_spread": -1.5,
 "p_cover": 0.5008,
 "line_total": 231.5,
-"p_over": 0.5209
+"p_over": 0.5208
 },
 "401937111": {
 "p_home": 0.553,
@@ -3049,7 +3049,7 @@
 "p_over": 0.4453
 },
 "401937113": {
-"p_home": 0.4283,
+"p_home": 0.4349,
 "margin": -2.45,
 "total": 221.49,
 "matchup": "OKC @ PHX",
@@ -3090,28 +3090,28 @@
 "401937116": {
 "p_home": 0.2097,
 "margin": -10.65,
-"total": 217.62,
+"total": 216.92,
 "matchup": "MIN @ SAC",
 "home": "SAC",
 "away": "MIN",
 "day": "2026-12-10",
 "home_spread": 9.5,
 "p_cover": 0.4648,
-"line_total": 217.5,
-"p_over": 0.5025
+"line_total": 216.5,
+"p_over": 0.509
 },
 "401937117": {
-"p_home": 0.2403,
+"p_home": 0.2415,
 "margin": -8.62,
-"total": 222.68,
+"total": 221.98,
 "matchup": "HOU @ LAC",
 "home": "LAC",
 "away": "HOU",
 "day": "2026-12-10",
 "home_spread": 8.5,
 "p_cover": 0.4963,
-"line_total": 221.5,
-"p_over": 0.5254
+"line_total": 220.5,
+"p_over": 0.5318
 }
 },
 "singles": {

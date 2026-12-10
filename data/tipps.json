@@ -3020,7 +3020,7 @@
 "home_spread": -1.5,
 "p_cover": 0.5194,
 "line_total": 235.5,
-"p_over": 0.5308
+"p_over": 0.5307
 },
 "401937112": {
 "p_home": 0.3135,
@@ -3031,7 +3031,7 @@
 "away": "TOR",
 "day": "2026-12-10",
 "home_spread": 6.5,
-"p_cover": 0.5117,
+"p_cover": 0.5118,
 "line_total": 226.5,
 "p_over": 0.5088
 },
@@ -3109,7 +3109,7 @@
 "away": "HOU",
 "day": "2026-12-10",
 "home_spread": 8.5,
-"p_cover": 0.4963,
+"p_cover": 0.4964,
 "line_total": 220.5,
 "p_over": 0.5318
 }

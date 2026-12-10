@@ -1,6 +1,6 @@
 # NBA-Tipps für die Nacht 10.12.–11.12.2026
 
-Stand: Do 10.12. 11:20 Uhr · 13 Spiele · Datenbasis: 342 Saisonspiele · Heimvorteil 1.5 Pkt · Liga-Schnitt 112.3 Pkt/Team
+Stand: Do 10.12. 12:23 Uhr · 13 Spiele · Datenbasis: 342 Saisonspiele · Heimvorteil 1.5 Pkt · Liga-Schnitt 112.3 Pkt/Team
 
 ## Wett-Vorschläge: sicher und profitabel
 

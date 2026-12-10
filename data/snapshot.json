@@ -11,9 +11,9 @@
 "Dalton Knecht",
 "OG Anunoby"
 ],
-"spread": 5.5,
-"total": 206.5,
-"p_home": 0.3449
+"spread": 4.5,
+"total": 207.5,
+"p_home": 0.3638
 },
 "401937108": {
 "matchup": "CHI @ ORL",
@@ -24,15 +24,14 @@
 "Izaiyah Nelson",
 "Jonathan Isaac",
 "Noah Penda",
-"Norman Powell",
 "Paolo Banchero"
 ],
 "dtd": [
 "Josh Giddey"
 ],
-"spread": null,
-"total": null,
-"p_home": 0.6989
+"spread": -7.5,
+"total": 220.5,
+"p_home": 0.721
 },
 "401937109": {
 "matchup": "IND @ WSH",
@@ -47,12 +46,11 @@
 "Tristan Vukcevic"
 ],
 "dtd": [
-"Deandre Ayton",
 "Felix Okpara"
 ],
-"spread": 4.5,
-"total": 231.5,
-"p_home": 0.408
+"spread": 5.5,
+"total": 232.5,
+"p_home": 0.3884
 },
 "401938680": {
 "matchup": "DET @ PHI",
@@ -63,16 +61,17 @@
 "Cade Cunningham",
 "Dean Wade",
 "Jalen Duren",
+"Javonte Green",
 "Jaylen Brown",
+"Paul Reed",
 "Taurean Prince"
 ],
 "dtd": [
-"Javonte Green",
-"Paul Reed"
+"Adem Bona"
 ],
-"spread": null,
-"total": null,
-"p_home": 0.466
+"spread": -5.5,
+"total": 214.5,
+"p_home": 0.6247
 },
 "401937110": {
 "matchup": "NO @ BKN",
@@ -89,13 +88,14 @@
 ],
 "spread": -1.5,
 "total": 231.5,
-"p_home": 0.5207
+"p_home": 0.5238
 },
 "401937111": {
 "matchup": "CLE @ MIA",
 "home": "MIA",
 "away": "CLE",
 "out": [
+"Craig Porter Jr.",
 "Evan Mobley",
 "Nae'Qwan Tomlin",
 "Norchad Omier"
@@ -105,9 +105,9 @@
 "Klay Thompson",
 "Meleek Thomas"
 ],
-"spread": null,
-"total": null,
-"p_home": 0.5983
+"spread": -1.5,
+"total": 235.5,
+"p_home": 0.5594
 },
 "401937112": {
 "matchup": "TOR @ MIL",
@@ -120,18 +120,18 @@
 "Trayce Jackson-Davis"
 ],
 "dtd": [],
-"spread": null,
-"total": null,
-"p_home": 0.3586
+"spread": 6.5,
+"total": 226.5,
+"p_home": 0.3135
 },
 "401938765": {
 "matchup": "POR @ DAL",
 "home": "DAL",
 "away": "POR",
 "out": [
-"Caleb Martin",
 "Damian Lillard",
 "Dereck Lively II",
+"Jrue Holiday",
 "Sergio de Larrea",
 "Shaedon Sharpe",
 "Tarik Biberovic",
@@ -139,12 +139,12 @@
 "Yang Hansen"
 ],
 "dtd": [
-"Jrue Holiday",
-"Marcus Sasser"
+"P.J. Washington",
+"Walter Clayton Jr."
 ],
-"spread": null,
-"total": null,
-"p_home": 0.4516
+"spread": -1.5,
+"total": 226.5,
+"p_home": 0.5385
 },
 "401937113": {
 "matchup": "OKC @ PHX",
@@ -153,16 +153,15 @@
 "out": [
 "Cason Wallace",
 "Chet Holmgren",
-"Dejounte Murray",
 "Jalen Williams",
 "Jaylin Williams",
 "Mark Williams",
 "Thomas Sorber"
 ],
 "dtd": [],
-"spread": 2.5,
-"total": 222.5,
-"p_home": 0.4383
+"spread": 3.5,
+"total": 220.5,
+"p_home": 0.4283
 },
 "401937114": {
 "matchup": "DEN @ GS",
@@ -175,12 +174,11 @@
 "Spencer Jones"
 ],
 "dtd": [
-"Gary Payton II",
-"Jamal Murray"
+"Gary Payton II"
 ],
-"spread": null,
-"total": null,
-"p_home": 0.5353
+"spread": 1.5,
+"total": 231.5,
+"p_home": 0.5014
 },
 "401937115": {
 "matchup": "UTAH @ LAL",
@@ -190,15 +188,15 @@
 "Jaren Jackson Jr.",
 "Josh Green",
 "Lauri Markkanen",
+"Luka Doncic",
 "Svi Mykhailiuk"
 ],
 "dtd": [
-"Austin Reaves",
-"Luka Doncic"
+"Adou Thiero"
 ],
-"spread": null,
-"total": null,
-"p_home": 0.7648
+"spread": -6.5,
+"total": 222.5,
+"p_home": 0.6508
 },
 "401937116": {
 "matchup": "MIN @ SAC",
@@ -213,11 +211,12 @@
 "Zach LaVine"
 ],
 "dtd": [
-"Jaden McDaniels"
+"Joan Beringer",
+"Terrence Shannon Jr."
 ],
-"spread": null,
-"total": null,
-"p_home": 0.1779
+"spread": 9.5,
+"total": 217.5,
+"p_home": 0.2096
 },
 "401937117": {
 "matchup": "HOU @ LAC",
@@ -229,10 +228,12 @@
 "Yanic Konan Niederhauser"
 ],
 "dtd": [],
-"spread": null,
-"total": null,
-"p_home": 0.2687
+"spread": 8.5,
+"total": 221.5,
+"p_home": 0.2402
 },
-"_tips": [],
+"_tips": [
+"Under 226.5 (POR @ DAL)"
+],
 "_game_day": "2026-12-10"
 }

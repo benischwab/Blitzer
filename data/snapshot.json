@@ -12,8 +12,8 @@
 "OG Anunoby"
 ],
 "spread": 4.5,
-"total": 207.5,
-"p_home": 0.3638
+"total": 208.5,
+"p_home": 0.3639
 },
 "401937108": {
 "matchup": "CHI @ ORL",
@@ -50,7 +50,7 @@
 ],
 "spread": 5.5,
 "total": 232.5,
-"p_home": 0.3884
+"p_home": 0.3948
 },
 "401938680": {
 "matchup": "DET @ PHI",
@@ -70,7 +70,7 @@
 "Adem Bona"
 ],
 "spread": -5.5,
-"total": 214.5,
+"total": 213.5,
 "p_home": 0.6247
 },
 "401937110": {
@@ -88,7 +88,7 @@
 ],
 "spread": -1.5,
 "total": 231.5,
-"p_home": 0.5238
+"p_home": 0.5161
 },
 "401937111": {
 "matchup": "CLE @ MIA",
@@ -107,7 +107,7 @@
 ],
 "spread": -1.5,
 "total": 235.5,
-"p_home": 0.5594
+"p_home": 0.553
 },
 "401937112": {
 "matchup": "TOR @ MIL",
@@ -216,7 +216,7 @@
 ],
 "spread": 9.5,
 "total": 217.5,
-"p_home": 0.2096
+"p_home": 0.2097
 },
 "401937117": {
 "matchup": "HOU @ LAC",
@@ -230,7 +230,7 @@
 "dtd": [],
 "spread": 8.5,
 "total": 221.5,
-"p_home": 0.2402
+"p_home": 0.2403
 },
 "_tips": [
 "Under 226.5 (POR @ DAL)"

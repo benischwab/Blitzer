@@ -1,6 +1,6 @@
 # NBA-Tipps für die Nacht 10.12.–11.12.2026
 
-Stand: Do 10.12. 06:51 Uhr · 13 Spiele · Datenbasis: 342 Saisonspiele · Heimvorteil 1.5 Pkt · Liga-Schnitt 112.3 Pkt/Team
+Stand: Do 10.12. 09:27 Uhr · 13 Spiele · Datenbasis: 342 Saisonspiele · Heimvorteil 1.5 Pkt · Liga-Schnitt 112.3 Pkt/Team
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -11,7 +11,7 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 | Tipp | Spiel | Chance | DK-Quote | EV (DK) | Mindestquote |
 |---|---|---|---|---|---|
 | Under 226.5 | POR @ DAL | 55% | 1.88 | +4.5% | **1.86** |
-| Sieg MIA | CLE @ MIA | 56% | 1.77 | -1.0% | **1.84** | _(nur mit besserer Quote)_
+| Sieg MIA | CLE @ MIA | 55% | 1.80 | -0.5% | **1.86** | _(nur mit besserer Quote)_
 | Sieg NY | NY @ CHA | 64% | 1.51 | -4.1% | **1.62** | _(nur mit besserer Quote)_
 
 **Sichere 2er-Kombi**
@@ -40,8 +40,8 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 - UTAH @ LAL: Under 222.5 — Modell-Total 215.5 (63%)
 - DEN @ GS: Under 231.5 — Modell-Total 224.6 (63%)
 - IND @ WSH: Handicap WSH +5.5 — Modell 62%
-- IND @ WSH: Sieg WSH — Modell 47% vs. Markt 35%
 - CHI @ ORL: Over 220.5 — Modell-Total 226.5 (61%)
+- IND @ WSH: Sieg WSH — Modell 47% vs. Markt 36%
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 150/232 richtig (65%), Brier 0.214
@@ -66,10 +66,10 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 
 ### NY @ CHA — Fr 01:00 Uhr
 **Sieg:** CHA 36% (faire Quote 2.75) · NY 64% (1.57) — Markt CHA 36%
-**Prognose:** CHA 101.6 – NY 106.3 (Diff. NY +4.6, Total 207.9)
+**Prognose:** CHA 102.0 – NY 106.6 (Diff. NY +4.6, Total 208.6)
 **Handicap** CHA +4.5: CHA deckt 50% · NY -4.5 deckt 50%
-**Over/Under 207.5:** Over 51% (1.97) · Under 49% (2.04)
-**Total-Faustregel:** Over lohnt bis 204.5 · Under lohnt ab 211.5 (≥57%)
+**Over/Under 208.5:** Over 50% (1.99) · Under 50% (2.01)
+**Total-Faustregel:** Over lohnt bis 204.5 · Under lohnt ab 212.5 (≥57%)
 **Form (letzte 5):** CHA NNSNN (-0.8) · NY NNNNN (-9.4)
 _CHA out: Kon Knueppel · NY out: Jordan Clarkson* · NY fraglich: OG Anunoby*, Dalton Knecht_ (* = Meldung der letzten 24 h)
 > 📰 Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA
@@ -109,7 +109,7 @@ _ORL out: Izaiyah Nelson, Noah Penda, Jonathan Isaac, Paolo Banchero · CHI out:
 | Josh Giddey (CHI) | 29 | 10.2 (7.5 / 10.5) | 6.8 | 9.5 | 1.0 | 26.3 |
 
 ### IND @ WSH — Fr 01:00 Uhr
-**Sieg:** WSH 39% (faire Quote 2.57) · IND 61% (1.64) — Markt WSH 35%
+**Sieg:** WSH 39% (faire Quote 2.53) · IND 61% (1.65) — Markt WSH 36%
 **Prognose:** WSH 113.4 – IND 117.6 (Diff. IND +4.2, Total 231.0)
 **Handicap** WSH +5.5: WSH deckt 54% · IND -5.5 deckt 46%
 **Over/Under 232.5:** Over 47% (2.13) · Under 53% (1.88)
@@ -132,10 +132,10 @@ _WSH out: Tristan Vukcevic, Justin Champagnie, Jamir Watkins · WSH fraglich: Fe
 
 ### DET @ PHI — Fr 01:00 Uhr
 **Sieg:** PHI 62% (faire Quote 1.60) · DET 38% (2.66) — Markt PHI 65%
-**Prognose:** PHI 109.1 – DET 104.4 (Diff. PHI +4.7, Total 213.5)
+**Prognose:** PHI 108.7 – DET 104.0 (Diff. PHI +4.7, Total 212.8)
 **Handicap** PHI -5.5: PHI deckt 47% · DET +5.5 deckt 53%
-**Over/Under 214.5:** Over 48% (2.09) · Under 52% (1.91)
-**Total-Faustregel:** Over lohnt bis 209.5 · Under lohnt ab 217.5 (≥57%)
+**Over/Under 213.5:** Over 48% (2.07) · Under 52% (1.94)
+**Total-Faustregel:** Over lohnt bis 208.5 · Under lohnt ab 216.5 (≥57%)
 **Form (letzte 5):** PHI SNSSN (-0.2) · DET SNSSN (+3.0)
 _PHI out: Dean Wade*, Jaylen Brown*, Ariel Hukporti · PHI fraglich: Adem Bona* · DET out: Jalen Duren*, Javonte Green*, Paul Reed*, Cade Cunningham*, Taurean Prince_ (* = Meldung der letzten 24 h)
 > 📰 Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA
@@ -153,7 +153,7 @@ _PHI out: Dean Wade*, Jaylen Brown*, Ariel Hukporti · PHI fraglich: Adem Bona* 
 | Ausar Thompson (DET) | 31 | 11.7 (9.5 / 12.5) | 7.9 | 6.1 | 0.0 | 25.7 |
 
 ### NO @ BKN — Fr 01:30 Uhr
-**Sieg:** BKN 52% (faire Quote 1.91) · NO 48% (2.10) — Markt BKN 52%
+**Sieg:** BKN 52% (faire Quote 1.94) · NO 48% (2.07) — Markt BKN 50%
 **Prognose:** BKN 117.0 – NO 115.5 (Diff. BKN +1.5, Total 232.5)
 **Handicap** BKN -1.5: BKN deckt 50% · NO +1.5 deckt 50%
 **Over/Under 231.5:** Over 52% (1.92) · Under 48% (2.09)
@@ -175,7 +175,7 @@ _BKN out: Moritz Wagner*, Nolan Traore · NO fraglich: Bennedict Mathurin*, Karl
 | Saddiq Bey (NO) | 31 | 14.5 (11.5 / 14.5) | 4.7 | 2.9 | 2.1 | 22.0 |
 
 ### CLE @ MIA — Fr 01:30 Uhr
-**Sieg:** MIA 56% (faire Quote 1.79) · CLE 44% (2.27) — Markt MIA 54%
+**Sieg:** MIA 55% (faire Quote 1.81) · CLE 45% (2.24) — Markt MIA 53%
 **Prognose:** MIA 119.5 – CLE 117.4 (Diff. MIA +2.1, Total 236.9)
 **Handicap** MIA -1.5: MIA deckt 52% · CLE +1.5 deckt 48%
 **Over/Under 235.5:** Over 53% (1.88) · Under 47% (2.13)
@@ -308,7 +308,7 @@ _LAL out: Luka Doncic* · LAL fraglich: Adou Thiero* · UTAH out: Lauri Markkane
 
 ### MIN @ SAC — Fr 04:00 Uhr
 **Sieg:** SAC 21% (faire Quote 4.77) · MIN 79% (1.27) — Markt SAC 22%
-**Prognose:** SAC 103.5 – MIN 114.1 (Diff. MIN +10.7, Total 217.6)
+**Prognose:** SAC 103.5 – MIN 114.1 (Diff. MIN +10.6, Total 217.6)
 **Handicap** SAC +9.5: SAC deckt 46% · MIN -9.5 deckt 54%
 **Over/Under 217.5:** Over 50% (1.99) · Under 50% (2.01)
 **Total-Faustregel:** Over lohnt bis 213.5 · Under lohnt ab 221.5 (≥57%)

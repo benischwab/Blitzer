@@ -1,6 +1,9 @@
 # NBA-Tipps für die Nacht 11.12.–12.12.2026
 
-Stand: Fr 11.12. 08:43 Uhr · 1 Spiele · Datenbasis: 355 Saisonspiele · Heimvorteil 1.7 Pkt · Liga-Schnitt 112.4 Pkt/Team
+Stand: Fr 11.12. 10:48 Uhr · 1 Spiele · Datenbasis: 355 Saisonspiele · Heimvorteil 1.7 Pkt · Liga-Schnitt 112.4 Pkt/Team
+
+## Änderungen seit dem letzten Bericht
+- SA @ BOS: Total 211.5 → 213.5
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -29,7 +32,8 @@ _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. L
 
 ## Auffälligkeiten (eigenes Modell ≠ Buchmacher)
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
-- SA @ BOS: Sieg BOS — Modell 52% vs. Markt 46%
+- SA @ BOS: Handicap BOS +2.5 — Modell 59%
+- SA @ BOS: Sieg BOS — Modell 52% vs. Markt 45%
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 158/245 richtig (64%), Brier 0.218
@@ -64,18 +68,18 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 ## Spiele
 
 ### SA @ BOS — Sa 02:00 Uhr
-**Sieg:** BOS 48% (faire Quote 2.10) · SA 52% (1.91) — Markt BOS 46%
-**Prognose:** BOS 105.6 – SA 106.4 (Diff. SA +0.8, Total 212.0)
-**Handicap** BOS +1.5: BOS deckt 52% · SA -1.5 deckt 48%
-**Over/Under 211.5:** Over 51% (1.96) · Under 49% (2.04)
-**Total-Faustregel:** Over lohnt bis 208.5 · Under lohnt ab 215.5 (≥57%)
+**Sieg:** BOS 47% (faire Quote 2.12) · SA 53% (1.89) — Markt BOS 45%
+**Prognose:** BOS 105.9 – SA 107.4 (Diff. SA +1.5, Total 213.4)
+**Handicap** BOS +2.5: BOS deckt 53% · SA -2.5 deckt 47%
+**Over/Under 213.5:** Over 50% (2.01) · Under 50% (1.99)
+**Total-Faustregel:** Over lohnt bis 209.5 · Under lohnt ab 217.5 (≥57%)
 **Form (letzte 5):** BOS NSSSS (+7.4) · SA SNSSS (+10.0)
 _SA out: Luke Kornet*, Tobias Harris*, Keldon Johnson*, Jayden Quaintance · SA fraglich: Dylan Harper*, Victor Wembanyama*_ (* = Meldung der letzten 24 h)
 > 📰 Celtics' Brad Stevens happy to return to Butler for NBA Cup Final
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
-| Jayson Tatum (BOS) | 35 | 25.1 (22.5 / 26.5) | 7.7 | 6.3 | 3.0 | 39.2 |
+| Jayson Tatum (BOS) | 35 | 25.1 (22.5 / 26.5) | 7.7 | 6.3 | 3.0 | 39.3 |
 | Paul George (BOS) | 31 | 16.6 (13.5 / 17.5) | 5.1 | 3.8 | 2.5 | 25.6 |
 | Payton Pritchard (BOS) | 29 | 13.9 (11.5 / 14.5) | 2.6 | 4.5 | 2.2 | 21.0 |
 | Derrick White (BOS) | 30 | 12.6 (10.5 / 13.5) | 3.2 | 5.1 | 2.0 | 20.9 |

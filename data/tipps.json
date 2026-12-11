@@ -3114,17 +3114,17 @@
 "p_over": 0.5318
 },
 "401909456": {
-"p_home": 0.4773,
-"margin": -0.79,
-"total": 211.98,
+"p_home": 0.4712,
+"margin": -1.49,
+"total": 213.38,
 "matchup": "SA @ BOS",
 "home": "BOS",
 "away": "SA",
 "day": "2026-12-11",
-"home_spread": 1.5,
-"p_cover": 0.5219,
-"line_total": 211.5,
-"p_over": 0.5103
+"home_spread": 2.5,
+"p_cover": 0.5311,
+"line_total": 213.5,
+"p_over": 0.4973
 }
 },
 "singles": {

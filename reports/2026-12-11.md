@@ -1,6 +1,6 @@
 # NBA-Tipps für die Nacht 11.12.–12.12.2026
 
-Stand: Fr 11.12. 12:32 Uhr · 1 Spiele · Datenbasis: 355 Saisonspiele · Heimvorteil 1.7 Pkt · Liga-Schnitt 112.4 Pkt/Team
+Stand: Fr 11.12. 13:10 Uhr · 1 Spiele · Datenbasis: 355 Saisonspiele · Heimvorteil 1.7 Pkt · Liga-Schnitt 112.4 Pkt/Team
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -30,7 +30,7 @@ _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. L
 ## Auffälligkeiten (eigenes Modell ≠ Buchmacher)
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
 - SA @ BOS: Handicap BOS +2.5 — Modell 59%
-- SA @ BOS: Sieg BOS — Modell 52% vs. Markt 45%
+- SA @ BOS: Sieg BOS — Modell 52% vs. Markt 46%
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 158/245 richtig (64%), Brier 0.218
@@ -65,14 +65,15 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 ## Spiele
 
 ### SA @ BOS — Sa 02:00 Uhr
-**Sieg:** BOS 47% (faire Quote 2.12) · SA 53% (1.89) — Markt BOS 45%
+**Sieg:** BOS 48% (faire Quote 2.10) · SA 52% (1.91) — Markt BOS 46%
 **Prognose:** BOS 105.9 – SA 107.4 (Diff. SA +1.5, Total 213.4)
 **Handicap** BOS +2.5: BOS deckt 53% · SA -2.5 deckt 47%
 **Over/Under 213.5:** Over 50% (2.01) · Under 50% (1.99)
 **Total-Faustregel:** Over lohnt bis 209.5 · Under lohnt ab 217.5 (≥57%)
 **Form (letzte 5):** BOS NSSSS (+7.4) · SA SNSSS (+10.0)
 _SA out: Luke Kornet*, Tobias Harris*, Keldon Johnson*, Jayden Quaintance · SA fraglich: Dylan Harper*, Victor Wembanyama*_ (* = Meldung der letzten 24 h)
-> 📰 Celtics' Brad Stevens happy to return to Butler for NBA Cup Final
+> 📰 Why a return to the NBA Cup Finals is step one for the Spurs
+> 📰 NBA betting: Should you bet on the Spurs, Celtics to also make the NBA Finals?
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|

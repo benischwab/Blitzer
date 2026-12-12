@@ -3153,17 +3153,17 @@
 "p_over": 0.5082
 },
 "401910092": {
-"p_home": 0.5712,
-"margin": 2.93,
-"total": 215.71,
+"p_home": 0.5643,
+"margin": 2.23,
+"total": 215.01,
 "matchup": "ORL @ PHI",
 "home": "PHI",
 "away": "ORL",
 "day": "2026-12-12",
-"home_spread": -3.5,
-"p_cover": 0.4824,
-"line_total": 215.5,
-"p_over": 0.5046
+"home_spread": -2.5,
+"p_cover": 0.4916,
+"line_total": 214.5,
+"p_over": 0.5111
 },
 "401910093": {
 "p_home": 0.5292,
@@ -3192,15 +3192,15 @@
 "p_over": 0.511
 },
 "401910095": {
-"p_home": 0.4341,
-"margin": -3.08,
+"p_home": 0.4413,
+"margin": -2.38,
 "total": 217.04,
 "matchup": "MIN @ PHX",
 "home": "PHX",
 "away": "MIN",
 "day": "2026-12-12",
-"home_spread": 2.5,
-"p_cover": 0.4822,
+"home_spread": 1.5,
+"p_cover": 0.473,
 "line_total": 215.5,
 "p_over": 0.5332
 },

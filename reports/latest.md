@@ -1,9 +1,6 @@
 # NBA-Tipps für die Nacht 12.12.–13.12.2026
 
-Stand: Sa 12.12. 12:49 Uhr · 8 Spiele · Datenbasis: 356 Saisonspiele · Heimvorteil 1.7 Pkt · Liga-Schnitt 112.3 Pkt/Team
-
-## Änderungen seit dem letzten Bericht
-- Gestrichen: GS +3.5 (GS @ CLE)
+Stand: Sa 12.12. 13:23 Uhr · 8 Spiele · Datenbasis: 356 Saisonspiele · Heimvorteil 1.7 Pkt · Liga-Schnitt 112.3 Pkt/Team
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -15,7 +12,7 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 |---|---|---|---|---|---|
 | Under 228.5 | ATL @ POR | 58% | 1.91 | +11.3% | **1.77** |
 | Under 236.5 | DEN @ UTAH | 57% | 1.88 | +7.1% | **1.81** |
-| Sieg MIN | MIN @ PHX | 57% | 1.77 | +0.1% | **1.82** | _(nur mit besserer Quote)_
+| Sieg MIN | MIN @ PHX | 56% | 1.80 | +0.6% | **1.84** | _(nur mit besserer Quote)_
 
 **Sichere 2er-Kombi**
 - Sieg MEM (MIL @ MEM) — 77%, DK 1.26
@@ -103,11 +100,11 @@ _WSH out: Tristan Vukcevic, Justin Champagnie, Jamir Watkins · WSH fraglich: Fe
 | Grayson Allen (CHA) | 29 | 14.4 (11.5 / 15.5) | 3.5 | 3.2 | 2.9 | 21.1 |
 
 ### ORL @ PHI — So 01:30 Uhr
-**Sieg:** PHI 57% (faire Quote 1.75) · ORL 43% (2.33) — Markt PHI 58%
-**Prognose:** PHI 109.3 – ORL 106.4 (Diff. PHI +2.9, Total 215.7)
-**Handicap** PHI -3.5: PHI deckt 48% · ORL +3.5 deckt 52%
-**Over/Under 215.5:** Over 50% (1.98) · Under 50% (2.02)
-**Total-Faustregel:** Over lohnt bis 211.5 · Under lohnt ab 219.5 (≥57%)
+**Sieg:** PHI 56% (faire Quote 1.77) · ORL 44% (2.30) — Markt PHI 57%
+**Prognose:** PHI 108.6 – ORL 106.4 (Diff. PHI +2.2, Total 215.0)
+**Handicap** PHI -2.5: PHI deckt 49% · ORL +2.5 deckt 51%
+**Over/Under 214.5:** Over 51% (1.96) · Under 49% (2.05)
+**Total-Faustregel:** Over lohnt bis 211.5 · Under lohnt ab 218.5 (≥57%)
 **Form (letzte 5):** PHI NSSNN (-8.4) · ORL SSSSN (+9.6)
 _PHI out: Dean Wade*, Jaylen Brown*, Ariel Hukporti · ORL out: Izaiyah Nelson, Noah Penda, Jonathan Isaac, Paolo Banchero · ORL fraglich: Alex Morales*_ (* = Meldung der letzten 24 h)
 > 📰 NBA trade intel: What we're hearing on AD, Zion, Herro, more top targets
@@ -169,9 +166,9 @@ _MIA fraglich: Pelle Larsson* · NY out: Miles McBride*, Jordan Clarkson* · NY 
 | Landry Shamet (NY) | 30 | 12.5 (10.5 / 13.5) | 2.8 | 2.0 | 2.7 | 17.2 |
 
 ### MIN @ PHX — So 03:00 Uhr
-**Sieg:** PHX 43% (faire Quote 2.30) · MIN 57% (1.77) — Markt PHX 46%
-**Prognose:** PHX 107.0 – MIN 110.1 (Diff. MIN +3.1, Total 217.0)
-**Handicap** PHX +2.5: PHX deckt 48% · MIN -2.5 deckt 52%
+**Sieg:** PHX 44% (faire Quote 2.27) · MIN 56% (1.79) — Markt PHX 47%
+**Prognose:** PHX 107.3 – MIN 109.7 (Diff. MIN +2.4, Total 217.0)
+**Handicap** PHX +1.5: PHX deckt 47% · MIN -1.5 deckt 53%
 **Over/Under 215.5:** Over 53% (1.88) · Under 47% (2.14)
 **Total-Faustregel:** Over lohnt bis 213.5 · Under lohnt ab 220.5 (≥57%)
 **Form (letzte 5):** PHX NNSNN (-6.4) · MIN SSSSN (+5.4)

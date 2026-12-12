@@ -1,15 +1,14 @@
-Sieger 8/13 richtig · Ø-Fehler Total 13 Pkt · O/U 8/13
-✅ NY 114–103 CHA (Prog. NY 64%)
-❌ CHI 106–101 ORL (Prog. ORL 72%)
-❌ IND 105–106 WSH (Prog. IND 61%)
-❌ DET 110–93 PHI (Prog. PHI 62%)
-✅ NO 116–121 BKN (Prog. BKN 52%)
-✅ CLE 89–139 MIA (Prog. MIA 55%)
-✅ TOR 130–119 MIL (Prog. TOR 69%)
-✅ POR 95–129 DAL (Prog. DAL 54%)
-✅ OKC 123–104 PHX (Prog. OKC 57%)
-✅ DEN 117–142 GS (Prog. GS 50%)
-❌ UTAH 120–119 LAL (Prog. LAL 65%)
-❌ MIN 106–109 SAC (Prog. MIN 79%)
-✅ HOU 127–113 LAC (Prog. HOU 76%)
-Tipps: 1/1 · +0.88 Fr.
+TIPPS (ab Mindestquote):
+• Under 228.5 (ATL @ POR) 58% – ab 1.77
+• Under 236.5 (DEN @ UTAH) 57% – ab 1.81
+• GS +3.5 (GS @ CLE) 56% – ab 1.85
+• 2er-Kombi: Sieg MEM + Sieg DEN – 48%, ab 2.16
+
+23:00 MIL@MEM: MEM 77% · U226.5 54%
+01:00 CHA@WSH: WSH 53% · O217.5 51%
+01:30 ORL@PHI: PHI 57% · O215.5 50%
+02:00 GS@CLE: CLE 53% · U233.5 52%
+02:30 NY@MIA: MIA 57% · O224.5 50%
+03:00 MIN@PHX: MIN 57% · O215.5 53%
+03:30 DEN@UTAH: DEN 62% · U236.5 57%
+04:00 ATL@POR: POR 51% · U228.5 58%

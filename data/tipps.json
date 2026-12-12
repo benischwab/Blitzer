@@ -3125,6 +3125,110 @@
 "p_cover": 0.5311,
 "line_total": 213.5,
 "p_over": 0.4974
+},
+"401910090": {
+"p_home": 0.7734,
+"margin": 10.27,
+"total": 224.7,
+"matchup": "MIL @ MEM",
+"home": "MEM",
+"away": "MIL",
+"day": "2026-12-12",
+"home_spread": -9.5,
+"p_cover": 0.5235,
+"line_total": 226.5,
+"p_over": 0.4612
+},
+"401910091": {
+"p_home": 0.5312,
+"margin": 1.94,
+"total": 218.18,
+"matchup": "CHA @ WSH",
+"home": "WSH",
+"away": "CHA",
+"day": "2026-12-12",
+"home_spread": -1.5,
+"p_cover": 0.5134,
+"line_total": 217.5,
+"p_over": 0.5147
+},
+"401910092": {
+"p_home": 0.5712,
+"margin": 2.93,
+"total": 215.71,
+"matchup": "ORL @ PHI",
+"home": "PHI",
+"away": "ORL",
+"day": "2026-12-12",
+"home_spread": -3.5,
+"p_cover": 0.4824,
+"line_total": 215.5,
+"p_over": 0.5045
+},
+"401910093": {
+"p_home": 0.5292,
+"margin": 1.69,
+"total": 232.4,
+"matchup": "GS @ CLE",
+"home": "CLE",
+"away": "GS",
+"day": "2026-12-12",
+"home_spread": -3.5,
+"p_cover": 0.4446,
+"line_total": 233.5,
+"p_over": 0.4763
+},
+"401910094": {
+"p_home": 0.5693,
+"margin": 2.93,
+"total": 224.71,
+"matchup": "NY @ MIA",
+"home": "MIA",
+"away": "NY",
+"day": "2026-12-12",
+"home_spread": -2.5,
+"p_cover": 0.5131,
+"line_total": 224.5,
+"p_over": 0.5045
+},
+"401910095": {
+"p_home": 0.434,
+"margin": -2.38,
+"total": 217.04,
+"matchup": "MIN @ PHX",
+"home": "PHX",
+"away": "MIN",
+"day": "2026-12-12",
+"home_spread": 1.5,
+"p_cover": 0.473,
+"line_total": 215.5,
+"p_over": 0.5332
+},
+"401910096": {
+"p_home": 0.3828,
+"margin": -4.11,
+"total": 233.22,
+"matchup": "DEN @ UTAH",
+"home": "UTAH",
+"away": "DEN",
+"day": "2026-12-12",
+"home_spread": 5.5,
+"p_cover": 0.5426,
+"line_total": 236.5,
+"p_over": 0.4297
+},
+"401910097": {
+"p_home": 0.5134,
+"margin": 1.09,
+"total": 224.62,
+"matchup": "ATL @ POR",
+"home": "POR",
+"away": "ATL",
+"day": "2026-12-12",
+"home_spread": -1.5,
+"p_cover": 0.4874,
+"line_total": 228.5,
+"p_over": 0.417
 }
 },
 "singles": {
@@ -3878,7 +3982,39 @@
 "label": "Under 226.5"
 }
 ],
-"2026-12-11": []
+"2026-12-11": [],
+"2026-12-12": [
+{
+"game_id": "401910097",
+"matchup": "ATL @ POR",
+"market": "total",
+"side": "under",
+"line": 228.5,
+"p": 0.583,
+"dk": 1.9090909090909092,
+"label": "Under 228.5"
+},
+{
+"game_id": "401910096",
+"matchup": "DEN @ UTAH",
+"market": "total",
+"side": "under",
+"line": 236.5,
+"p": 0.5703,
+"dk": 1.8771929824561404,
+"label": "Under 236.5"
+},
+{
+"game_id": "401910093",
+"matchup": "GS @ CLE",
+"market": "spread",
+"side": "GS",
+"line": 3.5,
+"p": 0.5554,
+"dk": 1.8695652173913042,
+"label": "GS +3.5"
+}
+]
 },
 "combos": {
 "2026-11-04": [],
@@ -4068,6 +4204,7 @@
 "2026-12-07": [],
 "2026-12-08": [],
 "2026-12-10": [],
-"2026-12-11": []
+"2026-12-11": [],
+"2026-12-12": []
 }
 }

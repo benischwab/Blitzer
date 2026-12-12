@@ -1,22 +1,158 @@
 {
-"401909456": {
-"matchup": "SA @ BOS",
-"home": "BOS",
-"away": "SA",
+"401910090": {
+"matchup": "MIL @ MEM",
+"home": "MEM",
+"away": "MIL",
 "out": [
-"Jayden Quaintance",
-"Keldon Johnson",
-"Luke Kornet",
-"Tobias Harris"
+"Cameron Boozer",
+"GG Jackson",
+"Kyle Kuzma",
+"Myles Turner",
+"Richie Saunders",
+"Ty Jerome"
 ],
 "dtd": [
-"Dylan Harper",
-"Victor Wembanyama"
+"Gary Trent Jr."
 ],
-"spread": 2.5,
-"total": 213.5,
-"p_home": 0.4773
+"spread": -9.5,
+"total": 226.5,
+"p_home": 0.7734
 },
-"_tips": [],
-"_game_day": "2026-12-11"
+"401910091": {
+"matchup": "CHA @ WSH",
+"home": "WSH",
+"away": "CHA",
+"out": [
+"Jamir Watkins",
+"Justin Champagnie",
+"Kon Knueppel",
+"Tristan Vukcevic"
+],
+"dtd": [
+"Felix Okpara"
+],
+"spread": -1.5,
+"total": 217.5,
+"p_home": 0.5312
+},
+"401910092": {
+"matchup": "ORL @ PHI",
+"home": "PHI",
+"away": "ORL",
+"out": [
+"Ariel Hukporti",
+"Dean Wade",
+"Izaiyah Nelson",
+"Jaylen Brown",
+"Jonathan Isaac",
+"Noah Penda",
+"Paolo Banchero"
+],
+"dtd": [
+"Alex Morales"
+],
+"spread": -3.5,
+"total": 215.5,
+"p_home": 0.5712
+},
+"401910093": {
+"matchup": "GS @ CLE",
+"home": "CLE",
+"away": "GS",
+"out": [
+"Jimmy Butler III",
+"Kristaps Porzingis",
+"Moses Moody",
+"Nae'Qwan Tomlin",
+"Norchad Omier"
+],
+"dtd": [
+"Charles Bassey",
+"Craig Porter Jr.",
+"De'Anthony Melton",
+"Draymond Green",
+"Meleek Thomas"
+],
+"spread": -3.5,
+"total": 233.5,
+"p_home": 0.5292
+},
+"401910094": {
+"matchup": "NY @ MIA",
+"home": "MIA",
+"away": "NY",
+"out": [
+"Jordan Clarkson",
+"Miles McBride"
+],
+"dtd": [
+"OG Anunoby",
+"Pelle Larsson"
+],
+"spread": -2.5,
+"total": 224.5,
+"p_home": 0.5693
+},
+"401910095": {
+"matchup": "MIN @ PHX",
+"home": "PHX",
+"away": "MIN",
+"out": [
+"Anthony Edwards",
+"Donte DiVincenzo",
+"Jaylen Clark",
+"LaMelo Ball",
+"Mark Williams"
+],
+"dtd": [
+"Joan Beringer",
+"Luke Kennard"
+],
+"spread": 1.5,
+"total": 215.5,
+"p_home": 0.434
+},
+"401910096": {
+"matchup": "DEN @ UTAH",
+"home": "UTAH",
+"away": "DEN",
+"out": [
+"Jaren Jackson Jr.",
+"Josh Green",
+"Spencer Jones",
+"Svi Mykhailiuk"
+],
+"dtd": [
+"Jusuf Nurkic"
+],
+"spread": 5.5,
+"total": 236.5,
+"p_home": 0.3828
+},
+"401910097": {
+"matchup": "ATL @ POR",
+"home": "POR",
+"away": "ATL",
+"out": [
+"Asa Newell",
+"CJ McCollum",
+"Damian Lillard",
+"Henri Veesaar",
+"Jrue Holiday",
+"Luguentz Dort",
+"Mouhamed Gueye",
+"Shaedon Sharpe",
+"Vit Krejci"
+],
+"dtd": [],
+"spread": -1.5,
+"total": 228.5,
+"p_home": 0.5134
+},
+"_tips": [
+"Under 228.5 (ATL @ POR)",
+"Under 236.5 (DEN @ UTAH)",
+"GS +3.5 (GS @ CLE)"
+],
+"_game_day": "2026-12-12"
 }

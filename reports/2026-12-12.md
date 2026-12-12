@@ -1,6 +1,9 @@
 # NBA-Tipps für die Nacht 12.12.–13.12.2026
 
-Stand: Sa 12.12. 11:12 Uhr · 8 Spiele · Datenbasis: 356 Saisonspiele · Heimvorteil 1.7 Pkt · Liga-Schnitt 112.3 Pkt/Team
+Stand: Sa 12.12. 12:49 Uhr · 8 Spiele · Datenbasis: 356 Saisonspiele · Heimvorteil 1.7 Pkt · Liga-Schnitt 112.3 Pkt/Team
+
+## Änderungen seit dem letzten Bericht
+- Gestrichen: GS +3.5 (GS @ CLE)
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -12,7 +15,7 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 |---|---|---|---|---|---|
 | Under 228.5 | ATL @ POR | 58% | 1.91 | +11.3% | **1.77** |
 | Under 236.5 | DEN @ UTAH | 57% | 1.88 | +7.1% | **1.81** |
-| GS +3.5 | GS @ CLE | 56% | 1.87 | +3.8% | **1.85** |
+| Sieg MIN | MIN @ PHX | 57% | 1.77 | +0.1% | **1.82** | _(nur mit besserer Quote)_
 
 **Sichere 2er-Kombi**
 - Sieg MEM (MIL @ MEM) — 77%, DK 1.26
@@ -35,8 +38,8 @@ _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. L
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
 - ATL @ POR: Under 228.5 — Modell-Total 215.6 (73%)
 - DEN @ UTAH: Under 236.5 — Modell-Total 225.6 (70%)
-- GS @ CLE: Handicap GS +3.5 — Modell 66%
 - GS @ CLE: Sieg GS — Modell 57% vs. Markt 43%
+- GS @ CLE: Handicap GS +2.5 — Modell 64%
 - DEN @ UTAH: Sieg UTAH — Modell 48% vs. Markt 34%
 - DEN @ UTAH: Handicap UTAH +5.5 — Modell 63%
 
@@ -58,8 +61,8 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 
 ### MIL @ MEM — Sa 23:00 Uhr
 **Sieg:** MEM 77% (faire Quote 1.29) · MIL 23% (4.41) — Markt MEM 76%
-**Prognose:** MEM 117.5 – MIL 107.2 (Diff. MEM +10.3, Total 224.7)
-**Handicap** MEM -9.5: MEM deckt 52% · MIL +9.5 deckt 48%
+**Prognose:** MEM 117.1 – MIL 107.6 (Diff. MEM +9.6, Total 224.7)
+**Handicap** MEM -8.5: MEM deckt 53% · MIL +8.5 deckt 47%
 **Over/Under 226.5:** Over 46% (2.17) · Under 54% (1.86)
 **Total-Faustregel:** Over lohnt bis 220.5 · Under lohnt ab 228.5 (≥57%)
 **Form (letzte 5):** MEM NNNSN (-5.2) · MIL SSSNN (-2.4)
@@ -78,7 +81,7 @@ _MEM out: Ty Jerome, Cameron Boozer, GG Jackson, Richie Saunders · MIL out: Kyl
 | Kel'el Ware (MIL) | 24 | 11.2 (7.5 / 11.5) | 8.5 | 1.5 | 1.0 | 21.1 |
 
 ### CHA @ WSH — So 01:00 Uhr
-**Sieg:** WSH 53% (faire Quote 1.89) · CHA 47% (2.13) — Markt WSH 51%
+**Sieg:** WSH 54% (faire Quote 1.86) · CHA 46% (2.16) — Markt WSH 52%
 **Prognose:** WSH 110.4 – CHA 108.5 (Diff. WSH +1.9, Total 218.9)
 **Handicap** WSH -1.5: WSH deckt 51% · CHA +1.5 deckt 49%
 **Over/Under 218.5:** Over 51% (1.97) · Under 49% (2.03)
@@ -123,10 +126,10 @@ _PHI out: Dean Wade*, Jaylen Brown*, Ariel Hukporti · ORL out: Izaiyah Nelson, 
 
 ### GS @ CLE — So 02:00 Uhr
 **Sieg:** CLE 53% (faire Quote 1.89) · GS 47% (2.12) — Markt CLE 57%
-**Prognose:** CLE 117.0 – GS 115.4 (Diff. CLE +1.7, Total 232.4)
-**Handicap** CLE -3.5: CLE deckt 44% · GS +3.5 deckt 56%
-**Over/Under 233.5:** Over 48% (2.10) · Under 52% (1.91)
-**Total-Faustregel:** Over lohnt bis 228.5 · Under lohnt ab 236.5 (≥57%)
+**Prognose:** CLE 116.3 – GS 115.4 (Diff. CLE +1.0, Total 231.7)
+**Handicap** CLE -2.5: CLE deckt 45% · GS +2.5 deckt 55%
+**Over/Under 232.5:** Over 48% (2.07) · Under 52% (1.93)
+**Total-Faustregel:** Over lohnt bis 227.5 · Under lohnt ab 235.5 (≥57%)
 **Form (letzte 5):** CLE NNSNN (-14.6) · GS NSNSS (+0.4)
 _CLE out: Norchad Omier, Nae'Qwan Tomlin · CLE fraglich: Craig Porter Jr.*, Meleek Thomas* · GS out: Moses Moody, Jimmy Butler III, Kristaps Porzingis · GS fraglich: De'Anthony Melton*, Charles Bassey*, Draymond Green*_ (* = Meldung der letzten 24 h)
 > 📰 Perk: Cavs 'are not serious about winning'

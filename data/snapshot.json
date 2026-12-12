@@ -14,7 +14,7 @@
 "dtd": [
 "Gary Trent Jr."
 ],
-"spread": -9.5,
+"spread": -8.5,
 "total": 226.5,
 "p_home": 0.7734
 },
@@ -33,7 +33,7 @@
 ],
 "spread": -1.5,
 "total": 218.5,
-"p_home": 0.5303
+"p_home": 0.5365
 },
 "401910092": {
 "matchup": "ORL @ PHI",
@@ -73,8 +73,8 @@
 "Draymond Green",
 "Meleek Thomas"
 ],
-"spread": -3.5,
-"total": 233.5,
+"spread": -2.5,
+"total": 232.5,
 "p_home": 0.5292
 },
 "401910094": {
@@ -110,7 +110,7 @@
 ],
 "spread": 2.5,
 "total": 215.5,
-"p_home": 0.434
+"p_home": 0.4341
 },
 "401910096": {
 "matchup": "DEN @ UTAH",
@@ -151,8 +151,7 @@
 },
 "_tips": [
 "Under 228.5 (ATL @ POR)",
-"Under 236.5 (DEN @ UTAH)",
-"GS +3.5 (GS @ CLE)"
+"Under 236.5 (DEN @ UTAH)"
 ],
 "_game_day": "2026-12-12"
 }

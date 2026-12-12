@@ -3128,19 +3128,19 @@
 },
 "401910090": {
 "p_home": 0.7734,
-"margin": 10.26,
+"margin": 9.56,
 "total": 224.7,
 "matchup": "MIL @ MEM",
 "home": "MEM",
 "away": "MIL",
 "day": "2026-12-12",
-"home_spread": -9.5,
-"p_cover": 0.5234,
+"home_spread": -8.5,
+"p_cover": 0.5326,
 "line_total": 226.5,
 "p_over": 0.4612
 },
 "401910091": {
-"p_home": 0.5303,
+"p_home": 0.5365,
 "margin": 1.94,
 "total": 218.88,
 "matchup": "CHA @ WSH",
@@ -3167,16 +3167,16 @@
 },
 "401910093": {
 "p_home": 0.5292,
-"margin": 1.69,
-"total": 232.4,
+"margin": 0.99,
+"total": 231.7,
 "matchup": "GS @ CLE",
 "home": "CLE",
 "away": "GS",
 "day": "2026-12-12",
-"home_spread": -3.5,
-"p_cover": 0.4446,
-"line_total": 233.5,
-"p_over": 0.4762
+"home_spread": -2.5,
+"p_cover": 0.4538,
+"line_total": 232.5,
+"p_over": 0.4827
 },
 "401910094": {
 "p_home": 0.5693,
@@ -3192,7 +3192,7 @@
 "p_over": 0.511
 },
 "401910095": {
-"p_home": 0.434,
+"p_home": 0.4341,
 "margin": -3.08,
 "total": 217.04,
 "matchup": "MIN @ PHX",
@@ -4003,16 +4003,6 @@
 "p": 0.5703,
 "dk": 1.8771929824561404,
 "label": "Under 236.5"
-},
-{
-"game_id": "401910093",
-"matchup": "GS @ CLE",
-"market": "spread",
-"side": "GS",
-"line": 3.5,
-"p": 0.5554,
-"dk": 1.8695652173913042,
-"label": "GS +3.5"
 }
 ]
 },

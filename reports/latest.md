@@ -1,6 +1,6 @@
 # NBA-Tipps für die Nacht 12.12.–13.12.2026
 
-Stand: Sa 12.12. 08:47 Uhr · 8 Spiele · Datenbasis: 356 Saisonspiele · Heimvorteil 1.7 Pkt · Liga-Schnitt 112.3 Pkt/Team
+Stand: Sa 12.12. 11:12 Uhr · 8 Spiele · Datenbasis: 356 Saisonspiele · Heimvorteil 1.7 Pkt · Liga-Schnitt 112.3 Pkt/Team
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -78,11 +78,11 @@ _MEM out: Ty Jerome, Cameron Boozer, GG Jackson, Richie Saunders · MIL out: Kyl
 | Kel'el Ware (MIL) | 24 | 11.2 (7.5 / 11.5) | 8.5 | 1.5 | 1.0 | 21.1 |
 
 ### CHA @ WSH — So 01:00 Uhr
-**Sieg:** WSH 53% (faire Quote 1.88) · CHA 47% (2.13) — Markt WSH 51%
-**Prognose:** WSH 110.1 – CHA 108.1 (Diff. WSH +1.9, Total 218.2)
+**Sieg:** WSH 53% (faire Quote 1.89) · CHA 47% (2.13) — Markt WSH 51%
+**Prognose:** WSH 110.4 – CHA 108.5 (Diff. WSH +1.9, Total 218.9)
 **Handicap** WSH -1.5: WSH deckt 51% · CHA +1.5 deckt 49%
-**Over/Under 217.5:** Over 51% (1.94) · Under 49% (2.06)
-**Total-Faustregel:** Over lohnt bis 214.5 · Under lohnt ab 221.5 (≥57%)
+**Over/Under 218.5:** Over 51% (1.97) · Under 49% (2.03)
+**Total-Faustregel:** Over lohnt bis 215.5 · Under lohnt ab 222.5 (≥57%)
 **Form (letzte 5):** WSH NNNSS (-7.4) · CHA NSNNN (-2.6)
 _WSH out: Tristan Vukcevic, Justin Champagnie, Jamir Watkins · WSH fraglich: Felix Okpara · CHA out: Kon Knueppel_
 > 📰 NBA trade intel: What we're hearing on AD, Zion, Herro, more top targets
@@ -145,10 +145,10 @@ _CLE out: Norchad Omier, Nae'Qwan Tomlin · CLE fraglich: Craig Porter Jr.*, Mel
 
 ### NY @ MIA — So 02:30 Uhr
 **Sieg:** MIA 57% (faire Quote 1.76) · NY 43% (2.32) — Markt MIA 55%
-**Prognose:** MIA 113.8 – NY 110.9 (Diff. MIA +2.9, Total 224.7)
+**Prognose:** MIA 113.5 – NY 110.5 (Diff. MIA +2.9, Total 224.0)
 **Handicap** MIA -2.5: MIA deckt 51% · NY +2.5 deckt 49%
-**Over/Under 224.5:** Over 50% (1.98) · Under 50% (2.02)
-**Total-Faustregel:** Over lohnt bis 220.5 · Under lohnt ab 228.5 (≥57%)
+**Over/Under 223.5:** Over 51% (1.96) · Under 49% (2.04)
+**Total-Faustregel:** Over lohnt bis 220.5 · Under lohnt ab 227.5 (≥57%)
 **Form (letzte 5):** MIA SSSNS (+7.2) · NY NNNNS (-6.6)
 _MIA fraglich: Pelle Larsson* · NY out: Miles McBride*, Jordan Clarkson* · NY fraglich: OG Anunoby*_ (* = Meldung der letzten 24 h)
 > 📰 NBA trade intel: What we're hearing on AD, Zion, Herro, more top targets
@@ -160,15 +160,15 @@ _MIA fraglich: Pelle Larsson* · NY out: Miles McBride*, Jordan Clarkson* · NY 
 | Bam Adebayo (MIA) | 33 | 18.7 (15.5 / 19.5) | 8.5 | 4.0 | 1.1 | 31.2 |
 | Davion Mitchell (MIA) | 35 | 14.6 (12.5 / 15.5) | 2.5 | 8.6 | 2.0 | 25.7 |
 | Klay Thompson (MIA) | 25 | 13.8 (10.5 / 14.5) | 2.2 | 2.7 | 3.4 | 18.8 |
-| Jalen Brunson (NY) | 35 | 26.0 (23.5 / 27.5) | 2.9 | 6.2 | 2.4 | 35.0 |
+| Jalen Brunson (NY) | 35 | 25.9 (23.5 / 27.5) | 2.9 | 6.2 | 2.4 | 35.0 |
 | Karl-Anthony Towns (NY) | 33 | 23.3 (20.5 / 24.5) | 12.7 | 4.6 | 2.1 | 40.7 |
 | Mikal Bridges (NY) | 30 | 12.7 (9.5 / 13.5) | 3.7 | 3.2 | 1.5 | 19.6 |
 | Landry Shamet (NY) | 30 | 12.5 (10.5 / 13.5) | 2.8 | 2.0 | 2.7 | 17.2 |
 
 ### MIN @ PHX — So 03:00 Uhr
 **Sieg:** PHX 43% (faire Quote 2.30) · MIN 57% (1.77) — Markt PHX 46%
-**Prognose:** PHX 107.3 – MIN 109.7 (Diff. MIN +2.4, Total 217.0)
-**Handicap** PHX +1.5: PHX deckt 47% · MIN -1.5 deckt 53%
+**Prognose:** PHX 107.0 – MIN 110.1 (Diff. MIN +3.1, Total 217.0)
+**Handicap** PHX +2.5: PHX deckt 48% · MIN -2.5 deckt 52%
 **Over/Under 215.5:** Over 53% (1.88) · Under 47% (2.14)
 **Total-Faustregel:** Over lohnt bis 213.5 · Under lohnt ab 220.5 (≥57%)
 **Form (letzte 5):** PHX NNSNN (-6.4) · MIN SSSSN (+5.4)
@@ -202,7 +202,7 @@ _UTAH out: Svi Mykhailiuk*, Jaren Jackson Jr., Josh Green · UTAH fraglich: Jusu
 |---|---|---|---|---|---|---|
 | Keyonte George (UTAH) | 35 | 22.1 (19.5 / 23.5) | 3.9 | 6.7 | 2.7 | 32.6 |
 | Darryn Peterson (UTAH) | 32 | 17.0 (14.5 / 17.5) | 4.1 | 4.2 | 1.5 | 25.3 |
-| Ace Bailey (UTAH) | 32 | 15.7 (12.5 / 16.5) | 5.4 | 1.9 | 1.9 | 23.0 |
+| Ace Bailey (UTAH) | 32 | 15.6 (12.5 / 16.5) | 5.4 | 1.9 | 1.9 | 23.0 |
 | Brice Sensabaugh (UTAH) | 23 | 13.2 (9.5 / 13.5) | 3.3 | 2.2 | 2.3 | 18.8 |
 | Jamal Murray (DEN) | 36 | 25.4 (21.5 / 26.5) | 3.9 | 5.1 | 2.7 | 34.4 |
 | Nikola Jokic (DEN) | 37 | 24.1 (21.5 / 25.5) | 11.0 | 8.7 | 1.5 | 43.8 |

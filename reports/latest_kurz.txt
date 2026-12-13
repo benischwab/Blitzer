@@ -1,2 +1,9 @@
-Sieger 0/1 richtig · Ø-Fehler Total 35 Pkt · O/U 1/1
-❌ SA 84–94 BOS (Prog. SA 52%)
+• 2er-Kombi: Sieg HOU + Sieg BOS – 58%, ab 1.76
+• 3er-Kombi: Sieg HOU + Sieg BOS + Sieg OKC – 35%, ab 2.92
+
+21:00 BOS@BKN: BOS 75% · O212.5 52%
+21:30 TOR@OKC: OKC 60% · O223.5 51%
+23:00 DET@IND: IND 50% · U218.5 53%
+00:00 HOU@CHI: HOU 78% · O226.5 54%
+01:00 LAC@SA: SA 69% · U221.5 52%
+03:00 NO@SAC: NO 58% · O230.5 50%

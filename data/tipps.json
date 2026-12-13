@@ -3231,7 +3231,7 @@
 "p_over": 0.417
 },
 "401910098": {
-"p_home": 0.2538,
+"p_home": 0.2592,
 "margin": -9.23,
 "total": 213.55,
 "matchup": "BOS @ BKN",
@@ -3257,7 +3257,7 @@
 "p_over": 0.5071
 },
 "401910100": {
-"p_home": 0.5041,
+"p_home": 0.5042,
 "margin": 0.92,
 "total": 216.94,
 "matchup": "DET @ IND",
@@ -3265,7 +3265,7 @@
 "away": "DET",
 "day": "2026-12-13",
 "home_spread": -1.5,
-"p_cover": 0.4822,
+"p_cover": 0.4823,
 "line_total": 218.5,
 "p_over": 0.4665
 },
@@ -3285,28 +3285,28 @@
 "401910102": {
 "p_home": 0.6945,
 "margin": 7.33,
-"total": 220.56,
+"total": 221.26,
 "matchup": "LAC @ SA",
 "home": "SA",
 "away": "LAC",
 "day": "2026-12-13",
 "home_spread": -6.5,
 "p_cover": 0.5256,
-"line_total": 221.5,
-"p_over": 0.4797
+"line_total": 222.5,
+"p_over": 0.4733
 },
 "401910103": {
 "p_home": 0.4217,
 "margin": -3.46,
-"total": 230.6,
+"total": 231.3,
 "matchup": "NO @ SAC",
 "home": "SAC",
 "away": "NO",
 "day": "2026-12-13",
 "home_spread": 4.5,
 "p_cover": 0.5318,
-"line_total": 230.5,
-"p_over": 0.5021
+"line_total": 231.5,
+"p_over": 0.4956
 }
 },
 "singles": {

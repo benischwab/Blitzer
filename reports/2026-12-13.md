@@ -1,6 +1,6 @@
 # NBA-Tipps für die Nacht 13.12.–14.12.2026
 
-Stand: So 13.12. 07:01 Uhr · 6 Spiele · Datenbasis: 364 Saisonspiele · Heimvorteil 1.6 Pkt · Liga-Schnitt 112.3 Pkt/Team
+Stand: So 13.12. 09:02 Uhr · 6 Spiele · Datenbasis: 364 Saisonspiele · Heimvorteil 1.6 Pkt · Liga-Schnitt 112.3 Pkt/Team
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -11,19 +11,19 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 | Tipp | Spiel | Chance | DK-Quote | EV (DK) | Mindestquote |
 |---|---|---|---|---|---|
 | Sieg SA | LAC @ SA | 69% | 1.42 | -1.2% | **1.48** | _(nur mit besserer Quote)_
-| Sieg BOS | BOS @ BKN | 75% | 1.31 | -2.4% | **1.38** | _(nur mit besserer Quote)_
+| Sieg BOS | BOS @ BKN | 74% | 1.32 | -2.0% | **1.39** | _(nur mit besserer Quote)_
 | Sieg OKC | TOR @ OKC | 60% | 1.54 | -7.0% | **1.71** | _(nur mit besserer Quote)_
 
 **Sichere 2er-Kombi**
 - Sieg HOU (HOU @ CHI) — 78%, DK 1.22
-- Sieg BOS (BOS @ BKN) — 75%, DK 1.31
-- **Trefferchance 58%** · DK-Quote 1.60 (-6.4%) · **lohnt ab Sporttip-Gesamtquote 1.76** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
+- Sieg BOS (BOS @ BKN) — 74%, DK 1.32
+- **Trefferchance 58%** · DK-Quote 1.62 (-6.1%) · **lohnt ab Sporttip-Gesamtquote 1.77** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
 
 **3er-Kombi (höhere Quote)**
 - Sieg HOU (HOU @ CHI) — 78%, DK 1.22
-- Sieg BOS (BOS @ BKN) — 75%, DK 1.31
+- Sieg BOS (BOS @ BKN) — 74%, DK 1.32
 - Sieg OKC (TOR @ OKC) — 60%, DK 1.54
-- **Trefferchance 35%** · DK-Quote 2.47 (-13.0%) · **lohnt ab Sporttip-Gesamtquote 2.92** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
+- **Trefferchance 35%** · DK-Quote 2.50 (-12.7%) · **lohnt ab Sporttip-Gesamtquote 2.95** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
 
 **Sichere Spieler-Linien** (konstanteste Spieler, Chance ≈ 75 %)
 - Shai Gilgeous-Alexander (OKC, TOR @ OKC): über 35.5 P+R+A — 78% · lohnt ab Quote **1.33**
@@ -39,9 +39,9 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 - HOU @ CHI: Over 226.5 — Modell-Total 232.6 (61%)
 - DET @ IND: Under 218.5 — Modell-Total 213.3 (60%)
 - NO @ SAC: Handicap SAC +4.5 — Modell 59%
+- LAC @ SA: Under 222.5 — Modell-Total 218.4 (58%)
 - NO @ SAC: Sieg SAC — Modell 47% vs. Markt 40%
 - TOR @ OKC: Sieg TOR — Modell 44% vs. Markt 38%
-- LAC @ SA: Sieg SA — Modell 74% vs. Markt 68%
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 162/254 richtig (64%), Brier 0.218
@@ -72,7 +72,7 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 ## Spiele
 
 ### BOS @ BKN — So 21:00 Uhr
-**Sieg:** BKN 25% (faire Quote 3.94) · BOS 75% (1.34) — Markt BKN 27%
+**Sieg:** BKN 26% (faire Quote 3.86) · BOS 74% (1.35) — Markt BKN 27%
 **Prognose:** BKN 102.2 – BOS 111.4 (Diff. BOS +9.2, Total 213.5)
 **Handicap** BKN +8.5: BKN deckt 48% · BOS -8.5 deckt 52%
 **Over/Under 212.5:** Over 52% (1.91) · Under 48% (2.09)
@@ -158,10 +158,10 @@ _CHI out: Norman Powell*, Caleb Wilson · CHI fraglich: Leonard Miller*_ (* = Me
 
 ### LAC @ SA — Mo 01:00 Uhr
 **Sieg:** SA 69% (faire Quote 1.44) · LAC 31% (3.27) — Markt SA 68%
-**Prognose:** SA 113.9 – LAC 106.6 (Diff. SA +7.3, Total 220.6)
+**Prognose:** SA 114.3 – LAC 107.0 (Diff. SA +7.3, Total 221.3)
 **Handicap** SA -6.5: SA deckt 53% · LAC +6.5 deckt 47%
-**Over/Under 221.5:** Over 48% (2.08) · Under 52% (1.92)
-**Total-Faustregel:** Over lohnt bis 216.5 · Under lohnt ab 224.5 (≥57%)
+**Over/Under 222.5:** Over 47% (2.11) · Under 53% (1.90)
+**Total-Faustregel:** Over lohnt bis 217.5 · Under lohnt ab 225.5 (≥57%)
 **Form (letzte 5):** SA NSSSN (+3.8) · LAC NSNNN (-1.8)
 _SA out: De'Aaron Fox*, Tobias Harris*, Keldon Johnson, Jayden Quaintance · SA fraglich: Dylan Harper*, Victor Wembanyama* · LAC out: Yanic Konan Niederhauser, Bradley Beal, Jordan Miller_ (* = Meldung der letzten 24 h)
 > 📰 Sources: Veteran F Tobias Harris set to make season debut for depleted Spurs
@@ -180,10 +180,10 @@ _SA out: De'Aaron Fox*, Tobias Harris*, Keldon Johnson, Jayden Quaintance · SA 
 
 ### NO @ SAC — Mo 03:00 Uhr
 **Sieg:** SAC 42% (faire Quote 2.37) · NO 58% (1.73) — Markt SAC 40%
-**Prognose:** SAC 113.6 – NO 117.0 (Diff. NO +3.5, Total 230.6)
+**Prognose:** SAC 113.9 – NO 117.4 (Diff. NO +3.5, Total 231.3)
 **Handicap** SAC +4.5: SAC deckt 53% · NO -4.5 deckt 47%
-**Over/Under 230.5:** Over 50% (1.99) · Under 50% (2.01)
-**Total-Faustregel:** Over lohnt bis 226.5 · Under lohnt ab 234.5 (≥57%)
+**Over/Under 231.5:** Over 50% (2.02) · Under 50% (1.98)
+**Total-Faustregel:** Over lohnt bis 227.5 · Under lohnt ab 235.5 (≥57%)
 **Form (letzte 5):** SAC NNNNS (-10.2) · NO NSNNN (-1.4)
 _SAC out: Ben Simmons · SAC fraglich: Keegan Murray* · NO out: Karlo Matkovic*, Bennedict Mathurin*_ (* = Meldung der letzten 24 h)
 > 📰 New Orleans takes on Sacramento, seeks to stop 3-game slide

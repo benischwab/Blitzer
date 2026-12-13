@@ -3244,17 +3244,17 @@
 "p_over": 0.5226
 },
 "401910099": {
-"p_home": 0.6023,
+"p_home": 0.6083,
 "margin": 3.77,
-"total": 223.83,
+"total": 223.13,
 "matchup": "TOR @ OKC",
 "home": "OKC",
 "away": "TOR",
 "day": "2026-12-13",
 "home_spread": -4.5,
 "p_cover": 0.4775,
-"line_total": 223.5,
-"p_over": 0.5071
+"line_total": 222.5,
+"p_over": 0.5136
 },
 "401910100": {
 "p_home": 0.5042,
@@ -3280,20 +3280,20 @@
 "home_spread": 10.5,
 "p_cover": 0.4938,
 "line_total": 226.5,
-"p_over": 0.5394
+"p_over": 0.5393
 },
 "401910102": {
 "p_home": 0.6945,
 "margin": 7.33,
-"total": 221.26,
+"total": 220.56,
 "matchup": "LAC @ SA",
 "home": "SA",
 "away": "LAC",
 "day": "2026-12-13",
 "home_spread": -6.5,
-"p_cover": 0.5256,
-"line_total": 222.5,
-"p_over": 0.4733
+"p_cover": 0.5255,
+"line_total": 221.5,
+"p_over": 0.4797
 },
 "401910103": {
 "p_home": 0.4217,

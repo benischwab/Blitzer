@@ -1,6 +1,6 @@
 # NBA-Tipps für die Nacht 13.12.–14.12.2026
 
-Stand: So 13.12. 09:02 Uhr · 6 Spiele · Datenbasis: 364 Saisonspiele · Heimvorteil 1.6 Pkt · Liga-Schnitt 112.3 Pkt/Team
+Stand: So 13.12. 10:38 Uhr · 6 Spiele · Datenbasis: 364 Saisonspiele · Heimvorteil 1.6 Pkt · Liga-Schnitt 112.3 Pkt/Team
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -12,7 +12,7 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 |---|---|---|---|---|---|
 | Sieg SA | LAC @ SA | 69% | 1.42 | -1.2% | **1.48** | _(nur mit besserer Quote)_
 | Sieg BOS | BOS @ BKN | 74% | 1.32 | -2.0% | **1.39** | _(nur mit besserer Quote)_
-| Sieg OKC | TOR @ OKC | 60% | 1.54 | -7.0% | **1.71** | _(nur mit besserer Quote)_
+| Sieg OKC | TOR @ OKC | 61% | 1.52 | -7.3% | **1.69** | _(nur mit besserer Quote)_
 
 **Sichere 2er-Kombi**
 - Sieg HOU (HOU @ CHI) — 78%, DK 1.22
@@ -22,8 +22,8 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 **3er-Kombi (höhere Quote)**
 - Sieg HOU (HOU @ CHI) — 78%, DK 1.22
 - Sieg BOS (BOS @ BKN) — 74%, DK 1.32
-- Sieg OKC (TOR @ OKC) — 60%, DK 1.54
-- **Trefferchance 35%** · DK-Quote 2.50 (-12.7%) · **lohnt ab Sporttip-Gesamtquote 2.95** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
+- Sieg OKC (TOR @ OKC) — 61%, DK 1.52
+- **Trefferchance 35%** · DK-Quote 2.46 (-13.0%) · **lohnt ab Sporttip-Gesamtquote 2.92** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
 
 **Sichere Spieler-Linien** (konstanteste Spieler, Chance ≈ 75 %)
 - Shai Gilgeous-Alexander (OKC, TOR @ OKC): über 35.5 P+R+A — 78% · lohnt ab Quote **1.33**
@@ -39,9 +39,9 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 - HOU @ CHI: Over 226.5 — Modell-Total 232.6 (61%)
 - DET @ IND: Under 218.5 — Modell-Total 213.3 (60%)
 - NO @ SAC: Handicap SAC +4.5 — Modell 59%
-- LAC @ SA: Under 222.5 — Modell-Total 218.4 (58%)
+- TOR @ OKC: Sieg TOR — Modell 44% vs. Markt 37%
 - NO @ SAC: Sieg SAC — Modell 47% vs. Markt 40%
-- TOR @ OKC: Sieg TOR — Modell 44% vs. Markt 38%
+- LAC @ SA: Sieg SA — Modell 74% vs. Markt 68%
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 162/254 richtig (64%), Brier 0.218
@@ -94,11 +94,11 @@ _BKN out: Grant Nelson*, Moritz Wagner, Nolan Traore · BOS fraglich: Paul Georg
 | Derrick White (BOS) | 31 | 14.1 (12.5 / 14.5) | 3.3 | 4.8 | 2.3 | 22.2 |
 
 ### TOR @ OKC — So 21:30 Uhr
-**Sieg:** OKC 60% (faire Quote 1.66) · TOR 40% (2.51) — Markt OKC 62%
-**Prognose:** OKC 113.8 – TOR 110.0 (Diff. OKC +3.8, Total 223.8)
+**Sieg:** OKC 61% (faire Quote 1.64) · TOR 39% (2.55) — Markt OKC 63%
+**Prognose:** OKC 113.4 – TOR 109.7 (Diff. OKC +3.8, Total 223.1)
 **Handicap** OKC -4.5: OKC deckt 48% · TOR +4.5 deckt 52%
-**Over/Under 223.5:** Over 51% (1.97) · Under 49% (2.03)
-**Total-Faustregel:** Over lohnt bis 220.5 · Under lohnt ab 227.5 (≥57%)
+**Over/Under 222.5:** Over 51% (1.95) · Under 49% (2.06)
+**Total-Faustregel:** Over lohnt bis 219.5 · Under lohnt ab 226.5 (≥57%)
 **Form (letzte 5):** OKC NSNNS (+1.4) · TOR SNNSS (+2.8)
 _OKC out: Jalen Williams, Thomas Sorber, Cason Wallace, Chet Holmgren · TOR out: Kawhi Leonard*, Trayce Jackson-Davis · TOR fraglich: Collin Murray-Boyles*_ (* = Meldung der letzten 24 h)
 > 📰 Oklahoma City faces Toronto, looks to break home skid
@@ -158,10 +158,10 @@ _CHI out: Norman Powell*, Caleb Wilson · CHI fraglich: Leonard Miller*_ (* = Me
 
 ### LAC @ SA — Mo 01:00 Uhr
 **Sieg:** SA 69% (faire Quote 1.44) · LAC 31% (3.27) — Markt SA 68%
-**Prognose:** SA 114.3 – LAC 107.0 (Diff. SA +7.3, Total 221.3)
+**Prognose:** SA 113.9 – LAC 106.6 (Diff. SA +7.3, Total 220.6)
 **Handicap** SA -6.5: SA deckt 53% · LAC +6.5 deckt 47%
-**Over/Under 222.5:** Over 47% (2.11) · Under 53% (1.90)
-**Total-Faustregel:** Over lohnt bis 217.5 · Under lohnt ab 225.5 (≥57%)
+**Over/Under 221.5:** Over 48% (2.08) · Under 52% (1.92)
+**Total-Faustregel:** Over lohnt bis 216.5 · Under lohnt ab 224.5 (≥57%)
 **Form (letzte 5):** SA NSSSN (+3.8) · LAC NSNNN (-1.8)
 _SA out: De'Aaron Fox*, Tobias Harris*, Keldon Johnson, Jayden Quaintance · SA fraglich: Dylan Harper*, Victor Wembanyama* · LAC out: Yanic Konan Niederhauser, Bradley Beal, Jordan Miller_ (* = Meldung der letzten 24 h)
 > 📰 Sources: Veteran F Tobias Harris set to make season debut for depleted Spurs

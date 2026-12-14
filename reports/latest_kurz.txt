@@ -1,6 +1,3 @@
-ÄNDERUNGEN:
-• Neue Tipps: Under 214.5 (WSH @ BOS)
-
 TIPPS (ab Mindestquote):
 • WSH +10.5 (WSH @ BOS) 55% – ab 1.86
 • Under 214.5 (WSH @ BOS) 55% – ab 1.86
@@ -13,7 +10,7 @@ TIPPS (ab Mindestquote):
 01:30 WSH@BOS: BOS 73% · U214.5 55%
 02:00 MIA@CHI: MIA 70% · O235.5 50%
 02:00 MIL@DAL: DAL 73% · U231.5 51%
-02:00 GS@MEM: MEM 52% · U223.5 54%
+02:00 GS@MEM: MEM 52% · U224.5 54%
 02:30 NY@HOU: HOU 63% · O212.5 52%
 03:00 ATL@PHX: PHX 56% · U223.5 53%
 03:00 MIN@UTAH: MIN 65% · U224.5 51%

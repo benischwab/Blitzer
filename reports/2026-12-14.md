@@ -1,9 +1,6 @@
 # NBA-Tipps für die Nacht 14.12.–15.12.2026
 
-Stand: Mo 14.12. 09:39 Uhr · 11 Spiele · Datenbasis: 370 Saisonspiele · Heimvorteil 1.7 Pkt · Liga-Schnitt 112.3 Pkt/Team
-
-## Änderungen seit dem letzten Bericht
-- Neue Tipps: Under 214.5 (WSH @ BOS)
+Stand: Mo 14.12. 10:58 Uhr · 11 Spiele · Datenbasis: 370 Saisonspiele · Heimvorteil 1.7 Pkt · Liga-Schnitt 112.3 Pkt/Team
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -42,9 +39,9 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 - WSH @ BOS: Handicap WSH +10.5 — Modell 65%
 - WSH @ BOS: Under 214.5 — Modell-Total 206.3 (65%)
 - WSH @ BOS: Sieg WSH — Modell 37% vs. Markt 22%
-- MIL @ DAL: Handicap DAL -6.5 — Modell 64%
+- GS @ MEM: Under 224.5 — Modell-Total 217.7 (63%)
 - GS @ MEM: Handicap MEM +1.5 — Modell 62%
-- GS @ MEM: Under 223.5 — Modell-Total 217.7 (61%)
+- MIL @ DAL: Handicap DAL -7.5 — Modell 61%
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 167/260 richtig (64%), Brier 0.218
@@ -155,8 +152,8 @@ _BOS spielt Back-to-Back · BOS out: Neemias Queta*, Paul George*, Payton Pritch
 
 ### MIA @ CHI — Di 02:00 Uhr
 **Sieg:** CHI 30% (faire Quote 3.39) · MIA 70% (1.42) — Markt CHI 28%
-**Prognose:** CHI 114.2 – MIA 121.4 (Diff. MIA +7.1, Total 235.6)
-**Handicap** CHI +7.5: CHI deckt 51% · MIA -7.5 deckt 49%
+**Prognose:** CHI 113.9 – MIA 121.7 (Diff. MIA +7.8, Total 235.6)
+**Handicap** CHI +8.5: CHI deckt 52% · MIA -8.5 deckt 48%
 **Over/Under 235.5:** Over 50% (1.99) · Under 50% (2.01)
 **Total-Faustregel:** Over lohnt bis 231.5 · Under lohnt ab 239.5 (≥57%)
 **Form (letzte 5):** CHI SNNSS (-4.0) · MIA SSNSS (+7.4)
@@ -177,8 +174,8 @@ _CHI spielt Back-to-Back · CHI out: Leonard Miller*, Norman Powell, Caleb Wilso
 
 ### MIL @ DAL — Di 02:00 Uhr
 **Sieg:** DAL 73% (faire Quote 1.38) · MIL 27% (3.66) — Markt DAL 70%
-**Prognose:** DAL 119.6 – MIL 111.6 (Diff. DAL +8.1, Total 231.2)
-**Handicap** DAL -6.5: DAL deckt 55% · MIL +6.5 deckt 45%
+**Prognose:** DAL 120.0 – MIL 111.2 (Diff. DAL +8.8, Total 231.2)
+**Handicap** DAL -7.5: DAL deckt 54% · MIL +7.5 deckt 46%
 **Over/Under 231.5:** Over 49% (2.03) · Under 51% (1.97)
 **Total-Faustregel:** Over lohnt bis 227.5 · Under lohnt ab 234.5 (≥57%)
 **Form (letzte 5):** DAL SNNNS (-0.2) · MIL SSNNN (-10.6)
@@ -198,10 +195,10 @@ _DAL out: Sergio de Larrea*, Dereck Lively II, Tarik Biberovic · DAL fraglich: 
 
 ### GS @ MEM — Di 02:00 Uhr
 **Sieg:** MEM 52% (faire Quote 1.93) · GS 48% (2.08) — Markt MEM 49%
-**Prognose:** MEM 110.8 – GS 110.9 (Diff. GS +0.1, Total 221.7)
+**Prognose:** MEM 111.2 – GS 111.3 (Diff. GS +0.1, Total 222.4)
 **Handicap** MEM +1.5: MEM deckt 54% · GS -1.5 deckt 46%
-**Over/Under 223.5:** Over 46% (2.16) · Under 54% (1.86)
-**Total-Faustregel:** Over lohnt bis 217.5 · Under lohnt ab 225.5 (≥57%)
+**Over/Under 224.5:** Over 46% (2.19) · Under 54% (1.84)
+**Total-Faustregel:** Over lohnt bis 218.5 · Under lohnt ab 226.5 (≥57%)
 **Form (letzte 5):** MEM NNSNS (+3.0) · GS SNSSS (+6.8)
 _MEM out: Ty Jerome, Cameron Boozer, GG Jackson, Richie Saunders · GS out: Moses Moody, Jimmy Butler III, Kristaps Porzingis · GS fraglich: Gary Payton II*, Draymond Green*_ (* = Meldung der letzten 24 h)
 > 📰 Golden State faces Memphis on 3-game win streak

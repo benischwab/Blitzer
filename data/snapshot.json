@@ -84,7 +84,7 @@
 "dtd": [
 "Pelle Larsson"
 ],
-"spread": 7.5,
+"spread": 8.5,
 "total": 235.5,
 "p_home": 0.2953
 },
@@ -105,7 +105,7 @@
 "Kyrie Irving",
 "Moussa Cisse"
 ],
-"spread": -6.5,
+"spread": -7.5,
 "total": 231.5,
 "p_home": 0.7269
 },
@@ -127,8 +127,8 @@
 "Gary Payton II"
 ],
 "spread": 1.5,
-"total": 223.5,
-"p_home": 0.5185
+"total": 224.5,
+"p_home": 0.5184
 },
 "401910111": {
 "matchup": "NY @ HOU",

@@ -1,6 +1,6 @@
 # NBA-Tipps für die Nacht 14.12.–15.12.2026
 
-Stand: Mo 14.12. 10:58 Uhr · 11 Spiele · Datenbasis: 370 Saisonspiele · Heimvorteil 1.7 Pkt · Liga-Schnitt 112.3 Pkt/Team
+Stand: Mo 14.12. 11:53 Uhr · 11 Spiele · Datenbasis: 370 Saisonspiele · Heimvorteil 1.7 Pkt · Liga-Schnitt 112.3 Pkt/Team
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -12,18 +12,18 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 |---|---|---|---|---|---|
 | WSH +10.5 | WSH @ BOS | 55% | 1.89 | +4.7% | **1.86** |
 | Under 214.5 | WSH @ BOS | 55% | 1.87 | +3.3% | **1.86** |
-| Sieg DAL | MIL @ DAL | 73% | 1.37 | -0.3% | **1.42** | _(nur mit besserer Quote)_
+| Sieg DAL | MIL @ DAL | 73% | 1.36 | -0.6% | **1.41** | _(nur mit besserer Quote)_
 
 **Sichere 2er-Kombi**
 - Sieg BOS (WSH @ BOS) — 73%, DK 1.24
-- Sieg DAL (MIL @ DAL) — 73%, DK 1.37
-- **Trefferchance 53%** · DK-Quote 1.70 (-9.7%) · **lohnt ab Sporttip-Gesamtquote 1.94** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
+- Sieg DAL (MIL @ DAL) — 73%, DK 1.36
+- **Trefferchance 54%** · DK-Quote 1.68 (-10.0%) · **lohnt ab Sporttip-Gesamtquote 1.92** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
 
 **3er-Kombi (höhere Quote)**
-- Sieg DAL (MIL @ DAL) — 73%, DK 1.37
+- Sieg DAL (MIL @ DAL) — 73%, DK 1.36
 - Sieg DET (BKN @ DET) — 71%, DK 1.31
 - Sieg LAL (NO @ LAL) — 68%, DK 1.38
-- **Trefferchance 35%** · DK-Quote 2.47 (-13.3%) · **lohnt ab Sporttip-Gesamtquote 2.94** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
+- **Trefferchance 35%** · DK-Quote 2.45 (-13.5%) · **lohnt ab Sporttip-Gesamtquote 2.92** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
 
 **Sichere Spieler-Linien** (konstanteste Spieler, Chance ≈ 75 %)
 - Giannis Antetokounmpo (MIA, MIA @ CHI): über 39.5 P+R+A — 77% · lohnt ab Quote **1.34**
@@ -152,8 +152,8 @@ _BOS spielt Back-to-Back · BOS out: Neemias Queta*, Paul George*, Payton Pritch
 
 ### MIA @ CHI — Di 02:00 Uhr
 **Sieg:** CHI 30% (faire Quote 3.39) · MIA 70% (1.42) — Markt CHI 28%
-**Prognose:** CHI 113.9 – MIA 121.7 (Diff. MIA +7.8, Total 235.6)
-**Handicap** CHI +8.5: CHI deckt 52% · MIA -8.5 deckt 48%
+**Prognose:** CHI 114.2 – MIA 121.4 (Diff. MIA +7.1, Total 235.6)
+**Handicap** CHI +7.5: CHI deckt 51% · MIA -7.5 deckt 49%
 **Over/Under 235.5:** Over 50% (1.99) · Under 50% (2.01)
 **Total-Faustregel:** Over lohnt bis 231.5 · Under lohnt ab 239.5 (≥57%)
 **Form (letzte 5):** CHI SNNSS (-4.0) · MIA SSNSS (+7.4)
@@ -173,7 +173,7 @@ _CHI spielt Back-to-Back · CHI out: Leonard Miller*, Norman Powell, Caleb Wilso
 | Klay Thompson (MIA) | 25 | 15.0 (11.5 / 15.5) | 2.1 | 2.4 | 3.6 | 19.4 |
 
 ### MIL @ DAL — Di 02:00 Uhr
-**Sieg:** DAL 73% (faire Quote 1.38) · MIL 27% (3.66) — Markt DAL 70%
+**Sieg:** DAL 73% (faire Quote 1.37) · MIL 27% (3.73) — Markt DAL 71%
 **Prognose:** DAL 120.0 – MIL 111.2 (Diff. DAL +8.8, Total 231.2)
 **Handicap** DAL -7.5: DAL deckt 54% · MIL +7.5 deckt 46%
 **Over/Under 231.5:** Over 49% (2.03) · Under 51% (1.97)

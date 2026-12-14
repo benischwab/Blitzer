@@ -3362,19 +3362,19 @@
 },
 "401910108": {
 "p_home": 0.2953,
-"margin": -7.85,
+"margin": -7.15,
 "total": 235.62,
 "matchup": "MIA @ CHI",
 "home": "CHI",
 "away": "MIA",
 "day": "2026-12-14",
-"home_spread": 8.5,
-"p_cover": 0.52,
+"home_spread": 7.5,
+"p_cover": 0.5108,
 "line_total": 235.5,
 "p_over": 0.5026
 },
 "401910109": {
-"p_home": 0.7269,
+"p_home": 0.7319,
 "margin": 8.75,
 "total": 231.2,
 "matchup": "MIL @ DAL",
@@ -3402,7 +3402,7 @@
 "401910111": {
 "p_home": 0.6334,
 "margin": 5.11,
-"total": 213.5,
+"total": 213.51,
 "matchup": "NY @ HOU",
 "home": "HOU",
 "away": "NY",

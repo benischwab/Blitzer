@@ -1,6 +1,9 @@
 # NBA-Tipps für die Nacht 14.12.–15.12.2026
 
-Stand: Mo 14.12. 06:48 Uhr · 11 Spiele · Datenbasis: 370 Saisonspiele · Heimvorteil 1.7 Pkt · Liga-Schnitt 112.3 Pkt/Team
+Stand: Mo 14.12. 09:39 Uhr · 11 Spiele · Datenbasis: 370 Saisonspiele · Heimvorteil 1.7 Pkt · Liga-Schnitt 112.3 Pkt/Team
+
+## Änderungen seit dem letzten Bericht
+- Neue Tipps: Under 214.5 (WSH @ BOS)
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -10,20 +13,20 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 
 | Tipp | Spiel | Chance | DK-Quote | EV (DK) | Mindestquote |
 |---|---|---|---|---|---|
-| WSH +10.5 | WSH @ BOS | 55% | 1.96 | +8.5% | **1.86** |
-| Sieg DAL | MIL @ DAL | 73% | 1.35 | -0.7% | **1.40** | _(nur mit besserer Quote)_
-| Sieg HOU | NY @ HOU | 63% | 1.56 | -1.3% | **1.63** | _(nur mit besserer Quote)_
+| WSH +10.5 | WSH @ BOS | 55% | 1.89 | +4.7% | **1.86** |
+| Under 214.5 | WSH @ BOS | 55% | 1.87 | +3.3% | **1.86** |
+| Sieg DAL | MIL @ DAL | 73% | 1.37 | -0.3% | **1.42** | _(nur mit besserer Quote)_
 
 **Sichere 2er-Kombi**
-- Sieg BOS (WSH @ BOS) — 74%, DK 1.22
-- Sieg DAL (MIL @ DAL) — 73%, DK 1.35
-- **Trefferchance 54%** · DK-Quote 1.65 (-10.4%) · **lohnt ab Sporttip-Gesamtquote 1.90** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
+- Sieg BOS (WSH @ BOS) — 73%, DK 1.24
+- Sieg DAL (MIL @ DAL) — 73%, DK 1.37
+- **Trefferchance 53%** · DK-Quote 1.70 (-9.7%) · **lohnt ab Sporttip-Gesamtquote 1.94** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
 
 **3er-Kombi (höhere Quote)**
-- Sieg BOS (WSH @ BOS) — 74%, DK 1.22
-- Sieg DAL (MIL @ DAL) — 73%, DK 1.35
-- Sieg MIN (MIN @ UTAH) — 66%, DK 1.46
-- **Trefferchance 36%** · DK-Quote 2.41 (-13.9%) · **lohnt ab Sporttip-Gesamtquote 2.89** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
+- Sieg DAL (MIL @ DAL) — 73%, DK 1.37
+- Sieg DET (BKN @ DET) — 71%, DK 1.31
+- Sieg LAL (NO @ LAL) — 68%, DK 1.38
+- **Trefferchance 35%** · DK-Quote 2.47 (-13.3%) · **lohnt ab Sporttip-Gesamtquote 2.94** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
 
 **Sichere Spieler-Linien** (konstanteste Spieler, Chance ≈ 75 %)
 - Giannis Antetokounmpo (MIA, MIA @ CHI): über 39.5 P+R+A — 77% · lohnt ab Quote **1.34**
@@ -36,11 +39,11 @@ _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. L
 
 ## Auffälligkeiten (eigenes Modell ≠ Buchmacher)
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
-- WSH @ BOS: Sieg WSH — Modell 37% vs. Markt 21%
 - WSH @ BOS: Handicap WSH +10.5 — Modell 65%
-- WSH @ BOS: Under 213.5 — Modell-Total 206.3 (63%)
+- WSH @ BOS: Under 214.5 — Modell-Total 206.3 (65%)
+- WSH @ BOS: Sieg WSH — Modell 37% vs. Markt 22%
+- MIL @ DAL: Handicap DAL -6.5 — Modell 64%
 - GS @ MEM: Handicap MEM +1.5 — Modell 62%
-- MIL @ DAL: Handicap DAL -7.5 — Modell 61%
 - GS @ MEM: Under 223.5 — Modell-Total 217.7 (61%)
 
 ## Bilanz bisheriger Tipps
@@ -65,15 +68,15 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 ## Spiele
 
 ### TOR @ CHA — Di 01:00 Uhr
-**Sieg:** CHA 47% (faire Quote 2.11) · TOR 53% (1.90) — Markt CHA 47%
-**Prognose:** CHA 105.1 – TOR 106.5 (Diff. TOR +1.4, Total 211.6)
+**Sieg:** CHA 48% (faire Quote 2.10) · TOR 52% (1.91) — Markt CHA 48%
+**Prognose:** CHA 105.5 – TOR 106.8 (Diff. TOR +1.4, Total 212.3)
 **Handicap** CHA +1.5: CHA deckt 50% · TOR -1.5 deckt 50%
-**Over/Under 210.5:** Over 52% (1.91) · Under 48% (2.10)
-**Total-Faustregel:** Over lohnt bis 207.5 · Under lohnt ab 215.5 (≥57%)
+**Over/Under 211.5:** Over 52% (1.93) · Under 48% (2.07)
+**Total-Faustregel:** Over lohnt bis 208.5 · Under lohnt ab 216.5 (≥57%)
 **Form (letzte 5):** CHA SNNNS (-1.0) · TOR NNSSN (-1.0)
 _CHA out: Kon Knueppel · TOR spielt Back-to-Back · TOR out: Collin Murray-Boyles*, Trayce Jackson-Davis_ (* = Meldung der letzten 24 h)
+> 📰 Reid and the Hornets host conference foe Toronto
 > 📰 Thunder rally in the 4th quarter and beat the Raptors 116-110
-> 📰 Toronto Raptors vs. Oklahoma City Thunder: Game Highlights
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
@@ -88,14 +91,14 @@ _CHA out: Kon Knueppel · TOR spielt Back-to-Back · TOR out: Collin Murray-Boyl
 
 ### BKN @ DET — Di 01:00 Uhr
 **Sieg:** DET 71% (faire Quote 1.41) · BKN 29% (3.47) — Markt DET 73%
-**Prognose:** DET 110.5 – BKN 102.7 (Diff. DET +7.7, Total 213.2)
+**Prognose:** DET 110.8 – BKN 103.1 (Diff. DET +7.7, Total 213.9)
 **Handicap** DET -8.5: DET deckt 48% · BKN +8.5 deckt 52%
-**Over/Under 212.5:** Over 51% (1.94) · Under 49% (2.06)
-**Total-Faustregel:** Over lohnt bis 209.5 · Under lohnt ab 216.5 (≥57%)
+**Over/Under 213.5:** Over 51% (1.97) · Under 49% (2.03)
+**Total-Faustregel:** Over lohnt bis 210.5 · Under lohnt ab 217.5 (≥57%)
 **Form (letzte 5):** DET SSNSN (+2.0) · BKN NSSSN (+4.4)
 _DET spielt Back-to-Back · DET out: Paul Reed, Javonte Green, Jalen Duren, Cade Cunningham, Taurean Prince · BKN spielt Back-to-Back · BKN out: Grant Nelson, Moritz Wagner, Nolan Traore_
+> 📰 Brooklyn takes road win streak into matchup with Detroit
 > 📰 Ivica Zubac scores 28 as the Pacers beat the Pistons 122-108
-> 📰 Detroit Pistons vs. Indiana Pacers: Game Highlights
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
@@ -131,15 +134,15 @@ _ORL out: Franz Wagner*, Izaiyah Nelson, Noah Penda, Jonathan Isaac, Paolo Banch
 | VJ Edgecombe (PHI) | 34 | 13.3 (10.5 / 13.5) | 5.3 | 5.1 | 1.5 | 23.7 |
 
 ### WSH @ BOS — Di 01:30 Uhr
-**Sieg:** BOS 74% (faire Quote 1.35) · WSH 26% (3.83) — Markt BOS 79%
-**Prognose:** BOS 110.1 – WSH 101.3 (Diff. BOS +8.8, Total 211.4)
+**Sieg:** BOS 73% (faire Quote 1.37) · WSH 27% (3.73) — Markt BOS 78%
+**Prognose:** BOS 110.4 – WSH 101.6 (Diff. BOS +8.8, Total 212.1)
 **Handicap** BOS -10.5: BOS deckt 45% · WSH +10.5 deckt 55%
-**Over/Under 213.5:** Over 45% (2.20) · Under 55% (1.83)
-**Total-Faustregel:** Over lohnt bis 207.5 · Under lohnt ab 215.5 (≥57%)
+**Over/Under 214.5:** Over 45% (2.24) · Under 55% (1.81)
+**Total-Faustregel:** Over lohnt bis 208.5 · Under lohnt ab 215.5 (≥57%)
 **Form (letzte 5):** BOS SSSSS (+10.8) · WSH NNSSN (-3.6)
 _BOS spielt Back-to-Back · BOS out: Neemias Queta*, Paul George*, Payton Pritchard* · WSH out: Tristan Vukcevic, Justin Champagnie, Jamir Watkins · WSH fraglich: Kyshawn George*_ (* = Meldung der letzten 24 h)
+> 📰 Boston plays Washington, seeks 7th straight win
 > 📰 Tatum leads the Celtics past the Nets 115-105 in their return from the NBA Cup title
-> 📰 Boston Celtics vs. Brooklyn Nets: Game Highlights
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
@@ -151,15 +154,15 @@ _BOS spielt Back-to-Back · BOS out: Neemias Queta*, Paul George*, Payton Pritch
 | Trae Young (WSH) | 33 | 16.0 (12.5 / 16.5) | 2.4 | 8.8 | 2.5 | 27.2 |
 
 ### MIA @ CHI — Di 02:00 Uhr
-**Sieg:** CHI 30% (faire Quote 3.38) · MIA 70% (1.42) — Markt CHI 28%
-**Prognose:** CHI 113.9 – MIA 121.0 (Diff. MIA +7.2, Total 234.9)
+**Sieg:** CHI 30% (faire Quote 3.39) · MIA 70% (1.42) — Markt CHI 28%
+**Prognose:** CHI 114.2 – MIA 121.4 (Diff. MIA +7.1, Total 235.6)
 **Handicap** CHI +7.5: CHI deckt 51% · MIA -7.5 deckt 49%
-**Over/Under 234.5:** Over 51% (1.96) · Under 49% (2.04)
-**Total-Faustregel:** Over lohnt bis 231.5 · Under lohnt ab 238.5 (≥57%)
+**Over/Under 235.5:** Over 50% (1.99) · Under 50% (2.01)
+**Total-Faustregel:** Over lohnt bis 231.5 · Under lohnt ab 239.5 (≥57%)
 **Form (letzte 5):** CHI SNNSS (-4.0) · MIA SSNSS (+7.4)
 _CHI spielt Back-to-Back · CHI out: Leonard Miller*, Norman Powell, Caleb Wilson · MIA fraglich: Pelle Larsson*_ (* = Meldung der letzten 24 h)
+> 📰 Antetokounmpo and the Heat visit conference foe Chicago
 > 📰 Hawkins and Buzelis help the Bulls cool off the Rockets with a 115-107 win
-> 📰 Houston Rockets vs. Chicago Bulls: Game Highlights
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
@@ -173,15 +176,14 @@ _CHI spielt Back-to-Back · CHI out: Leonard Miller*, Norman Powell, Caleb Wilso
 | Klay Thompson (MIA) | 25 | 15.0 (11.5 / 15.5) | 2.1 | 2.4 | 3.6 | 19.4 |
 
 ### MIL @ DAL — Di 02:00 Uhr
-**Sieg:** DAL 73% (faire Quote 1.36) · MIL 27% (3.76) — Markt DAL 71%
-**Prognose:** DAL 120.3 – MIL 111.6 (Diff. DAL +8.8, Total 231.9)
-**Handicap** DAL -7.5: DAL deckt 54% · MIL +7.5 deckt 46%
-**Over/Under 232.5:** Over 49% (2.05) · Under 51% (1.95)
-**Total-Faustregel:** Over lohnt bis 228.5 · Under lohnt ab 235.5 (≥57%)
+**Sieg:** DAL 73% (faire Quote 1.38) · MIL 27% (3.66) — Markt DAL 70%
+**Prognose:** DAL 119.6 – MIL 111.6 (Diff. DAL +8.1, Total 231.2)
+**Handicap** DAL -6.5: DAL deckt 55% · MIL +6.5 deckt 45%
+**Over/Under 231.5:** Over 49% (2.03) · Under 51% (1.97)
+**Total-Faustregel:** Over lohnt bis 227.5 · Under lohnt ab 234.5 (≥57%)
 **Form (letzte 5):** DAL SNNNS (-0.2) · MIL SSNNN (-10.6)
 _DAL out: Sergio de Larrea*, Dereck Lively II, Tarik Biberovic · DAL fraglich: Kyrie Irving*, Moussa Cisse*, Jett Howard* · MIL out: Myles Turner · MIL fraglich: Gary Trent Jr.*, Kyle Kuzma*_ (* = Meldung der letzten 24 h)
 > 📰 Milwaukee plays Dallas on 3-game road skid
-> 📰 Spencer and Coward each score 25 as the Grizzlies beat the Bucks 136-103
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
@@ -195,7 +197,7 @@ _DAL out: Sergio de Larrea*, Dereck Lively II, Tarik Biberovic · DAL fraglich: 
 | Brayden Burries (MIL) | 24 | 12.3 (9.5 / 12.5) | 5.6 | 3.0 | 1.2 | 20.9 |
 
 ### GS @ MEM — Di 02:00 Uhr
-**Sieg:** MEM 51% (faire Quote 1.96) · GS 49% (2.04) — Markt MEM 48%
+**Sieg:** MEM 52% (faire Quote 1.93) · GS 48% (2.08) — Markt MEM 49%
 **Prognose:** MEM 110.8 – GS 110.9 (Diff. GS +0.1, Total 221.7)
 **Handicap** MEM +1.5: MEM deckt 54% · GS -1.5 deckt 46%
 **Over/Under 223.5:** Over 46% (2.16) · Under 54% (1.86)
@@ -223,8 +225,8 @@ _MEM out: Ty Jerome, Cameron Boozer, GG Jackson, Richie Saunders · GS out: Mose
 **Total-Faustregel:** Over lohnt bis 209.5 · Under lohnt ab 217.5 (≥57%)
 **Form (letzte 5):** HOU SSSSN (+5.4) · NY NNNSN (-3.0)
 _HOU spielt Back-to-Back · NY out: Miles McBride, Jordan Clarkson · NY fraglich: Jalen Brunson*_ (* = Meldung der letzten 24 h)
+> 📰 Houston takes home win streak into matchup with New York
 > 📰 Hawkins and Buzelis help the Bulls cool off the Rockets with a 115-107 win
-> 📰 Houston Rockets vs. Chicago Bulls: Game Highlights
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
@@ -238,11 +240,11 @@ _HOU spielt Back-to-Back · NY out: Miles McBride, Jordan Clarkson · NY fraglic
 | Landry Shamet (NY) | 30 | 11.1 (8.5 / 11.5) | 2.7 | 1.9 | 2.4 | 15.7 |
 
 ### ATL @ PHX — Di 03:00 Uhr
-**Sieg:** PHX 56% (faire Quote 1.77) · ATL 44% (2.30) — Markt PHX 56%
-**Prognose:** PHX 112.0 – ATL 109.5 (Diff. PHX +2.5, Total 221.6)
+**Sieg:** PHX 56% (faire Quote 1.80) · ATL 44% (2.25) — Markt PHX 55%
+**Prognose:** PHX 112.4 – ATL 109.9 (Diff. PHX +2.5, Total 222.3)
 **Handicap** PHX -2.5: PHX deckt 50% · ATL +2.5 deckt 50%
-**Over/Under 222.5:** Over 48% (2.08) · Under 52% (1.92)
-**Total-Faustregel:** Over lohnt bis 217.5 · Under lohnt ab 225.5 (≥57%)
+**Over/Under 223.5:** Over 47% (2.11) · Under 53% (1.90)
+**Total-Faustregel:** Over lohnt bis 218.5 · Under lohnt ab 226.5 (≥57%)
 **Form (letzte 5):** PHX NSNNN (-7.4) · ATL NNSNS (-2.2)
 _PHX out: Luke Kennard*, Mark Williams · PHX fraglich: Khaman Maluach* · ATL out: Luguentz Dort*, Jalen Johnson*, Mouhamed Gueye, Asa Newell, CJ McCollum, Henri Veesaar_ (* = Meldung der letzten 24 h)
 > 📰 Phoenix takes on Atlanta, looks to halt 3-game slide
@@ -260,11 +262,11 @@ _PHX out: Luke Kennard*, Mark Williams · PHX fraglich: Khaman Maluach* · ATL o
 | Dyson Daniels (ATL) | 33 | 9.4 (6.5 / 9.5) | 8.4 | 5.3 | 0.5 | 23.2 |
 
 ### MIN @ UTAH — Di 03:00 Uhr
-**Sieg:** UTAH 34% (faire Quote 2.92) · MIN 66% (1.52) — Markt UTAH 34%
-**Prognose:** UTAH 109.1 – MIN 114.0 (Diff. MIN +4.9, Total 223.1)
+**Sieg:** UTAH 35% (faire Quote 2.84) · MIN 65% (1.54) — Markt UTAH 36%
+**Prognose:** UTAH 109.4 – MIN 114.4 (Diff. MIN +4.9, Total 223.8)
 **Handicap** UTAH +4.5: UTAH deckt 49% · MIN -4.5 deckt 51%
-**Over/Under 223.5:** Over 49% (2.03) · Under 51% (1.97)
-**Total-Faustregel:** Over lohnt bis 219.5 · Under lohnt ab 226.5 (≥57%)
+**Over/Under 224.5:** Over 49% (2.06) · Under 51% (1.94)
+**Total-Faustregel:** Over lohnt bis 220.5 · Under lohnt ab 227.5 (≥57%)
 **Form (letzte 5):** UTAH SNSSN (+1.8) · MIN SSSNS (+4.2)
 _UTAH out: Jaren Jackson Jr.*, Josh Green · MIN out: LaMelo Ball*, Jaylen Clark*, Donte DiVincenzo, Anthony Edwards · MIN fraglich: Terrence Shannon Jr.*, Joan Beringer*_ (* = Meldung der letzten 24 h)
 > 📰 McDaniels, Timberwolves take on the Jazz
@@ -282,15 +284,15 @@ _UTAH out: Jaren Jackson Jr.*, Josh Green · MIN out: LaMelo Ball*, Jaylen Clark
 | Terrence Shannon Jr. (MIN) | 26 | 14.6 (11.5 / 15.5) | 2.7 | 3.1 | 1.7 | 20.4 |
 
 ### NO @ LAL — Di 04:00 Uhr
-**Sieg:** LAL 67% (faire Quote 1.49) · NO 33% (3.05) — Markt LAL 69%
-**Prognose:** LAL 117.1 – NO 111.0 (Diff. LAL +6.0, Total 228.1)
+**Sieg:** LAL 68% (faire Quote 1.47) · NO 32% (3.11) — Markt LAL 70%
+**Prognose:** LAL 116.7 – NO 110.7 (Diff. LAL +6.0, Total 227.4)
 **Handicap** LAL -6.5: LAL deckt 49% · NO +6.5 deckt 51%
-**Over/Under 228.5:** Over 49% (2.04) · Under 51% (1.96)
-**Total-Faustregel:** Over lohnt bis 224.5 · Under lohnt ab 231.5 (≥57%)
+**Over/Under 227.5:** Over 50% (2.01) · Under 50% (1.99)
+**Total-Faustregel:** Over lohnt bis 223.5 · Under lohnt ab 231.5 (≥57%)
 **Form (letzte 5):** LAL SNSSN (+2.4) · NO SNNNS (+1.6)
 _LAL out: Luka Doncic* · NO spielt Back-to-Back · NO out: Bennedict Mathurin*, Karlo Matkovic*_ (* = Meldung der letzten 24 h)
+> 📰 Williamson, Pelicans square off against the Lakers
 > 📰 New Orleans Pelicans vs. Sacramento Kings: Game Highlights
-> 📰 Michael Porter Jr. leads Pelicans with 28 points in winning debut
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|

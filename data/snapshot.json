@@ -10,8 +10,8 @@
 ],
 "dtd": [],
 "spread": 1.5,
-"total": 210.5,
-"p_home": 0.4738
+"total": 211.5,
+"p_home": 0.4753
 },
 "401910105": {
 "matchup": "BKN @ DET",
@@ -29,8 +29,8 @@
 ],
 "dtd": [],
 "spread": -8.5,
-"total": 212.5,
-"p_home": 0.7117
+"total": 213.5,
+"p_home": 0.7116
 },
 "401910106": {
 "matchup": "PHI @ ORL",
@@ -69,8 +69,8 @@
 "Kyshawn George"
 ],
 "spread": -10.5,
-"total": 213.5,
-"p_home": 0.7389
+"total": 214.5,
+"p_home": 0.7322
 },
 "401910108": {
 "matchup": "MIA @ CHI",
@@ -85,8 +85,8 @@
 "Pelle Larsson"
 ],
 "spread": 7.5,
-"total": 234.5,
-"p_home": 0.2959
+"total": 235.5,
+"p_home": 0.2953
 },
 "401910109": {
 "matchup": "MIL @ DAL",
@@ -105,9 +105,9 @@
 "Kyrie Irving",
 "Moussa Cisse"
 ],
-"spread": -7.5,
-"total": 232.5,
-"p_home": 0.7338
+"spread": -6.5,
+"total": 231.5,
+"p_home": 0.7269
 },
 "401910110": {
 "matchup": "GS @ MEM",
@@ -128,7 +128,7 @@
 ],
 "spread": 1.5,
 "total": 223.5,
-"p_home": 0.51
+"p_home": 0.5185
 },
 "401910111": {
 "matchup": "NY @ HOU",
@@ -163,8 +163,8 @@
 "Khaman Maluach"
 ],
 "spread": -2.5,
-"total": 222.5,
-"p_home": 0.5648
+"total": 223.5,
+"p_home": 0.5564
 },
 "401910113": {
 "matchup": "MIN @ UTAH",
@@ -183,8 +183,8 @@
 "Terrence Shannon Jr."
 ],
 "spread": 4.5,
-"total": 223.5,
-"p_home": 0.342
+"total": 224.5,
+"p_home": 0.3518
 },
 "401910114": {
 "matchup": "NO @ LAL",
@@ -197,11 +197,12 @@
 ],
 "dtd": [],
 "spread": -6.5,
-"total": 228.5,
-"p_home": 0.6722
+"total": 227.5,
+"p_home": 0.6784
 },
 "_tips": [
-"WSH +10.5 (WSH @ BOS)"
+"WSH +10.5 (WSH @ BOS)",
+"Under 214.5 (WSH @ BOS)"
 ],
 "_game_day": "2026-12-14"
 }

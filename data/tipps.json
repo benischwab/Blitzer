@@ -3452,8 +3452,8 @@
 "p_over": 0.4968
 },
 "401910115": {
-"p_home": 0.361,
-"margin": -4.85,
+"p_home": 0.3611,
+"margin": -4.84,
 "total": 224.23,
 "matchup": "SA @ CLE",
 "home": "CLE",
@@ -3465,15 +3465,15 @@
 "p_over": 0.4942
 },
 "401910116": {
-"p_home": 0.4905,
-"margin": -0.59,
+"p_home": 0.4841,
+"margin": -1.29,
 "total": 231.1,
 "matchup": "DEN @ POR",
 "home": "POR",
 "away": "DEN",
 "day": "2026-12-15",
-"home_spread": 1.5,
-"p_cover": 0.5279,
+"home_spread": 2.5,
+"p_cover": 0.537,
 "line_total": 233.5,
 "p_over": 0.4485
 }

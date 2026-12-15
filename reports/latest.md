@@ -1,9 +1,6 @@
 # NBA-Tipps für die Nacht 15.12.–16.12.2026
 
-Stand: Di 15.12. 17:00 Uhr · 2 Spiele · Datenbasis: 381 Saisonspiele · Heimvorteil 1.9 Pkt · Liga-Schnitt 112.4 Pkt/Team
-
-## Änderungen seit dem letzten Bericht
-- DEN @ POR: Yang Hansen fällt NEU aus
+Stand: Di 15.12. 17:53 Uhr · 2 Spiele · Datenbasis: 381 Saisonspiele · Heimvorteil 1.9 Pkt · Liga-Schnitt 112.4 Pkt/Team
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -34,8 +31,8 @@ _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. L
 ## Auffälligkeiten (eigenes Modell ≠ Buchmacher)
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
 - DEN @ POR: Under 233.5 — Modell-Total 225.5 (65%)
-- DEN @ POR: Handicap POR +1.5 — Modell 58%
-- DEN @ POR: Sieg POR — Modell 54% vs. Markt 47%
+- DEN @ POR: Handicap POR +2.5 — Modell 61%
+- DEN @ POR: Sieg POR — Modell 54% vs. Markt 46%
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 174/271 richtig (64%), Brier 0.218
@@ -90,9 +87,9 @@ _CLE out: Nae'Qwan Tomlin* · SA out: Luke Kornet*, Jayden Quaintance*, De'Aaron
 | Devin Vassell (SA) | 32 | 12.8 (10.5 / 13.5) | 3.9 | 3.1 | 2.2 | 19.8 |
 
 ### DEN @ POR — Mi 05:00 Uhr
-**Sieg:** POR 49% (faire Quote 2.04) · DEN 51% (1.96) — Markt POR 47%
-**Prognose:** POR 115.3 – DEN 115.8 (Diff. DEN +0.6, Total 231.1)
-**Handicap** POR +1.5: POR deckt 53% · DEN -1.5 deckt 47%
+**Sieg:** POR 48% (faire Quote 2.07) · DEN 52% (1.94) — Markt POR 46%
+**Prognose:** POR 114.9 – DEN 116.2 (Diff. DEN +1.3, Total 231.1)
+**Handicap** POR +2.5: POR deckt 54% · DEN -2.5 deckt 46%
 **Over/Under 233.5:** Over 45% (2.23) · Under 55% (1.81)
 **Total-Faustregel:** Over lohnt bis 227.5 · Under lohnt ab 234.5 (≥57%)
 **Form (letzte 5):** POR NSNNN (-11.0) · DEN NNSNS (-5.4)

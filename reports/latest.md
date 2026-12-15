@@ -1,10 +1,9 @@
 # NBA-Tipps für die Nacht 15.12.–16.12.2026
 
-Stand: Di 15.12. 15:44 Uhr · 2 Spiele · Datenbasis: 381 Saisonspiele · Heimvorteil 1.9 Pkt · Liga-Schnitt 112.4 Pkt/Team
+Stand: Di 15.12. 17:00 Uhr · 2 Spiele · Datenbasis: 381 Saisonspiele · Heimvorteil 1.9 Pkt · Liga-Schnitt 112.4 Pkt/Team
 
 ## Änderungen seit dem letzten Bericht
-- DEN @ POR: Total 231.5 → 233.5
-- Neue Tipps: Under 233.5 (DEN @ POR)
+- DEN @ POR: Yang Hansen fällt NEU aus
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -70,7 +69,7 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 ## Spiele
 
 ### SA @ CLE — Mi 02:00 Uhr
-**Sieg:** CLE 36% (faire Quote 2.77) · SA 64% (1.56) — Markt CLE 37%
+**Sieg:** CLE 36% (faire Quote 2.77) · SA 64% (1.57) — Markt CLE 37%
 **Prognose:** CLE 109.7 – SA 114.5 (Diff. SA +4.8, Total 224.2)
 **Handicap** CLE +4.5: CLE deckt 49% · SA -4.5 deckt 51%
 **Over/Under 224.5:** Over 49% (2.02) · Under 51% (1.98)
@@ -97,9 +96,8 @@ _CLE out: Nae'Qwan Tomlin* · SA out: Luke Kornet*, Jayden Quaintance*, De'Aaron
 **Over/Under 233.5:** Over 45% (2.23) · Under 55% (1.81)
 **Total-Faustregel:** Over lohnt bis 227.5 · Under lohnt ab 234.5 (≥57%)
 **Form (letzte 5):** POR NSNNN (-11.0) · DEN NNSNS (-5.4)
-_POR out: Jrue Holiday*, Damian Lillard*, Vit Krejci, Shaedon Sharpe · POR fraglich: Toumani Camara* · DEN out: Spencer Jones_ (* = Meldung der letzten 24 h)
+_POR out: Yang Hansen*, Jrue Holiday*, Damian Lillard*, Vit Krejci, Shaedon Sharpe · POR fraglich: Toumani Camara* · DEN out: Spencer Jones_ (* = Meldung der letzten 24 h)
 > 📰 NBA trade season preview: Key decisions and deals to watch for all 30 teams
-> 📰 NBA newcomer rankings: Where LeBron, Giannis, PG-13, AD, top rookies check in
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|

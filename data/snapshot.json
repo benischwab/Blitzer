@@ -14,7 +14,7 @@
 "Dylan Harper"
 ],
 "spread": 4.5,
-"total": 225.5,
+"total": 224.5,
 "p_home": 0.361
 },
 "401910116": {
@@ -32,9 +32,11 @@
 "Toumani Camara"
 ],
 "spread": 1.5,
-"total": 231.5,
-"p_home": 0.495
+"total": 233.5,
+"p_home": 0.4905
 },
-"_tips": [],
+"_tips": [
+"Under 233.5 (DEN @ POR)"
+],
 "_game_day": "2026-12-15"
 }

@@ -1,6 +1,10 @@
 # NBA-Tipps für die Nacht 15.12.–16.12.2026
 
-Stand: Di 15.12. 13:07 Uhr · 2 Spiele · Datenbasis: 381 Saisonspiele · Heimvorteil 1.9 Pkt · Liga-Schnitt 112.4 Pkt/Team
+Stand: Di 15.12. 15:44 Uhr · 2 Spiele · Datenbasis: 381 Saisonspiele · Heimvorteil 1.9 Pkt · Liga-Schnitt 112.4 Pkt/Team
+
+## Änderungen seit dem letzten Bericht
+- DEN @ POR: Total 231.5 → 233.5
+- Neue Tipps: Under 233.5 (DEN @ POR)
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -10,6 +14,7 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 
 | Tipp | Spiel | Chance | DK-Quote | EV (DK) | Mindestquote |
 |---|---|---|---|---|---|
+| Under 233.5 | DEN @ POR | 55% | 1.94 | +7.2% | **1.87** |
 | Sieg SA | SA @ CLE | 64% | 1.52 | -3.2% | **1.61** | _(nur mit besserer Quote)_
 
 **Sichere 2er-Kombi**
@@ -29,7 +34,7 @@ _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. L
 
 ## Auffälligkeiten (eigenes Modell ≠ Buchmacher)
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
-- DEN @ POR: Under 231.5 — Modell-Total 225.5 (61%)
+- DEN @ POR: Under 233.5 — Modell-Total 225.5 (65%)
 - DEN @ POR: Handicap POR +1.5 — Modell 58%
 - DEN @ POR: Sieg POR — Modell 54% vs. Markt 47%
 
@@ -66,13 +71,12 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 
 ### SA @ CLE — Mi 02:00 Uhr
 **Sieg:** CLE 36% (faire Quote 2.77) · SA 64% (1.56) — Markt CLE 37%
-**Prognose:** CLE 110.0 – SA 114.9 (Diff. SA +4.8, Total 224.9)
+**Prognose:** CLE 109.7 – SA 114.5 (Diff. SA +4.8, Total 224.2)
 **Handicap** CLE +4.5: CLE deckt 49% · SA -4.5 deckt 51%
-**Over/Under 225.5:** Over 49% (2.05) · Under 51% (1.95)
-**Total-Faustregel:** Over lohnt bis 221.5 · Under lohnt ab 228.5 (≥57%)
+**Over/Under 224.5:** Over 49% (2.02) · Under 51% (1.98)
+**Total-Faustregel:** Over lohnt bis 220.5 · Under lohnt ab 227.5 (≥57%)
 **Form (letzte 5):** CLE NSNNN (-15.6) · SA SSSNS (+6.2)
 _CLE out: Nae'Qwan Tomlin* · SA out: Luke Kornet*, Jayden Quaintance*, De'Aaron Fox*, Keldon Johnson · SA fraglich: Dylan Harper*_ (* = Meldung der letzten 24 h)
-> 📰 2027 NBA draft lottery: Projections, odds for top picks, plus relegation chances
 > 📰 NBA trade season preview: Key decisions and deals to watch for all 30 teams
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
@@ -87,15 +91,15 @@ _CLE out: Nae'Qwan Tomlin* · SA out: Luke Kornet*, Jayden Quaintance*, De'Aaron
 | Devin Vassell (SA) | 32 | 12.8 (10.5 / 13.5) | 3.9 | 3.1 | 2.2 | 19.8 |
 
 ### DEN @ POR — Mi 05:00 Uhr
-**Sieg:** POR 50% (faire Quote 2.02) · DEN 50% (1.98) — Markt POR 47%
-**Prognose:** POR 114.6 – DEN 115.1 (Diff. DEN +0.6, Total 229.7)
+**Sieg:** POR 49% (faire Quote 2.04) · DEN 51% (1.96) — Markt POR 47%
+**Prognose:** POR 115.3 – DEN 115.8 (Diff. DEN +0.6, Total 231.1)
 **Handicap** POR +1.5: POR deckt 53% · DEN -1.5 deckt 47%
-**Over/Under 231.5:** Over 46% (2.17) · Under 54% (1.86)
-**Total-Faustregel:** Over lohnt bis 225.5 · Under lohnt ab 233.5 (≥57%)
+**Over/Under 233.5:** Over 45% (2.23) · Under 55% (1.81)
+**Total-Faustregel:** Over lohnt bis 227.5 · Under lohnt ab 234.5 (≥57%)
 **Form (letzte 5):** POR NSNNN (-11.0) · DEN NNSNS (-5.4)
 _POR out: Jrue Holiday*, Damian Lillard*, Vit Krejci, Shaedon Sharpe · POR fraglich: Toumani Camara* · DEN out: Spencer Jones_ (* = Meldung der letzten 24 h)
-> 📰 2027 NBA draft lottery: Projections, odds for top picks, plus relegation chances
 > 📰 NBA trade season preview: Key decisions and deals to watch for all 30 teams
+> 📰 NBA newcomer rankings: Where LeBron, Giannis, PG-13, AD, top rookies check in
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|

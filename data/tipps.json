@@ -3454,28 +3454,28 @@
 "401910115": {
 "p_home": 0.361,
 "margin": -4.85,
-"total": 224.93,
+"total": 224.23,
 "matchup": "SA @ CLE",
 "home": "CLE",
 "away": "SA",
 "day": "2026-12-15",
 "home_spread": 4.5,
-"p_cover": 0.4893,
-"line_total": 225.5,
-"p_over": 0.4877
+"p_cover": 0.4894,
+"line_total": 224.5,
+"p_over": 0.4942
 },
 "401910116": {
-"p_home": 0.495,
+"p_home": 0.4905,
 "margin": -0.59,
-"total": 229.7,
+"total": 231.1,
 "matchup": "DEN @ POR",
 "home": "POR",
 "away": "DEN",
 "day": "2026-12-15",
 "home_spread": 1.5,
 "p_cover": 0.5279,
-"line_total": 231.5,
-"p_over": 0.4614
+"line_total": 233.5,
+"p_over": 0.4485
 }
 },
 "singles": {
@@ -4275,7 +4275,18 @@
 "label": "Under 214.5"
 }
 ],
-"2026-12-15": []
+"2026-12-15": [
+{
+"game_id": "401910116",
+"matchup": "DEN @ POR",
+"market": "total",
+"side": "under",
+"line": 233.5,
+"p": 0.5515,
+"dk": 1.9433962264150944,
+"label": "Under 233.5"
+}
+]
 },
 "combos": {
 "2026-11-04": [],

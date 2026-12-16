@@ -1,6 +1,6 @@
 # NBA-Tipps für die Nacht 16.12.–17.12.2026
 
-Stand: Mi 16.12. 09:57 Uhr · 13 Spiele · Datenbasis: 383 Saisonspiele · Heimvorteil 1.9 Pkt · Liga-Schnitt 112.5 Pkt/Team
+Stand: Mi 16.12. 10:49 Uhr · 13 Spiele · Datenbasis: 383 Saisonspiele · Heimvorteil 1.9 Pkt · Liga-Schnitt 112.5 Pkt/Team
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -12,18 +12,18 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 |---|---|---|---|---|---|
 | Sieg CHI | UTAH @ CHI | 55% | 1.81 | +0.3% | **1.86** | _(nur mit besserer Quote)_
 | Sieg MIN | LAL @ MIN | 59% | 1.68 | -1.7% | **1.76** | _(nur mit besserer Quote)_
-| Sieg DET | PHX @ DET | 65% | 1.51 | -1.9% | **1.59** | _(nur mit besserer Quote)_
+| Sieg DET | PHX @ DET | 65% | 1.50 | -2.4% | **1.58** | _(nur mit besserer Quote)_
 
 **Sichere 2er-Kombi**
 - Sieg HOU (MIL @ HOU) — 88%, DK 1.11
-- Sieg DET (PHX @ DET) — 65%, DK 1.51
-- **Trefferchance 57%** · DK-Quote 1.68 (-4.8%) · **lohnt ab Sporttip-Gesamtquote 1.82** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
+- Sieg DET (PHX @ DET) — 65%, DK 1.50
+- **Trefferchance 57%** · DK-Quote 1.66 (-5.2%) · **lohnt ab Sporttip-Gesamtquote 1.80** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
 
 **3er-Kombi (höhere Quote)**
 - Sieg BOS (WSH @ BOS) — 83%, DK 1.16
+- Sieg DET (PHX @ DET) — 65%, DK 1.50
 - Sieg NY (NY @ NO) — 65%, DK 1.41
-- Sieg DET (PHX @ DET) — 65%, DK 1.51
-- **Trefferchance 35%** · DK-Quote 2.49 (-12.5%) · **lohnt ab Sporttip-Gesamtquote 2.93** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
+- **Trefferchance 35%** · DK-Quote 2.46 (-12.8%) · **lohnt ab Sporttip-Gesamtquote 2.91** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
 
 **Sichere Spieler-Linien** (konstanteste Spieler, Chance ≈ 75 %)
 - Giannis Antetokounmpo (MIA, MIA @ MEM): über 38.5 P+R+A — 76% · lohnt ab Quote **1.35**
@@ -39,9 +39,9 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 - UTAH @ CHI: Under 235.5 — Modell-Total 228.8 (62%)
 - GS @ IND: Under 232.5 — Modell-Total 226.0 (62%)
 - MIL @ HOU: Handicap HOU -14.5 — Modell 60%
-- WSH @ BOS: Handicap BOS -11.5 — Modell 60%
 - MIA @ MEM: Sieg MEM — Modell 55% vs. Markt 46%
 - MIA @ MEM: Handicap MEM +1.5 — Modell 59%
+- NY @ NO: Sieg NO — Modell 41% vs. Markt 32%
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 176/273 richtig (64%), Brier 0.218
@@ -66,8 +66,8 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 
 ### WSH @ BOS — Do 01:00 Uhr
 **Sieg:** BOS 83% (faire Quote 1.20) · WSH 17% (5.99) — Markt BOS 82%
-**Prognose:** BOS 115.4 – WSH 102.8 (Diff. BOS +12.6, Total 218.1)
-**Handicap** BOS -11.5: BOS deckt 53% · WSH +11.5 deckt 47%
+**Prognose:** BOS 115.7 – WSH 102.4 (Diff. BOS +13.3, Total 218.1)
+**Handicap** BOS -12.5: BOS deckt 53% · WSH +12.5 deckt 47%
 **Over/Under 218.5:** Over 49% (2.03) · Under 51% (1.97)
 **Total-Faustregel:** Over lohnt bis 214.5 · Under lohnt ab 221.5 (≥57%)
 **Form (letzte 5):** BOS SSSSS (+15.8) · WSH NSSNN (-7.4)
@@ -109,7 +109,7 @@ _CHA out: Kon Knueppel · LAC out: Yanic Konan Niederhauser*, Bradley Beal, Jord
 | Brook Lopez (LAC) | 25 | 11.4 (6.5 / 10.5) | 5.1 | 1.8 | 1.4 | 18.2 |
 
 ### PHX @ DET — Do 01:00 Uhr
-**Sieg:** DET 65% (faire Quote 1.54) · PHX 35% (2.84) — Markt DET 63%
+**Sieg:** DET 65% (faire Quote 1.53) · PHX 35% (2.88) — Markt DET 64%
 **Prognose:** DET 110.5 – PHX 105.3 (Diff. DET +5.2, Total 215.8)
 **Handicap** DET -4.5: DET deckt 52% · PHX +4.5 deckt 48%
 **Over/Under 216.5:** Over 48% (2.06) · Under 52% (1.94)
@@ -348,7 +348,7 @@ _MIN out: Jaylen Clark*, Donte DiVincenzo, Anthony Edwards · MIN fraglich: Terr
 | Luka Doncic (LAL) | 37 | 33.5 (30.5 / 34.5) | 6.6 | 8.0 | 4.1 | 48.3 |
 | Austin Reaves (LAL) | 36 | 24.6 (21.5 / 25.5) | 3.8 | 5.2 | 2.0 | 33.8 |
 | Quentin Grimes (LAL) | 30 | 13.7 (9.5 / 13.5) | 3.0 | 3.2 | 2.2 | 20.0 |
-| Walker Kessler (LAL) | 33 | 11.3 (9.5 / 11.5) | 11.4 | 2.3 | 0.0 | 24.9 |
+| Walker Kessler (LAL) | 33 | 11.3 (9.5 / 12.5) | 11.4 | 2.3 | 0.0 | 24.9 |
 
 ---
 _Wahrscheinlichkeiten = 70% Buchmacherlinie (DraftKings via ESPN) + 30% eigenes Modell (Team-Ratings, Heimvorteil, Back-to-Back, Ausfälle). Spieler-Linien: 'Over bis X' = bis zu dieser Linie liegt P(Over) ≥ 57%. Keine Garantie – Wetten mit Verlustrisiko, nur mit Geld, das du verlieren kannst._

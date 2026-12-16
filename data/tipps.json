@@ -3479,14 +3479,14 @@
 },
 "401910117": {
 "p_home": 0.8331,
-"margin": 12.62,
+"margin": 13.32,
 "total": 218.13,
 "matchup": "WSH @ BOS",
 "home": "BOS",
 "away": "WSH",
 "day": "2026-12-16",
-"home_spread": -11.5,
-"p_cover": 0.5343,
+"home_spread": -12.5,
+"p_cover": 0.5251,
 "line_total": 218.5,
 "p_over": 0.4919
 },
@@ -3504,7 +3504,7 @@
 "p_over": 0.5058
 },
 "401910119": {
-"p_home": 0.6482,
+"p_home": 0.6531,
 "margin": 5.18,
 "total": 215.78,
 "matchup": "PHX @ DET",
@@ -3551,7 +3551,7 @@
 "away": "DAL",
 "day": "2026-12-16",
 "home_spread": 3.5,
-"p_cover": 0.501,
+"p_cover": 0.5011,
 "line_total": 225.5,
 "p_over": 0.5117
 },

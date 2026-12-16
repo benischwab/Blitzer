@@ -1,6 +1,6 @@
 # NBA-Tipps für die Nacht 16.12.–17.12.2026
 
-Stand: Mi 16.12. 11:14 Uhr · 13 Spiele · Datenbasis: 383 Saisonspiele · Heimvorteil 1.9 Pkt · Liga-Schnitt 112.5 Pkt/Team
+Stand: Mi 16.12. 23:42 Uhr · 13 Spiele · Datenbasis: 383 Saisonspiele · Heimvorteil 1.9 Pkt · Liga-Schnitt 112.5 Pkt/Team
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -10,38 +10,38 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 
 | Tipp | Spiel | Chance | DK-Quote | EV (DK) | Mindestquote |
 |---|---|---|---|---|---|
-| Sieg CHI | UTAH @ CHI | 55% | 1.81 | +0.3% | **1.86** | _(nur mit besserer Quote)_
-| Sieg MIN | LAL @ MIN | 59% | 1.68 | -1.7% | **1.76** | _(nur mit besserer Quote)_
+| Sieg ORL | CLE @ ORL | 57% | 1.74 | -1.0% | **1.81** | _(nur mit besserer Quote)_
 | Sieg DET | PHX @ DET | 65% | 1.50 | -2.4% | **1.58** | _(nur mit besserer Quote)_
+| Sieg MIN | LAL @ MIN | 56% | 1.65 | -7.1% | **1.83** | _(nur mit besserer Quote)_
 
 **Sichere 2er-Kombi**
 - Sieg HOU (MIL @ HOU) — 88%, DK 1.11
 - Sieg DET (PHX @ DET) — 65%, DK 1.50
-- **Trefferchance 57%** · DK-Quote 1.66 (-5.2%) · **lohnt ab Sporttip-Gesamtquote 1.80** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
+- **Trefferchance 57%** · DK-Quote 1.66 (-4.7%) · **lohnt ab Sporttip-Gesamtquote 1.79** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
 
 **3er-Kombi (höhere Quote)**
-- Sieg BOS (WSH @ BOS) — 83%, DK 1.16
+- Sieg OKC (SAC @ OKC) — 82%, DK 1.14
 - Sieg DET (PHX @ DET) — 65%, DK 1.50
 - Sieg NY (NY @ NO) — 65%, DK 1.41
-- **Trefferchance 35%** · DK-Quote 2.46 (-12.8%) · **lohnt ab Sporttip-Gesamtquote 2.91** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
+- **Trefferchance 35%** · DK-Quote 2.41 (-15.3%) · **lohnt ab Sporttip-Gesamtquote 2.94** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
 
 **Sichere Spieler-Linien** (konstanteste Spieler, Chance ≈ 75 %)
 - Giannis Antetokounmpo (MIA, MIA @ MEM): über 38.5 P+R+A — 76% · lohnt ab Quote **1.35**
 - Shai Gilgeous-Alexander (OKC, SAC @ OKC): über 35.5 P+R+A — 79% · lohnt ab Quote **1.31**
 - Jayson Tatum (BOS, WSH @ BOS): über 35.5 P+R+A — 76% · lohnt ab Quote **1.35**
-- Karl-Anthony Towns (NY, NY @ NO): über 33.5 P+R+A — 76% · lohnt ab Quote **1.36**
+- Karl-Anthony Towns (NY, NY @ NO): über 33.5 P+R+A — 75% · lohnt ab Quote **1.36**
 - Julius Randle (BKN, DAL @ BKN): über 28.5 P+R+A — 77% · lohnt ab Quote **1.34**
 
 _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. Lieber 2er als 4er+, und nur, wenn die Sporttip-Gesamtquote über der Mindestquote liegt._
 
 ## Auffälligkeiten (eigenes Modell ≠ Buchmacher)
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
-- UTAH @ CHI: Under 235.5 — Modell-Total 228.8 (62%)
-- GS @ IND: Under 232.5 — Modell-Total 226.0 (62%)
-- MIL @ HOU: Handicap HOU -14.5 — Modell 60%
-- MIA @ MEM: Sieg MEM — Modell 55% vs. Markt 46%
-- MIA @ MEM: Handicap MEM +1.5 — Modell 59%
-- NY @ NO: Sieg NO — Modell 41% vs. Markt 32%
+- UTAH @ CHI: Under 236.5 — Modell-Total 228.8 (64%)
+- SA @ TOR: Handicap SA +4.5 — Modell 64%
+- SA @ TOR: Sieg SA — Modell 51% vs. Markt 39%
+- GS @ IND: Sieg GS — Modell 42% vs. Markt 30%
+- UTAH @ CHI: Sieg CHI — Modell 61% vs. Markt 50%
+- MIL @ HOU: Handicap HOU -15.5 — Modell 61%
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 176/273 richtig (64%), Brier 0.218
@@ -65,37 +65,37 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 ## Spiele
 
 ### WSH @ BOS — Do 01:00 Uhr
-**Sieg:** BOS 83% (faire Quote 1.20) · WSH 17% (5.99) — Markt BOS 82%
-**Prognose:** BOS 115.7 – WSH 102.4 (Diff. BOS +13.3, Total 218.1)
-**Handicap** BOS -12.5: BOS deckt 53% · WSH +12.5 deckt 47%
-**Over/Under 218.5:** Over 49% (2.03) · Under 51% (1.97)
-**Total-Faustregel:** Over lohnt bis 214.5 · Under lohnt ab 221.5 (≥57%)
+**Sieg:** BOS 81% (faire Quote 1.24) · WSH 19% (5.14) — Markt BOS 81%
+**Prognose:** BOS 114.0 – WSH 102.4 (Diff. BOS +11.6, Total 216.4)
+**Handicap** BOS -11.5: BOS deckt 50% · WSH +11.5 deckt 50%
+**Over/Under 217.5:** Over 48% (2.10) · Under 52% (1.91)
+**Total-Faustregel:** Over lohnt bis 212.5 · Under lohnt ab 220.5 (≥57%)
 **Form (letzte 5):** BOS SSSSS (+15.8) · WSH NSSNN (-7.4)
-_BOS fraglich: Payton Pritchard*, Derrick White* · WSH out: Tristan Vukcevic, Justin Champagnie, Jamir Watkins · WSH fraglich: Alex Sarr*_ (* = Meldung der letzten 24 h)
-> 📰 NBA trade deadline: Every player who can and cannot be dealt
-> 📰 Stephen A.: Beware, the Celtics are the best team in the East
+_BOS out: Derrick White* · WSH out: Tristan Vukcevic, Justin Champagnie, Jamir Watkins_ (* = Meldung der letzten 24 h)
+> 📰 76ers' Nick Nurse dismisses Joel Embiid trade narrative amid Anthony Davis rumor
+> 📰 Updated NBA championship, MVP odds: Celtics gaining ground; Tatum fourth for MVP
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
 | Jayson Tatum (BOS) | 36 | 26.8 (23.5 / 27.5) | 8.5 | 6.8 | 3.1 | 42.1 |
 | Paul George (BOS) | 31 | 17.5 (14.5 / 18.5) | 5.0 | 4.1 | 2.7 | 26.6 |
-| Derrick White (BOS) | 31 | 15.7 (13.5 / 16.5) | 3.1 | 5.1 | 2.4 | 23.8 |
 | Payton Pritchard (BOS) | 29 | 14.2 (11.5 / 14.5) | 2.5 | 4.2 | 2.2 | 20.8 |
+| Neemias Queta (BOS) | 24 | 11.5 (9.5 / 12.5) | 7.3 | 2.3 | 0.5 | 21.1 |
 | Anthony Davis (WSH) | 35 | 22.1 (18.5 / 22.5) | 11.6 | 2.9 | 0.4 | 36.6 |
 | Trae Young (WSH) | 33 | 15.9 (12.5 / 16.5) | 2.5 | 8.5 | 2.5 | 26.9 |
 | AJ Dybantsa (WSH) | 35 | 15.9 (13.5 / 16.5) | 8.0 | 3.1 | 1.1 | 27.1 |
 | Kyshawn George (WSH) | 34 | 15.3 (12.5 / 15.5) | 5.5 | 4.3 | 2.4 | 25.2 |
 
 ### LAC @ CHA — Do 01:00 Uhr
-**Sieg:** CHA 56% (faire Quote 1.79) · LAC 44% (2.27) — Markt CHA 58%
-**Prognose:** CHA 108.2 – LAC 105.6 (Diff. CHA +2.5, Total 213.8)
+**Sieg:** CHA 57% (faire Quote 1.77) · LAC 43% (2.31) — Markt CHA 59%
+**Prognose:** CHA 107.1 – LAC 104.6 (Diff. CHA +2.5, Total 211.7)
 **Handicap** CHA -3.5: CHA deckt 47% · LAC +3.5 deckt 53%
-**Over/Under 213.5:** Over 51% (1.98) · Under 49% (2.02)
-**Total-Faustregel:** Over lohnt bis 210.5 · Under lohnt ab 217.5 (≥57%)
+**Over/Under 210.5:** Over 53% (1.90) · Under 47% (2.11)
+**Total-Faustregel:** Over lohnt bis 207.5 · Under lohnt ab 215.5 (≥57%)
 **Form (letzte 5):** CHA NNNSS (-1.2) · LAC SNNNN (-2.4)
 _CHA out: Kon Knueppel · LAC out: Yanic Konan Niederhauser*, Bradley Beal, Jordan Miller_ (* = Meldung der letzten 24 h)
+> 📰 NBA Power Rankings: Every team's most impactful bench player
 > 📰 DOJ: Damon Jones sold injury info from Ty Lue without Clippers coach's knowledge
-> 📰 NBA trade deadline: Every player who can and cannot be dealt
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
@@ -110,14 +110,14 @@ _CHA out: Kon Knueppel · LAC out: Yanic Konan Niederhauser*, Bradley Beal, Jord
 
 ### PHX @ DET — Do 01:00 Uhr
 **Sieg:** DET 65% (faire Quote 1.53) · PHX 35% (2.88) — Markt DET 64%
-**Prognose:** DET 110.5 – PHX 105.3 (Diff. DET +5.2, Total 215.8)
-**Handicap** DET -4.5: DET deckt 52% · PHX +4.5 deckt 48%
-**Over/Under 216.5:** Over 48% (2.06) · Under 52% (1.94)
-**Total-Faustregel:** Over lohnt bis 212.5 · Under lohnt ab 219.5 (≥57%)
+**Prognose:** DET 110.1 – PHX 104.3 (Diff. DET +5.9, Total 214.4)
+**Handicap** DET -5.5: DET deckt 51% · PHX +5.5 deckt 49%
+**Over/Under 214.5:** Over 50% (2.01) · Under 50% (1.99)
+**Total-Faustregel:** Over lohnt bis 210.5 · Under lohnt ab 218.5 (≥57%)
 **Form (letzte 5):** DET SNSNN (-1.0) · PHX SNNNS (-1.8)
-_DET out: Paul Reed*, Javonte Green*, Jalen Duren*, Cade Cunningham, Taurean Prince · PHX out: Luke Kennard*, Koa Peat*, Collin Gillespie*, Mark Williams_ (* = Meldung der letzten 24 h)
+_DET out: Paul Reed, Javonte Green, Jalen Duren, Cade Cunningham, Taurean Prince · DET fraglich: Isaiah Joe* · PHX out: Luke Kennard*, Koa Peat, Collin Gillespie, Mark Williams_ (* = Meldung der letzten 24 h)
+> 📰 NBA Power Rankings: Every team's most impactful bench player
 > 📰 NBA trade deadline: Every player who can and cannot be dealt
-> 📰 NBA trade season preview: Key decisions and deals to watch for all 30 teams
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
@@ -131,15 +131,15 @@ _DET out: Paul Reed*, Javonte Green*, Jalen Duren*, Cade Cunningham, Taurean Pri
 | Oso Ighodaro (PHX) | 22 | 5.1 (3.5 / 5.5) | 4.7 | 2.8 | 0.0 | 12.5 |
 
 ### GS @ IND — Do 01:00 Uhr
-**Sieg:** IND 52% (faire Quote 1.93) · GS 48% (2.08) — Markt IND 53%
-**Prognose:** IND 115.8 – GS 114.7 (Diff. IND +1.1, Total 230.5)
-**Handicap** IND -1.5: IND deckt 49% · GS +1.5 deckt 51%
-**Over/Under 232.5:** Over 46% (2.18) · Under 54% (1.84)
-**Total-Faustregel:** Over lohnt bis 226.5 · Under lohnt ab 234.5 (≥57%)
+**Sieg:** IND 66% (faire Quote 1.51) · GS 34% (2.97) — Markt IND 70%
+**Prognose:** IND 115.8 – GS 110.4 (Diff. IND +5.5, Total 226.2)
+**Handicap** IND -6.5: IND deckt 47% · GS +6.5 deckt 53%
+**Over/Under 227.5:** Over 47% (2.12) · Under 53% (1.89)
+**Total-Faustregel:** Over lohnt bis 222.5 · Under lohnt ab 229.5 (≥57%)
 **Form (letzte 5):** IND SSSNS (+13.2) · GS NSSSN (+5.2)
-_IND out: Johnny Furphy*, Quenton Jackson, Ben Sheppard · IND fraglich: Tyrese Haliburton* · GS out: Moses Moody, Jimmy Butler III, Kristaps Porzingis · GS fraglich: Draymond Green*_ (* = Meldung der letzten 24 h)
-> 📰 NBA trade deadline: Every player who can and cannot be dealt
-> 📰 NBA trade season preview: Key decisions and deals to watch for all 30 teams
+_IND out: Johnny Furphy*, Quenton Jackson, Ben Sheppard · IND fraglich: Tyrese Haliburton* · GS out: Stephen Curry*, Moses Moody, Jimmy Butler III, Kristaps Porzingis · GS fraglich: Draymond Green_ (* = Meldung der letzten 24 h)
+> 📰 Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation
+> 📰 NBA Power Rankings: Every team's most impactful bench player
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
@@ -153,15 +153,15 @@ _IND out: Johnny Furphy*, Quenton Jackson, Ben Sheppard · IND fraglich: Tyrese 
 | Draymond Green (GS) | 26 | 5.1 (3.5 / 5.5) | 4.7 | 5.6 | 0.8 | 15.5 |
 
 ### CLE @ ORL — Do 01:00 Uhr
-**Sieg:** ORL 60% (faire Quote 1.67) · CLE 40% (2.48) — Markt ORL 59%
-**Prognose:** ORL 110.7 – CLE 107.0 (Diff. ORL +3.7, Total 217.7)
-**Handicap** ORL -3.5: ORL deckt 51% · CLE +3.5 deckt 49%
-**Over/Under 217.5:** Over 50% (1.99) · Under 50% (2.01)
-**Total-Faustregel:** Over lohnt bis 213.5 · Under lohnt ab 221.5 (≥57%)
+**Sieg:** ORL 57% (faire Quote 1.75) · CLE 43% (2.33) — Markt ORL 55%
+**Prognose:** ORL 111.4 – CLE 108.4 (Diff. ORL +3.0, Total 219.8)
+**Handicap** ORL -2.5: ORL deckt 51% · CLE +2.5 deckt 49%
+**Over/Under 220.5:** Over 48% (2.07) · Under 52% (1.94)
+**Total-Faustregel:** Over lohnt bis 215.5 · Under lohnt ab 223.5 (≥57%)
 **Form (letzte 5):** ORL SSNSS (+13.2) · CLE SNNNN (-13.0)
-_ORL out: Noah Penda*, Jonathan Isaac*, Paolo Banchero*, Franz Wagner, Izaiyah Nelson · CLE spielt Back-to-Back · CLE out: Nae'Qwan Tomlin_ (* = Meldung der letzten 24 h)
-> 📰 Victor Wembanyama takes control in 4th quarter as Spurs rally for 117-113 victory over Cavaliers
-> 📰 San Antonio Spurs vs. Cleveland Cavaliers: Game Highlights
+_ORL out: Noah Penda, Jonathan Isaac, Paolo Banchero, Franz Wagner, Izaiyah Nelson · CLE spielt Back-to-Back · CLE out: Nae'Qwan Tomlin_
+> 📰 Cleveland takes on Orlando on 4-game slide
+> 📰 NBA Power Rankings: Every team's most impactful bench player
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
@@ -175,15 +175,15 @@ _ORL out: Noah Penda*, Jonathan Isaac*, Paolo Banchero*, Franz Wagner, Izaiyah N
 | Peyton Watson (CLE) | 27 | 10.5 (7.5 / 10.5) | 4.1 | 2.0 | 1.1 | 16.6 |
 
 ### DAL @ BKN — Do 01:30 Uhr
-**Sieg:** BKN 41% (faire Quote 2.45) · DAL 59% (1.69) — Markt BKN 41%
-**Prognose:** BKN 111.3 – DAL 114.8 (Diff. DAL +3.5, Total 226.0)
-**Handicap** BKN +3.5: BKN deckt 50% · DAL -3.5 deckt 50%
-**Over/Under 225.5:** Over 51% (1.95) · Under 49% (2.05)
-**Total-Faustregel:** Over lohnt bis 222.5 · Under lohnt ab 229.5 (≥57%)
+**Sieg:** BKN 40% (faire Quote 2.48) · DAL 60% (1.68) — Markt BKN 37%
+**Prognose:** BKN 110.6 – DAL 114.0 (Diff. DAL +3.4, Total 224.6)
+**Handicap** BKN +4.5: BKN deckt 53% · DAL -4.5 deckt 47%
+**Over/Under 224.5:** Over 50% (2.00) · Under 50% (2.00)
+**Total-Faustregel:** Over lohnt bis 220.5 · Under lohnt ab 228.5 (≥57%)
 **Form (letzte 5):** BKN SSSNS (+6.4) · DAL NNNSS (+2.0)
-_BKN out: Moritz Wagner, Nolan Traore · BKN fraglich: Day'Ron Sharpe* · DAL out: Sergio de Larrea*, Dereck Lively II, Tarik Biberovic · DAL fraglich: P.J. Washington*, Kyrie Irving*, Jett Howard_ (* = Meldung der letzten 24 h)
-> 📰 NBA trade deadline: Every player who can and cannot be dealt
-> 📰 NBA trade season preview: Key decisions and deals to watch for all 30 teams
+_BKN out: Moritz Wagner, Nolan Traore · DAL out: Tobi Lawal*, Jett Howard*, Sergio de Larrea*, P.J. Washington*, Dereck Lively II, Tarik Biberovic_ (* = Meldung der letzten 24 h)
+> 📰 Mavs' Kyrie Irving (thumb fracture) cleared to play Wednesday vs. Nets
+> 📰 NBA Power Rankings: Every team's most impactful bench player
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
@@ -193,19 +193,19 @@ _BKN out: Moritz Wagner, Nolan Traore · BKN fraglich: Day'Ron Sharpe* · DAL ou
 | Danny Wolf (BKN) | 25 | 9.4 (5.5 / 9.5) | 5.9 | 2.3 | 2.3 | 17.6 |
 | Cooper Flagg (DAL) | 35 | 27.5 (24.5 / 28.5) | 6.7 | 7.8 | 1.6 | 42.0 |
 | Kyrie Irving (DAL) | 32 | 19.6 (16.5 / 20.5) | 3.8 | 5.4 | 2.3 | 28.7 |
-| P.J. Washington (DAL) | 30 | 14.4 (12.5 / 15.5) | 6.5 | 1.1 | 2.4 | 22.0 |
 | Daniel Gafford (DAL) | 25 | 12.2 (8.5 / 11.5) | 6.7 | 2.0 | 0.6 | 20.9 |
+| Zaccharie Risacher (DAL) | 23 | 9.2 (6.5 / 9.5) | 4.0 | 1.0 | 1.0 | 14.2 |
 
 ### SA @ TOR — Do 01:30 Uhr
-**Sieg:** TOR 50% (faire Quote 2.01) · SA 50% (1.99) — Markt TOR 48%
-**Prognose:** TOR 108.6 – SA 109.2 (Diff. SA +0.6, Total 217.9)
-**Handicap** TOR +1.5: TOR deckt 53% · SA -1.5 deckt 47%
-**Over/Under 218.5:** Over 49% (2.06) · Under 51% (1.95)
+**Sieg:** TOR 57% (faire Quote 1.75) · SA 43% (2.33) — Markt TOR 61%
+**Prognose:** TOR 110.4 – SA 107.4 (Diff. TOR +3.0, Total 217.8)
+**Handicap** TOR -4.5: TOR deckt 45% · SA +4.5 deckt 55%
+**Over/Under 217.5:** Over 51% (1.98) · Under 49% (2.03)
 **Total-Faustregel:** Over lohnt bis 214.5 · Under lohnt ab 221.5 (≥57%)
 **Form (letzte 5):** TOR NSSNN (-2.2) · SA SSNSS (+4.8)
-_TOR out: Kawhi Leonard*, Trayce Jackson-Davis · TOR fraglich: Collin Murray-Boyles* · SA spielt Back-to-Back · SA out: Dylan Harper*, Luke Kornet, Jayden Quaintance, De'Aaron Fox, Keldon Johnson_ (* = Meldung der letzten 24 h)
-> 📰 Victor Wembanyama scores 15 of Spurs' last 16 points to close out Cavs
-> 📰 Victor Wembanyama takes control in 4th quarter as Spurs rally for 117-113 victory over Cavaliers
+_TOR out: Kawhi Leonard, Trayce Jackson-Davis · TOR fraglich: Jamison Battle*, Collin Murray-Boyles · SA spielt Back-to-Back · SA out: Luke Kornet*, Tobias Harris*, Jayden Quaintance, De'Aaron Fox, Keldon Johnson · SA fraglich: Dylan Harper*, Victor Wembanyama*_ (* = Meldung der letzten 24 h)
+> 📰 Updated NBA championship, MVP odds: Celtics gaining ground; Tatum fourth for MVP
+> 📰 Toronto takes on San Antonio, aims for 4th straight home win
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
@@ -215,19 +215,19 @@ _TOR out: Kawhi Leonard*, Trayce Jackson-Davis · TOR fraglich: Collin Murray-Bo
 | Ja'Kobe Walter (TOR) | 32 | 10.0 (6.5 / 10.5) | 3.8 | 1.9 | 1.7 | 15.7 |
 | Victor Wembanyama (SA) | 33 | 35.2 (31.5 / 36.5) | 12.7 | 3.0 | 2.4 | 50.9 |
 | Stephon Castle (SA) | 33 | 18.9 (16.5 / 19.5) | 5.7 | 7.4 | 2.6 | 32.0 |
+| Dylan Harper (SA) | 29 | 18.5 (15.5 / 19.5) | 4.4 | 4.2 | 0.9 | 27.2 |
 | Devin Vassell (SA) | 33 | 12.7 (10.5 / 13.5) | 3.7 | 2.8 | 2.2 | 19.3 |
-| Julian Champagnie (SA) | 29 | 9.2 (5.5 / 8.5) | 4.8 | 1.8 | 2.1 | 15.8 |
 
 ### UTAH @ CHI — Do 02:00 Uhr
-**Sieg:** CHI 55% (faire Quote 1.80) · UTAH 45% (2.25) — Markt CHI 53%
-**Prognose:** CHI 117.9 – UTAH 115.6 (Diff. CHI +2.3, Total 233.5)
+**Sieg:** CHI 53% (faire Quote 1.88) · UTAH 47% (2.13) — Markt CHI 50%
+**Prognose:** CHI 118.2 – UTAH 116.0 (Diff. CHI +2.3, Total 234.2)
 **Handicap** CHI -1.5: CHI deckt 52% · UTAH +1.5 deckt 48%
-**Over/Under 235.5:** Over 46% (2.19) · Under 54% (1.84)
-**Total-Faustregel:** Over lohnt bis 229.5 · Under lohnt ab 237.5 (≥57%)
+**Over/Under 236.5:** Over 45% (2.22) · Under 55% (1.82)
+**Total-Faustregel:** Over lohnt bis 230.5 · Under lohnt ab 237.5 (≥57%)
 **Form (letzte 5):** CHI NNSSN (-6.2) · UTAH NSSNN (+0.2)
-_CHI out: Leonard Miller*, Caleb Wilson · UTAH out: Darryn Peterson*, Josh Green_ (* = Meldung der letzten 24 h)
+_CHI out: Caleb Wilson* · UTAH out: Darryn Peterson, Josh Green_ (* = Meldung der letzten 24 h)
+> 📰 NBA Power Rankings: Every team's most impactful bench player
 > 📰 Two Chilean men plead guilty to burglary of Burrow, Morant homes
-> 📰 NBA trade deadline: Every player who can and cannot be dealt
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
@@ -241,15 +241,15 @@ _CHI out: Leonard Miller*, Caleb Wilson · UTAH out: Darryn Peterson*, Josh Gree
 | Jaxson Hayes (UTAH) | 23 | 11.5 (8.5 / 11.5) | 6.6 | 1.8 | 0.0 | 20.0 |
 
 ### MIA @ MEM — Do 02:00 Uhr
-**Sieg:** MEM 49% (faire Quote 2.05) · MIA 51% (1.95) — Markt MEM 46%
-**Prognose:** MEM 114.4 – MIA 114.9 (Diff. MIA +0.5, Total 229.3)
+**Sieg:** MEM 51% (faire Quote 1.98) · MIA 49% (2.02) — Markt MEM 48%
+**Prognose:** MEM 114.1 – MIA 114.5 (Diff. MIA +0.5, Total 228.6)
 **Handicap** MEM +1.5: MEM deckt 53% · MIA -1.5 deckt 47%
-**Over/Under 229.5:** Over 50% (2.02) · Under 50% (1.98)
-**Total-Faustregel:** Over lohnt bis 225.5 · Under lohnt ab 233.5 (≥57%)
+**Over/Under 228.5:** Over 50% (1.99) · Under 50% (2.01)
+**Total-Faustregel:** Over lohnt bis 224.5 · Under lohnt ab 232.5 (≥57%)
 **Form (letzte 5):** MEM NSNSS (+5.4) · MIA SNSSS (+7.4)
-_MEM out: Karim Lopez*, Ty Jerome, Cameron Boozer, GG Jackson, Richie Saunders · MEM fraglich: Lawson Lovering* · MIA fraglich: Nikola Jovic*_ (* = Meldung der letzten 24 h)
+_MEM out: Karim Lopez*, Ty Jerome, Cameron Boozer, GG Jackson, Richie Saunders · MEM fraglich: Quinten Post*, Lawson Lovering_ (* = Meldung der letzten 24 h)
+> 📰 NBA Power Rankings: Every team's most impactful bench player
 > 📰 Two Chilean men plead guilty to burglary of Burrow, Morant homes
-> 📰 NBA trade deadline: Every player who can and cannot be dealt
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
@@ -264,14 +264,14 @@ _MEM out: Karim Lopez*, Ty Jerome, Cameron Boozer, GG Jackson, Richie Saunders �
 
 ### NY @ NO — Do 02:00 Uhr
 **Sieg:** NO 35% (faire Quote 2.87) · NY 65% (1.54) — Markt NO 32%
-**Prognose:** NO 108.8 – NY 114.3 (Diff. NY +5.5, Total 223.1)
+**Prognose:** NO 109.1 – NY 114.6 (Diff. NY +5.5, Total 223.8)
 **Handicap** NO +6.5: NO deckt 53% · NY -6.5 deckt 47%
-**Over/Under 223.5:** Over 49% (2.04) · Under 51% (1.97)
-**Total-Faustregel:** Over lohnt bis 219.5 · Under lohnt ab 226.5 (≥57%)
+**Over/Under 224.5:** Over 48% (2.06) · Under 52% (1.94)
+**Total-Faustregel:** Over lohnt bis 220.5 · Under lohnt ab 227.5 (≥57%)
 **Form (letzte 5):** NO NNNSN (-1.6) · NY NNSNS (-0.6)
-_NO out: Karlo Matkovic*, Bennedict Mathurin* · NY out: Mohamed Diawara*, Jordan Clarkson*, Miles McBride*_ (* = Meldung der letzten 24 h)
-> 📰 NBA trade deadline: Every player who can and cannot be dealt
-> 📰 Brunson wins AP Male Athlete of Year after leading Knicks to 1st title since '73
+_NO out: Karlo Matkovic*, Bennedict Mathurin* · NO fraglich: AJ Johnson* · NY out: Mohamed Diawara*, Jordan Clarkson*, Miles McBride*_ (* = Meldung der letzten 24 h)
+> 📰 Gayle Benson had talks about moving Pelicans to Louisville
+> 📰 Updated NBA championship, MVP odds: Celtics gaining ground; Tatum fourth for MVP
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
@@ -280,20 +280,20 @@ _NO out: Karlo Matkovic*, Bennedict Mathurin* · NY out: Mohamed Diawara*, Jorda
 | Jalen Green (NO) | 28 | 13.1 (10.5 / 13.5) | 3.8 | 2.9 | 1.2 | 19.8 |
 | Derik Queen (NO) | 22 | 11.8 (9.5 / 12.5) | 7.3 | 2.1 | 0.4 | 21.3 |
 | Jalen Brunson (NY) | 36 | 25.6 (22.5 / 26.5) | 2.9 | 5.9 | 2.3 | 34.2 |
-| Karl-Anthony Towns (NY) | 33 | 22.5 (20.5 / 23.5) | 12.9 | 4.1 | 1.7 | 39.6 |
+| Karl-Anthony Towns (NY) | 33 | 22.5 (20.5 / 23.5) | 12.9 | 4.1 | 1.7 | 39.5 |
 | OG Anunoby (NY) | 33 | 17.4 (15.5 / 18.5) | 5.8 | 2.1 | 2.6 | 25.3 |
 | Mikal Bridges (NY) | 32 | 15.1 (11.5 / 15.5) | 3.9 | 3.3 | 2.2 | 22.2 |
 
 ### SAC @ OKC — Do 02:00 Uhr
-**Sieg:** OKC 83% (faire Quote 1.21) · SAC 17% (5.84) — Markt OKC 85%
-**Prognose:** OKC 119.4 – SAC 105.8 (Diff. OKC +13.6, Total 225.2)
+**Sieg:** OKC 82% (faire Quote 1.21) · SAC 18% (5.70) — Markt OKC 84%
+**Prognose:** OKC 118.7 – SAC 105.1 (Diff. OKC +13.6, Total 223.8)
 **Handicap** OKC -14.5: OKC deckt 47% · SAC +14.5 deckt 53%
-**Over/Under 226.5:** Over 47% (2.12) · Under 53% (1.90)
-**Total-Faustregel:** Over lohnt bis 221.5 · Under lohnt ab 229.5 (≥57%)
+**Over/Under 224.5:** Over 49% (2.06) · Under 51% (1.94)
+**Total-Faustregel:** Over lohnt bis 220.5 · Under lohnt ab 227.5 (≥57%)
 **Form (letzte 5):** OKC SNNSS (+4.2) · SAC NNNSN (-9.0)
-_OKC out: Jalen Williams, Thomas Sorber, Cason Wallace, Chet Holmgren · OKC fraglich: Isaiah Hartenstein* · SAC out: Ben Simmons · SAC fraglich: Keegan Murray*_ (* = Meldung der letzten 24 h)
-> 📰 NBA trade deadline: Every player who can and cannot be dealt
-> 📰 2027 NBA draft lottery: Projections, odds for top picks, plus relegation chances
+_OKC out: Jalen Williams, Thomas Sorber, Cason Wallace, Chet Holmgren · OKC fraglich: Isaiah Hartenstein* · SAC out: Ben Simmons_ (* = Meldung der letzten 24 h)
+> 📰 Updated NBA championship, MVP odds: Celtics gaining ground; Tatum fourth for MVP
+> 📰 NBA Power Rankings: Every team's most impactful bench player
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
@@ -307,19 +307,19 @@ _OKC out: Jalen Williams, Thomas Sorber, Cason Wallace, Chet Holmgren · OKC fra
 | Keegan Murray (SAC) | 33 | 11.8 (9.5 / 12.5) | 5.4 | 1.7 | 1.4 | 18.9 |
 
 ### MIL @ HOU — Do 02:30 Uhr
-**Sieg:** HOU 88% (faire Quote 1.14) · MIL 12% (8.03) — Markt HOU 87%
-**Prognose:** HOU 122.1 – MIL 106.5 (Diff. HOU +15.6, Total 228.7)
-**Handicap** HOU -14.5: HOU deckt 53% · MIL +14.5 deckt 47%
-**Over/Under 228.5:** Over 50% (1.99) · Under 50% (2.01)
-**Total-Faustregel:** Over lohnt bis 224.5 · Under lohnt ab 232.5 (≥57%)
+**Sieg:** HOU 88% (faire Quote 1.14) · MIL 12% (8.34) — Markt HOU 87%
+**Prognose:** HOU 123.2 – MIL 106.5 (Diff. HOU +16.7, Total 229.7)
+**Handicap** HOU -15.5: HOU deckt 54% · MIL +15.5 deckt 46%
+**Over/Under 230.5:** Over 48% (2.08) · Under 52% (1.93)
+**Total-Faustregel:** Over lohnt bis 225.5 · Under lohnt ab 233.5 (≥57%)
 **Form (letzte 5):** HOU SSSNN (+3.2) · MIL SNNNN (-15.0)
-_HOU fraglich: Alperen Sengun* · MIL out: Jaime Jaquez Jr.*, Myles Turner · MIL fraglich: Nate Ament*, Kyle Kuzma*_ (* = Meldung der letzten 24 h)
-> 📰 NBA trade deadline: Every player who can and cannot be dealt
-> 📰 2027 NBA draft lottery: Projections, odds for top picks, plus relegation chances
+_HOU fraglich: Alperen Sengun* · MIL out: Nate Ament*, Kasparas Jakucionis*, Jaime Jaquez Jr., Myles Turner · MIL fraglich: Kyle Kuzma*_ (* = Meldung der letzten 24 h)
+> 📰 Rockets coach Ime Udoka fined $50K for Monday's ejection vs. Knicks
+> 📰 Updated NBA championship, MVP odds: Celtics gaining ground; Tatum fourth for MVP
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
-| Alperen Sengun (HOU) | 33 | 23.9 (20.5 / 24.5) | 9.0 | 7.9 | 0.8 | 40.8 |
+| Alperen Sengun (HOU) | 33 | 23.8 (20.5 / 24.5) | 9.0 | 7.9 | 0.8 | 40.8 |
 | Kevin Durant (HOU) | 34 | 23.5 (21.5 / 24.5) | 4.9 | 4.3 | 2.0 | 32.6 |
 | Amen Thompson (HOU) | 33 | 19.8 (17.5 / 20.5) | 7.6 | 3.1 | 0.8 | 30.4 |
 | Jabari Smith Jr. (HOU) | 32 | 16.0 (13.5 / 16.5) | 6.5 | 1.9 | 2.2 | 24.3 |
@@ -329,22 +329,22 @@ _HOU fraglich: Alperen Sengun* · MIL out: Jaime Jaquez Jr.*, Myles Turner · MI
 | Ryan Rollins (MIL) | 26 | 11.9 (8.5 / 12.5) | 3.7 | 4.1 | 1.8 | 19.8 |
 
 ### LAL @ MIN — Do 03:30 Uhr
-**Sieg:** MIN 59% (faire Quote 1.71) · LAL 41% (2.41) — Markt MIN 57%
-**Prognose:** MIN 114.2 – LAL 111.1 (Diff. MIN +3.1, Total 225.3)
-**Handicap** MIN -2.5: MIN deckt 52% · LAL +2.5 deckt 48%
-**Over/Under 225.5:** Over 50% (2.02) · Under 50% (1.98)
-**Total-Faustregel:** Over lohnt bis 221.5 · Under lohnt ab 229.5 (≥57%)
+**Sieg:** MIN 56% (faire Quote 1.78) · LAL 44% (2.29) — Markt MIN 58%
+**Prognose:** MIN 112.7 – LAL 110.1 (Diff. MIN +2.6, Total 222.8)
+**Handicap** MIN -3.5: MIN deckt 47% · LAL +3.5 deckt 53%
+**Over/Under 223.5:** Over 49% (2.06) · Under 51% (1.94)
+**Total-Faustregel:** Over lohnt bis 219.5 · Under lohnt ab 226.5 (≥57%)
 **Form (letzte 5):** MIN SSNSS (+3.2) · LAL NSSNS (+2.4)
-_MIN out: Jaylen Clark*, Donte DiVincenzo, Anthony Edwards · MIN fraglich: Terrence Shannon Jr.*, Joan Beringer* · LAL out: Bronny James* · LAL fraglich: Luka Doncic*_ (* = Meldung der letzten 24 h)
-> 📰 Kendrick Perkins' one-on-one with LaMelo Ball
-> 📰 DOJ: Damon Jones sold injury info from Ty Lue without Clippers coach's knowledge
+_MIN out: Terrence Shannon Jr.*, Joan Beringer*, Jaylen Clark*, Donte DiVincenzo, Anthony Edwards · MIN fraglich: Bones Hyland* · LAL out: Bronny James* · LAL fraglich: Luka Doncic*_ (* = Meldung der letzten 24 h)
+> 📰 Updated NBA championship, MVP odds: Celtics gaining ground; Tatum fourth for MVP
+> 📰 NBA Power Rankings: Every team's most impactful bench player
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
 | Ayo Dosunmu (MIN) | 34 | 18.3 (15.5 / 18.5) | 3.7 | 3.5 | 2.3 | 25.6 |
 | Jaden McDaniels (MIN) | 34 | 16.6 (13.5 / 17.5) | 7.1 | 4.4 | 1.6 | 28.1 |
 | Jonathan Kuminga (MIN) | 32 | 14.7 (12.5 / 15.5) | 5.4 | 2.5 | 1.6 | 22.6 |
-| Terrence Shannon Jr. (MIN) | 26 | 14.3 (11.5 / 14.5) | 2.7 | 3.1 | 1.7 | 20.1 |
+| Rudy Gobert (MIN) | 31 | 9.5 (7.5 / 10.5) | 9.8 | 2.4 | 0.0 | 21.7 |
 | Luka Doncic (LAL) | 37 | 33.5 (30.5 / 34.5) | 6.6 | 8.0 | 4.1 | 48.3 |
 | Austin Reaves (LAL) | 36 | 24.6 (21.5 / 25.5) | 3.8 | 5.2 | 2.0 | 33.8 |
 | Quentin Grimes (LAL) | 30 | 13.7 (9.5 / 13.5) | 3.0 | 3.2 | 2.2 | 20.0 |

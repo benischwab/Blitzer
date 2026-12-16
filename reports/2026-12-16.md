@@ -1,6 +1,6 @@
 # NBA-Tipps für die Nacht 16.12.–17.12.2026
 
-Stand: Mi 16.12. 10:49 Uhr · 13 Spiele · Datenbasis: 383 Saisonspiele · Heimvorteil 1.9 Pkt · Liga-Schnitt 112.5 Pkt/Team
+Stand: Mi 16.12. 11:14 Uhr · 13 Spiele · Datenbasis: 383 Saisonspiele · Heimvorteil 1.9 Pkt · Liga-Schnitt 112.5 Pkt/Team
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -263,7 +263,7 @@ _MEM out: Karim Lopez*, Ty Jerome, Cameron Boozer, GG Jackson, Richie Saunders �
 | Klay Thompson (MIA) | 25 | 14.0 (10.5 / 14.5) | 2.2 | 2.5 | 3.4 | 18.7 |
 
 ### NY @ NO — Do 02:00 Uhr
-**Sieg:** NO 35% (faire Quote 2.87) · NY 65% (1.53) — Markt NO 32%
+**Sieg:** NO 35% (faire Quote 2.87) · NY 65% (1.54) — Markt NO 32%
 **Prognose:** NO 108.8 – NY 114.3 (Diff. NY +5.5, Total 223.1)
 **Handicap** NO +6.5: NO deckt 53% · NY -6.5 deckt 47%
 **Over/Under 223.5:** Over 49% (2.04) · Under 51% (1.97)

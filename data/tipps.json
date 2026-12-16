@@ -3491,7 +3491,7 @@
 "p_over": 0.4919
 },
 "401910118": {
-"p_home": 0.56,
+"p_home": 0.5601,
 "margin": 2.54,
 "total": 213.77,
 "matchup": "LAC @ CHA",
@@ -3505,7 +3505,7 @@
 },
 "401910119": {
 "p_home": 0.6531,
-"margin": 5.18,
+"margin": 5.17,
 "total": 215.78,
 "matchup": "PHX @ DET",
 "home": "DET",
@@ -3616,7 +3616,7 @@
 "away": "SAC",
 "day": "2026-12-16",
 "home_spread": -14.5,
-"p_cover": 0.4728,
+"p_cover": 0.4727,
 "line_total": 226.5,
 "p_over": 0.4728
 },

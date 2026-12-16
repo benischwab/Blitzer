@@ -1,43 +1,240 @@
 {
-"401910115": {
-"matchup": "SA @ CLE",
-"home": "CLE",
+"401910117": {
+"matchup": "WSH @ BOS",
+"home": "BOS",
+"away": "WSH",
+"out": [
+"Jamir Watkins",
+"Justin Champagnie",
+"Tristan Vukcevic"
+],
+"dtd": [
+"Alex Sarr",
+"Derrick White",
+"Payton Pritchard"
+],
+"spread": -11.5,
+"total": 218.5,
+"p_home": 0.8332
+},
+"401910118": {
+"matchup": "LAC @ CHA",
+"home": "CHA",
+"away": "LAC",
+"out": [
+"Bradley Beal",
+"Jordan Miller",
+"Kon Knueppel",
+"Yanic Konan Niederhauser"
+],
+"dtd": [],
+"spread": -3.5,
+"total": 213.5,
+"p_home": 0.56
+},
+"401910119": {
+"matchup": "PHX @ DET",
+"home": "DET",
+"away": "PHX",
+"out": [
+"Cade Cunningham",
+"Collin Gillespie",
+"Jalen Duren",
+"Javonte Green",
+"Koa Peat",
+"Luke Kennard",
+"Mark Williams",
+"Paul Reed",
+"Taurean Prince"
+],
+"dtd": [],
+"spread": -4.5,
+"total": 215.5,
+"p_home": 0.6482
+},
+"401910120": {
+"matchup": "GS @ IND",
+"home": "IND",
+"away": "GS",
+"out": [
+"Ben Sheppard",
+"Jimmy Butler III",
+"Johnny Furphy",
+"Kristaps Porzingis",
+"Moses Moody",
+"Quenton Jackson"
+],
+"dtd": [
+"Draymond Green",
+"Tyrese Haliburton"
+],
+"spread": -1.5,
+"total": 232.5,
+"p_home": 0.5182
+},
+"401910121": {
+"matchup": "CLE @ ORL",
+"home": "ORL",
+"away": "CLE",
+"out": [
+"Franz Wagner",
+"Izaiyah Nelson",
+"Jonathan Isaac",
+"Nae'Qwan Tomlin",
+"Noah Penda",
+"Paolo Banchero"
+],
+"dtd": [],
+"spread": -3.5,
+"total": 217.5,
+"p_home": 0.5976
+},
+"401910122": {
+"matchup": "DAL @ BKN",
+"home": "BKN",
+"away": "DAL",
+"out": [
+"Dereck Lively II",
+"Moritz Wagner",
+"Nolan Traore",
+"Sergio de Larrea",
+"Tarik Biberovic"
+],
+"dtd": [
+"Day'Ron Sharpe",
+"Jett Howard",
+"Kyrie Irving",
+"P.J. Washington"
+],
+"spread": 3.5,
+"total": 225.5,
+"p_home": 0.4073
+},
+"401910123": {
+"matchup": "SA @ TOR",
+"home": "TOR",
 "away": "SA",
 "out": [
 "De'Aaron Fox",
+"Dylan Harper",
 "Jayden Quaintance",
+"Kawhi Leonard",
 "Keldon Johnson",
 "Luke Kornet",
-"Nae'Qwan Tomlin"
+"Trayce Jackson-Davis"
 ],
 "dtd": [
-"Dylan Harper"
+"Collin Murray-Boyles"
 ],
-"spread": 4.5,
-"total": 224.5,
-"p_home": 0.3611
+"spread": 1.5,
+"total": 218.5,
+"p_home": 0.4982
 },
-"401910116": {
-"matchup": "DEN @ POR",
-"home": "POR",
-"away": "DEN",
+"401910124": {
+"matchup": "UTAH @ CHI",
+"home": "CHI",
+"away": "UTAH",
 "out": [
-"Damian Lillard",
-"Jrue Holiday",
-"Shaedon Sharpe",
-"Spencer Jones",
-"Vit Krejci",
-"Yang Hansen"
+"Caleb Wilson",
+"Darryn Peterson",
+"Josh Green",
+"Leonard Miller"
+],
+"dtd": [],
+"spread": -2.5,
+"total": 235.5,
+"p_home": 0.5628
+},
+"401910125": {
+"matchup": "MIA @ MEM",
+"home": "MEM",
+"away": "MIA",
+"out": [
+"Cameron Boozer",
+"GG Jackson",
+"Karim Lopez",
+"Richie Saunders",
+"Ty Jerome"
 ],
 "dtd": [
-"Toumani Camara"
+"Lawson Lovering",
+"Nikola Jovic"
 ],
-"spread": 2.5,
-"total": 233.5,
-"p_home": 0.4841
+"spread": 1.5,
+"total": 229.5,
+"p_home": 0.4814
 },
-"_tips": [
-"Under 233.5 (DEN @ POR)"
+"401910126": {
+"matchup": "NY @ NO",
+"home": "NO",
+"away": "NY",
+"out": [
+"Bennedict Mathurin",
+"Jordan Clarkson",
+"Karlo Matkovic",
+"Miles McBride",
+"Mohamed Diawara"
 ],
-"_game_day": "2026-12-15"
+"dtd": [],
+"spread": 6.5,
+"total": 224.5,
+"p_home": 0.3485
+},
+"401910127": {
+"matchup": "SAC @ OKC",
+"home": "OKC",
+"away": "SAC",
+"out": [
+"Ben Simmons",
+"Cason Wallace",
+"Chet Holmgren",
+"Jalen Williams",
+"Thomas Sorber"
+],
+"dtd": [
+"Isaiah Hartenstein",
+"Keegan Murray"
+],
+"spread": -14.5,
+"total": 227.5,
+"p_home": 0.8331
+},
+"401910128": {
+"matchup": "MIL @ HOU",
+"home": "HOU",
+"away": "MIL",
+"out": [
+"Jaime Jaquez Jr.",
+"Myles Turner"
+],
+"dtd": [
+"Alperen Sengun",
+"Kyle Kuzma",
+"Nate Ament"
+],
+"spread": -14.5,
+"total": 228.5,
+"p_home": 0.8755
+},
+"401910129": {
+"matchup": "LAL @ MIN",
+"home": "MIN",
+"away": "LAL",
+"out": [
+"Anthony Edwards",
+"Bronny James",
+"Donte DiVincenzo",
+"Jaylen Clark"
+],
+"dtd": [
+"Joan Beringer",
+"Luka Doncic",
+"Terrence Shannon Jr."
+],
+"spread": -2.5,
+"total": 225.5,
+"p_home": 0.5852
+},
+"_tips": [],
+"_game_day": "2026-12-16"
 }

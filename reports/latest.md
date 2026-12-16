@@ -1,6 +1,6 @@
 # NBA-Tipps für die Nacht 16.12.–17.12.2026
 
-Stand: Mi 16.12. 08:25 Uhr · 13 Spiele · Datenbasis: 383 Saisonspiele · Heimvorteil 1.9 Pkt · Liga-Schnitt 112.5 Pkt/Team
+Stand: Mi 16.12. 09:57 Uhr · 13 Spiele · Datenbasis: 383 Saisonspiele · Heimvorteil 1.9 Pkt · Liga-Schnitt 112.5 Pkt/Team
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -10,7 +10,7 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 
 | Tipp | Spiel | Chance | DK-Quote | EV (DK) | Mindestquote |
 |---|---|---|---|---|---|
-| Sieg CHI | UTAH @ CHI | 56% | 1.77 | -0.4% | **1.83** | _(nur mit besserer Quote)_
+| Sieg CHI | UTAH @ CHI | 55% | 1.81 | +0.3% | **1.86** | _(nur mit besserer Quote)_
 | Sieg MIN | LAL @ MIN | 59% | 1.68 | -1.7% | **1.76** | _(nur mit besserer Quote)_
 | Sieg DET | PHX @ DET | 65% | 1.51 | -1.9% | **1.59** | _(nur mit besserer Quote)_
 
@@ -38,10 +38,10 @@ _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. L
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
 - UTAH @ CHI: Under 235.5 — Modell-Total 228.8 (62%)
 - GS @ IND: Under 232.5 — Modell-Total 226.0 (62%)
-- MIA @ MEM: Sieg MEM — Modell 55% vs. Markt 45%
 - MIL @ HOU: Handicap HOU -14.5 — Modell 60%
 - WSH @ BOS: Handicap BOS -11.5 — Modell 60%
-- SAC @ OKC: Under 227.5 — Modell-Total 222.3 (60%)
+- MIA @ MEM: Sieg MEM — Modell 55% vs. Markt 46%
+- MIA @ MEM: Handicap MEM +1.5 — Modell 59%
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 176/273 richtig (64%), Brier 0.218
@@ -110,10 +110,10 @@ _CHA out: Kon Knueppel · LAC out: Yanic Konan Niederhauser*, Bradley Beal, Jord
 
 ### PHX @ DET — Do 01:00 Uhr
 **Sieg:** DET 65% (faire Quote 1.54) · PHX 35% (2.84) — Markt DET 63%
-**Prognose:** DET 110.1 – PHX 105.0 (Diff. DET +5.2, Total 215.1)
+**Prognose:** DET 110.5 – PHX 105.3 (Diff. DET +5.2, Total 215.8)
 **Handicap** DET -4.5: DET deckt 52% · PHX +4.5 deckt 48%
-**Over/Under 215.5:** Over 49% (2.04) · Under 51% (1.96)
-**Total-Faustregel:** Over lohnt bis 211.5 · Under lohnt ab 218.5 (≥57%)
+**Over/Under 216.5:** Over 48% (2.06) · Under 52% (1.94)
+**Total-Faustregel:** Over lohnt bis 212.5 · Under lohnt ab 219.5 (≥57%)
 **Form (letzte 5):** DET SNSNN (-1.0) · PHX SNNNS (-1.8)
 _DET out: Paul Reed*, Javonte Green*, Jalen Duren*, Cade Cunningham, Taurean Prince · PHX out: Luke Kennard*, Koa Peat*, Collin Gillespie*, Mark Williams_ (* = Meldung der letzten 24 h)
 > 📰 NBA trade deadline: Every player who can and cannot be dealt
@@ -175,7 +175,7 @@ _ORL out: Noah Penda*, Jonathan Isaac*, Paolo Banchero*, Franz Wagner, Izaiyah N
 | Peyton Watson (CLE) | 27 | 10.5 (7.5 / 10.5) | 4.1 | 2.0 | 1.1 | 16.6 |
 
 ### DAL @ BKN — Do 01:30 Uhr
-**Sieg:** BKN 41% (faire Quote 2.46) · DAL 59% (1.69) — Markt BKN 41%
+**Sieg:** BKN 41% (faire Quote 2.45) · DAL 59% (1.69) — Markt BKN 41%
 **Prognose:** BKN 111.3 – DAL 114.8 (Diff. DAL +3.5, Total 226.0)
 **Handicap** BKN +3.5: BKN deckt 50% · DAL -3.5 deckt 50%
 **Over/Under 225.5:** Over 51% (1.95) · Under 49% (2.05)
@@ -219,9 +219,9 @@ _TOR out: Kawhi Leonard*, Trayce Jackson-Davis · TOR fraglich: Collin Murray-Bo
 | Julian Champagnie (SA) | 29 | 9.2 (5.5 / 8.5) | 4.8 | 1.8 | 2.1 | 15.8 |
 
 ### UTAH @ CHI — Do 02:00 Uhr
-**Sieg:** CHI 56% (faire Quote 1.78) · UTAH 44% (2.29) — Markt CHI 54%
-**Prognose:** CHI 118.2 – UTAH 115.3 (Diff. CHI +3.0, Total 233.5)
-**Handicap** CHI -2.5: CHI deckt 51% · UTAH +2.5 deckt 49%
+**Sieg:** CHI 55% (faire Quote 1.80) · UTAH 45% (2.25) — Markt CHI 53%
+**Prognose:** CHI 117.9 – UTAH 115.6 (Diff. CHI +2.3, Total 233.5)
+**Handicap** CHI -1.5: CHI deckt 52% · UTAH +1.5 deckt 48%
 **Over/Under 235.5:** Over 46% (2.19) · Under 54% (1.84)
 **Total-Faustregel:** Over lohnt bis 229.5 · Under lohnt ab 237.5 (≥57%)
 **Form (letzte 5):** CHI NNSSN (-6.2) · UTAH NSSNN (+0.2)
@@ -241,7 +241,7 @@ _CHI out: Leonard Miller*, Caleb Wilson · UTAH out: Darryn Peterson*, Josh Gree
 | Jaxson Hayes (UTAH) | 23 | 11.5 (8.5 / 11.5) | 6.6 | 1.8 | 0.0 | 20.0 |
 
 ### MIA @ MEM — Do 02:00 Uhr
-**Sieg:** MEM 48% (faire Quote 2.08) · MIA 52% (1.93) — Markt MEM 45%
+**Sieg:** MEM 49% (faire Quote 2.05) · MIA 51% (1.95) — Markt MEM 46%
 **Prognose:** MEM 114.4 – MIA 114.9 (Diff. MIA +0.5, Total 229.3)
 **Handicap** MEM +1.5: MEM deckt 53% · MIA -1.5 deckt 47%
 **Over/Under 229.5:** Over 50% (2.02) · Under 50% (1.98)
@@ -264,10 +264,10 @@ _MEM out: Karim Lopez*, Ty Jerome, Cameron Boozer, GG Jackson, Richie Saunders �
 
 ### NY @ NO — Do 02:00 Uhr
 **Sieg:** NO 35% (faire Quote 2.87) · NY 65% (1.53) — Markt NO 32%
-**Prognose:** NO 109.1 – NY 114.6 (Diff. NY +5.5, Total 223.8)
+**Prognose:** NO 108.8 – NY 114.3 (Diff. NY +5.5, Total 223.1)
 **Handicap** NO +6.5: NO deckt 53% · NY -6.5 deckt 47%
-**Over/Under 224.5:** Over 48% (2.06) · Under 52% (1.94)
-**Total-Faustregel:** Over lohnt bis 220.5 · Under lohnt ab 227.5 (≥57%)
+**Over/Under 223.5:** Over 49% (2.04) · Under 51% (1.97)
+**Total-Faustregel:** Over lohnt bis 219.5 · Under lohnt ab 226.5 (≥57%)
 **Form (letzte 5):** NO NNNSN (-1.6) · NY NNSNS (-0.6)
 _NO out: Karlo Matkovic*, Bennedict Mathurin* · NY out: Mohamed Diawara*, Jordan Clarkson*, Miles McBride*_ (* = Meldung der letzten 24 h)
 > 📰 NBA trade deadline: Every player who can and cannot be dealt
@@ -285,11 +285,11 @@ _NO out: Karlo Matkovic*, Bennedict Mathurin* · NY out: Mohamed Diawara*, Jorda
 | Mikal Bridges (NY) | 32 | 15.1 (11.5 / 15.5) | 3.9 | 3.3 | 2.2 | 22.2 |
 
 ### SAC @ OKC — Do 02:00 Uhr
-**Sieg:** OKC 83% (faire Quote 1.20) · SAC 17% (5.99) — Markt OKC 85%
-**Prognose:** OKC 119.8 – SAC 106.2 (Diff. OKC +13.6, Total 225.9)
+**Sieg:** OKC 83% (faire Quote 1.21) · SAC 17% (5.84) — Markt OKC 85%
+**Prognose:** OKC 119.4 – SAC 105.8 (Diff. OKC +13.6, Total 225.2)
 **Handicap** OKC -14.5: OKC deckt 47% · SAC +14.5 deckt 53%
-**Over/Under 227.5:** Over 47% (2.14) · Under 53% (1.87)
-**Total-Faustregel:** Over lohnt bis 222.5 · Under lohnt ab 229.5 (≥57%)
+**Over/Under 226.5:** Over 47% (2.12) · Under 53% (1.90)
+**Total-Faustregel:** Over lohnt bis 221.5 · Under lohnt ab 229.5 (≥57%)
 **Form (letzte 5):** OKC SNNSS (+4.2) · SAC NNNSN (-9.0)
 _OKC out: Jalen Williams, Thomas Sorber, Cason Wallace, Chet Holmgren · OKC fraglich: Isaiah Hartenstein* · SAC out: Ben Simmons · SAC fraglich: Keegan Murray*_ (* = Meldung der letzten 24 h)
 > 📰 NBA trade deadline: Every player who can and cannot be dealt

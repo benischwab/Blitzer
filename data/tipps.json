@@ -3626,17 +3626,17 @@
 "p_over": 0.4615
 },
 "401910129": {
-"p_home": 0.5023,
-"margin": -0.85,
-"total": 223.51,
+"p_home": 0.4623,
+"margin": -2.09,
+"total": 221.57,
 "matchup": "LAL @ MIN",
 "home": "MIN",
 "away": "LAL",
 "day": "2026-12-16",
 "home_spread": 1.5,
-"p_cover": 0.5198,
-"line_total": 224.5,
-"p_over": 0.4787
+"p_cover": 0.4818,
+"line_total": 223.5,
+"p_over": 0.4585
 }
 },
 "singles": {

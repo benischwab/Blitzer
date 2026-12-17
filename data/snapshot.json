@@ -1,145 +1,21 @@
 {
-"401910122": {
-"matchup": "DAL @ BKN",
-"home": "BKN",
-"away": "DAL",
-"out": [
-"Dereck Lively II",
-"Jett Howard",
-"Moritz Wagner",
-"Nolan Traore",
-"P.J. Washington",
-"Sergio de Larrea",
-"Tarik Biberovic",
-"Tobi Lawal"
-],
-"dtd": [],
-"spread": null,
-"total": null,
-"p_home": 0.4793
-},
-"401910123": {
-"matchup": "SA @ TOR",
-"home": "TOR",
-"away": "SA",
-"out": [
-"Collin Murray-Boyles",
-"De'Aaron Fox",
-"Jamison Battle",
-"Jayden Quaintance",
-"Kawhi Leonard",
-"Keldon Johnson",
-"Luke Kornet",
-"Tobias Harris",
-"Trayce Jackson-Davis"
-],
-"dtd": [],
-"spread": null,
-"total": null,
-"p_home": 0.3787
-},
-"401910124": {
-"matchup": "UTAH @ CHI",
-"home": "CHI",
-"away": "UTAH",
-"out": [
-"Caleb Wilson",
-"Darryn Peterson",
-"Josh Green"
-],
-"dtd": [],
-"spread": 1.5,
-"total": 236.5,
-"p_home": 0.5329
-},
-"401910125": {
-"matchup": "MIA @ MEM",
-"home": "MEM",
-"away": "MIA",
-"out": [
-"Cameron Boozer",
-"GG Jackson",
-"Karim Lopez",
-"Quinten Post",
-"Richie Saunders",
-"Ty Jerome"
-],
-"dtd": [
-"Lawson Lovering"
-],
-"spread": 1.5,
-"total": 228.5,
-"p_home": 0.4904
-},
-"401910126": {
-"matchup": "NY @ NO",
-"home": "NO",
-"away": "NY",
-"out": [
-"Bennedict Mathurin",
-"Jordan Clarkson",
-"Karlo Matkovic",
-"Miles McBride",
-"Mohamed Diawara"
-],
-"dtd": [
-"AJ Johnson"
-],
-"spread": 6.5,
-"total": 226.5,
-"p_home": 0.3415
-},
-"401910127": {
-"matchup": "SAC @ OKC",
-"home": "OKC",
-"away": "SAC",
-"out": [
-"Ben Simmons",
-"Cason Wallace",
-"Chet Holmgren",
-"Isaiah Hartenstein",
-"Jalen Williams",
-"Thomas Sorber"
-],
-"dtd": [],
-"spread": -15.5,
-"total": 224.5,
-"p_home": 0.8246
-},
-"401910128": {
-"matchup": "MIL @ HOU",
-"home": "HOU",
-"away": "MIL",
-"out": [
-"Jaime Jaquez Jr.",
-"Kasparas Jakucionis",
-"Kyle Kuzma",
-"Myles Turner",
-"Nate Ament"
-],
-"dtd": [],
-"spread": -16.5,
-"total": 231.5,
-"p_home": 0.8947
-},
 "401910129": {
 "matchup": "LAL @ MIN",
 "home": "MIN",
 "away": "LAL",
 "out": [
 "Anthony Edwards",
+"Bones Hyland",
 "Bronny James",
+"Cameron Carr",
 "Donte DiVincenzo",
 "Joan Beringer",
 "Terrence Shannon Jr."
 ],
-"dtd": [
-"Bones Hyland",
-"Cameron Carr"
-],
+"dtd": [],
 "spread": 1.5,
-"total": 224.5,
-"p_home": 0.5023
+"total": 223.5,
+"p_home": 0.4623
 },
 "_tips": [],
 "_game_day": "2026-12-16"

@@ -1,22 +1,66 @@
 {
-"401910129": {
-"matchup": "LAL @ MIN",
-"home": "MIN",
-"away": "LAL",
+"401910130": {
+"matchup": "POR @ IND",
+"home": "IND",
+"away": "POR",
 "out": [
-"Anthony Edwards",
-"Bones Hyland",
-"Bronny James",
-"Cameron Carr",
-"Donte DiVincenzo",
-"Joan Beringer",
-"Terrence Shannon Jr."
+"Ben Sheppard",
+"Damian Lillard",
+"Johnny Furphy",
+"Jrue Holiday",
+"Quenton Jackson",
+"Shaedon Sharpe",
+"Vit Krejci",
+"Yang Hansen"
+],
+"dtd": [
+"Tyrese Haliburton"
+],
+"spread": null,
+"total": null,
+"p_home": 0.5637
+},
+"401910131": {
+"matchup": "DAL @ PHI",
+"home": "PHI",
+"away": "DAL",
+"out": [
+"Ariel Hukporti",
+"Dean Wade",
+"Dereck Lively II",
+"Jaylen Brown",
+"Jett Howard",
+"P.J. Washington",
+"Sergio de Larrea",
+"Tarik Biberovic",
+"Tobi Lawal"
+],
+"dtd": [
+"Labaron Philon Jr."
+],
+"spread": -7.5,
+"total": 223.5,
+"p_home": 0.6427
+},
+"401910132": {
+"matchup": "ATL @ DEN",
+"home": "DEN",
+"away": "ATL",
+"out": [
+"Asa Newell",
+"CJ McCollum",
+"Henri Veesaar",
+"Jalen Johnson",
+"Mouhamed Gueye",
+"Spencer Jones"
 ],
 "dtd": [],
-"spread": 1.5,
-"total": 223.5,
-"p_home": 0.4623
+"spread": -6.5,
+"total": 232.5,
+"p_home": 0.6546
 },
-"_tips": [],
-"_game_day": "2026-12-16"
+"_tips": [
+"DAL +7.5 (DAL @ PHI)"
+],
+"_game_day": "2026-12-17"
 }

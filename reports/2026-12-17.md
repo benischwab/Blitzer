@@ -1,6 +1,12 @@
 # NBA-Tipps für die Nacht 17.12.–18.12.2026
 
-Stand: Do 17.12. 20:51 Uhr · 3 Spiele · Datenbasis: 396 Saisonspiele · Heimvorteil 1.9 Pkt · Liga-Schnitt 112.5 Pkt/Team
+Stand: Do 17.12. 23:56 Uhr · 3 Spiele · Datenbasis: 396 Saisonspiele · Heimvorteil 1.9 Pkt · Liga-Schnitt 112.5 Pkt/Team
+
+## Änderungen seit dem letzten Bericht
+- DAL @ PHI: Jabari Walker fällt NEU aus
+- DAL @ PHI: Tobi Lawal fällt NEU aus
+- DAL @ PHI: Handicap PHI -9.5 → -7.5
+- Gestrichen: DAL +9.5 (DAL @ PHI)
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -10,14 +16,14 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 
 | Tipp | Spiel | Chance | DK-Quote | EV (DK) | Mindestquote |
 |---|---|---|---|---|---|
-| Under 227.5 | POR @ IND | 56% | 1.93 | +7.7% | **1.84** |
-| DAL +9.5 | DAL @ PHI | 56% | 1.85 | +3.1% | **1.85** |
+| Under 227.5 | POR @ IND | 56% | 1.89 | +5.9% | **1.84** |
 | Under 234.5 | ATL @ DEN | 55% | 1.91 | +5.1% | **1.87** |
+| Sieg DEN | ATL @ DEN | 61% | 1.56 | -4.5% | **1.68** | _(nur mit besserer Quote)_
 
 **Sichere 2er-Kombi**
-- Sieg PHI (DAL @ PHI) — 70%, DK 1.28
+- Sieg PHI (DAL @ PHI) — 69%, DK 1.30
 - Sieg DEN (ATL @ DEN) — 61%, DK 1.56
-- **Trefferchance 43%** · DK-Quote 2.00 (-14.0%) · **lohnt ab Sporttip-Gesamtquote 2.40** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
+- **Trefferchance 42%** · DK-Quote 2.03 (-14.7%) · **lohnt ab Sporttip-Gesamtquote 2.46** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
 
 **3er-Kombi (höhere Quote)**
 - Keine passende Kombi heute.
@@ -33,12 +39,12 @@ _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. L
 
 ## Auffälligkeiten (eigenes Modell ≠ Buchmacher)
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
+- DAL @ PHI: Sieg DAL — Modell 43% vs. Markt 26%
 - POR @ IND: Under 227.5 — Modell-Total 218.3 (67%)
-- DAL @ PHI: Handicap DAL +9.5 — Modell 66%
-- DAL @ PHI: Sieg DAL — Modell 41% vs. Markt 25%
 - ATL @ DEN: Under 234.5 — Modell-Total 226.6 (65%)
-- DAL @ PHI: Under 224.5 — Modell-Total 217.5 (63%)
-- POR @ IND: Handicap IND +2.5 — Modell 59%
+- DAL @ PHI: Handicap DAL +7.5 — Modell 64%
+- DAL @ PHI: Under 223.5 — Modell-Total 216.5 (63%)
+- POR @ IND: Sieg IND — Modell 52% vs. Markt 47%
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 186/286 richtig (65%), Brier 0.216
@@ -69,13 +75,13 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 ## Spiele
 
 ### POR @ IND — Fr 01:00 Uhr
-**Sieg:** IND 47% (faire Quote 2.12) · POR 53% (1.89) — Markt IND 45%
-**Prognose:** IND 111.6 – POR 113.1 (Diff. POR +1.5, Total 224.7)
-**Handicap** IND +2.5: IND deckt 53% · POR -2.5 deckt 47%
+**Sieg:** IND 48% (faire Quote 2.07) · POR 52% (1.94) — Markt IND 47%
+**Prognose:** IND 112.0 – POR 112.8 (Diff. POR +0.8, Total 224.7)
+**Handicap** IND +1.5: IND deckt 52% · POR -1.5 deckt 48%
 **Over/Under 227.5:** Over 44% (2.27) · Under 56% (1.79)
 **Total-Faustregel:** Over lohnt bis 220.5 · Under lohnt ab 228.5 (≥57%)
 **Form (letzte 5):** IND SSNSS (+14.4) · POR SNNNN (-11.0)
-_IND spielt Back-to-Back · IND out: Johnny Furphy*, Tyrese Haliburton*, Quenton Jackson, Ben Sheppard · IND fraglich: T.J. McConnell* · POR out: Yang Hansen*, Jrue Holiday*, Damian Lillard, Vit Krejci, Shaedon Sharpe_ (* = Meldung der letzten 24 h)
+_IND spielt Back-to-Back · IND out: Johnny Furphy*, Tyrese Haliburton*, Quenton Jackson, Ben Sheppard · POR out: Jrue Holiday*, Yang Hansen, Damian Lillard, Vit Krejci, Shaedon Sharpe_ (* = Meldung der letzten 24 h)
 > 📰 Nuggets' Nikola Jokic, Blazers' Ja Morant fined $25K each for late-game scuffle
 > 📰 Portland takes on Indiana on 4-game losing streak
 
@@ -91,13 +97,13 @@ _IND spielt Back-to-Back · IND out: Johnny Furphy*, Tyrese Haliburton*, Quenton
 | Toumani Camara (POR) | 33 | 13.3 (10.5 / 13.5) | 4.7 | 1.7 | 2.7 | 19.7 |
 
 ### DAL @ PHI — Fr 01:00 Uhr
-**Sieg:** PHI 70% (faire Quote 1.43) · DAL 30% (3.35) — Markt PHI 75%
-**Prognose:** PHI 115.0 – DAL 107.4 (Diff. PHI +7.7, Total 222.4)
-**Handicap** PHI -9.5: PHI deckt 44% · DAL +9.5 deckt 56%
-**Over/Under 224.5:** Over 45% (2.20) · Under 55% (1.83)
-**Total-Faustregel:** Over lohnt bis 218.5 · Under lohnt ab 226.5 (≥57%)
+**Sieg:** PHI 69% (faire Quote 1.46) · DAL 31% (3.19) — Markt PHI 74%
+**Prognose:** PHI 113.7 – DAL 107.7 (Diff. PHI +6.0, Total 221.4)
+**Handicap** PHI -7.5: PHI deckt 45% · DAL +7.5 deckt 55%
+**Over/Under 223.5:** Over 46% (2.20) · Under 54% (1.83)
+**Total-Faustregel:** Over lohnt bis 217.5 · Under lohnt ab 225.5 (≥57%)
 **Form (letzte 5):** PHI SNNNN (-12.0) · DAL NNSSS (+8.0)
-_PHI out: Jaylen Brown*, Dean Wade*, Ariel Hukporti · PHI fraglich: Labaron Philon Jr.*, Jabari Walker* · DAL spielt Back-to-Back · DAL out: Sergio de Larrea*, Jett Howard*, Kyrie Irving*, P.J. Washington*, Dereck Lively II, Tarik Biberovic · DAL fraglich: Tobi Lawal*_ (* = Meldung der letzten 24 h)
+_PHI out: Jabari Walker*, Jaylen Brown, Dean Wade, Ariel Hukporti · DAL spielt Back-to-Back · DAL out: Tobi Lawal*, Sergio de Larrea*, Jett Howard*, Kyrie Irving*, P.J. Washington*, Dereck Lively II, Tarik Biberovic_ (* = Meldung der letzten 24 h)
 > 📰 Philadelphia takes on Dallas, looks to stop 4-game slide
 > 📰 Flagg has 35 points and 13 rebounds as the Mavericks beat the Nets 124-118
 

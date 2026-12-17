@@ -14,12 +14,10 @@
 "Vit Krejci",
 "Yang Hansen"
 ],
-"dtd": [
-"T.J. McConnell"
-],
-"spread": 2.5,
+"dtd": [],
+"spread": 1.5,
 "total": 227.5,
-"p_home": 0.471
+"p_home": 0.4836
 },
 "401910131": {
 "matchup": "DAL @ PHI",
@@ -29,21 +27,19 @@
 "Ariel Hukporti",
 "Dean Wade",
 "Dereck Lively II",
+"Jabari Walker",
 "Jaylen Brown",
 "Jett Howard",
 "Kyrie Irving",
 "P.J. Washington",
 "Sergio de Larrea",
-"Tarik Biberovic"
-],
-"dtd": [
-"Jabari Walker",
-"Labaron Philon Jr.",
+"Tarik Biberovic",
 "Tobi Lawal"
 ],
-"spread": -9.5,
-"total": 224.5,
-"p_home": 0.7017
+"dtd": [],
+"spread": -7.5,
+"total": 223.5,
+"p_home": 0.6861
 },
 "401910132": {
 "matchup": "ATL @ DEN",
@@ -67,7 +63,6 @@
 },
 "_tips": [
 "Under 227.5 (POR @ IND)",
-"DAL +9.5 (DAL @ PHI)",
 "Under 234.5 (ATL @ DEN)"
 ],
 "_game_day": "2026-12-17"

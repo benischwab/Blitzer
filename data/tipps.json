@@ -3639,30 +3639,30 @@
 "p_over": 0.4585
 },
 "401910130": {
-"p_home": 0.471,
-"margin": -1.54,
+"p_home": 0.4836,
+"margin": -0.84,
 "total": 224.74,
 "matchup": "POR @ IND",
 "home": "IND",
 "away": "POR",
 "day": "2026-12-17",
-"home_spread": 2.5,
-"p_cover": 0.5293,
+"home_spread": 1.5,
+"p_cover": 0.5201,
 "line_total": 227.5,
 "p_over": 0.4408
 },
 "401910131": {
-"p_home": 0.7017,
-"margin": 7.67,
-"total": 222.41,
+"p_home": 0.6861,
+"margin": 5.97,
+"total": 221.41,
 "matchup": "DAL @ PHI",
 "home": "PHI",
 "away": "DAL",
 "day": "2026-12-17",
-"home_spread": -9.5,
-"p_cover": 0.444,
-"line_total": 224.5,
-"p_over": 0.4549
+"home_spread": -7.5,
+"p_cover": 0.4532,
+"line_total": 223.5,
+"p_over": 0.455
 },
 "401910132": {
 "p_home": 0.6114,
@@ -4496,18 +4496,8 @@
 "side": "under",
 "line": 227.5,
 "p": 0.5592,
-"dk": 1.925925925925926,
+"dk": 1.8928571428571428,
 "label": "Under 227.5"
-},
-{
-"game_id": "401910131",
-"matchup": "DAL @ PHI",
-"market": "spread",
-"side": "DAL",
-"line": 9.5,
-"p": 0.556,
-"dk": 1.8547008547008548,
-"label": "DAL +9.5"
 },
 {
 "game_id": "401910132",

@@ -1,94 +1,4 @@
 {
-"401910117": {
-"matchup": "WSH @ BOS",
-"home": "BOS",
-"away": "WSH",
-"out": [
-"Derrick White",
-"Jamir Watkins",
-"Justin Champagnie",
-"Tristan Vukcevic"
-],
-"dtd": [],
-"spread": -11.5,
-"total": 217.5,
-"p_home": 0.8055
-},
-"401910118": {
-"matchup": "LAC @ CHA",
-"home": "CHA",
-"away": "LAC",
-"out": [
-"Bradley Beal",
-"Jordan Miller",
-"Kon Knueppel",
-"Yanic Konan Niederhauser"
-],
-"dtd": [],
-"spread": -3.5,
-"total": 210.5,
-"p_home": 0.5663
-},
-"401910119": {
-"matchup": "PHX @ DET",
-"home": "DET",
-"away": "PHX",
-"out": [
-"Cade Cunningham",
-"Collin Gillespie",
-"Jalen Duren",
-"Javonte Green",
-"Koa Peat",
-"Luke Kennard",
-"Mark Williams",
-"Paul Reed",
-"Taurean Prince"
-],
-"dtd": [
-"Isaiah Joe"
-],
-"spread": -5.5,
-"total": 214.5,
-"p_home": 0.6531
-},
-"401910120": {
-"matchup": "GS @ IND",
-"home": "IND",
-"away": "GS",
-"out": [
-"Ben Sheppard",
-"Jimmy Butler III",
-"Johnny Furphy",
-"Kristaps Porzingis",
-"Moses Moody",
-"Quenton Jackson",
-"Stephen Curry"
-],
-"dtd": [
-"Draymond Green",
-"Tyrese Haliburton"
-],
-"spread": -6.5,
-"total": 227.5,
-"p_home": 0.6634
-},
-"401910121": {
-"matchup": "CLE @ ORL",
-"home": "ORL",
-"away": "CLE",
-"out": [
-"Franz Wagner",
-"Izaiyah Nelson",
-"Jonathan Isaac",
-"Nae'Qwan Tomlin",
-"Noah Penda",
-"Paolo Banchero"
-],
-"dtd": [],
-"spread": -2.5,
-"total": 220.5,
-"p_home": 0.5706
-},
 "401910122": {
 "matchup": "DAL @ BKN",
 "home": "BKN",
@@ -104,16 +14,18 @@
 "Tobi Lawal"
 ],
 "dtd": [],
-"spread": 4.5,
-"total": 224.5,
-"p_home": 0.403
+"spread": null,
+"total": null,
+"p_home": 0.4793
 },
 "401910123": {
 "matchup": "SA @ TOR",
 "home": "TOR",
 "away": "SA",
 "out": [
+"Collin Murray-Boyles",
 "De'Aaron Fox",
+"Jamison Battle",
 "Jayden Quaintance",
 "Kawhi Leonard",
 "Keldon Johnson",
@@ -121,15 +33,10 @@
 "Tobias Harris",
 "Trayce Jackson-Davis"
 ],
-"dtd": [
-"Collin Murray-Boyles",
-"Dylan Harper",
-"Jamison Battle",
-"Victor Wembanyama"
-],
-"spread": -4.5,
-"total": 217.5,
-"p_home": 0.5713
+"dtd": [],
+"spread": null,
+"total": null,
+"p_home": 0.3787
 },
 "401910124": {
 "matchup": "UTAH @ CHI",
@@ -141,9 +48,9 @@
 "Josh Green"
 ],
 "dtd": [],
-"spread": -1.5,
+"spread": 1.5,
 "total": 236.5,
-"p_home": 0.5314
+"p_home": 0.5329
 },
 "401910125": {
 "matchup": "MIA @ MEM",
@@ -153,16 +60,16 @@
 "Cameron Boozer",
 "GG Jackson",
 "Karim Lopez",
+"Quinten Post",
 "Richie Saunders",
 "Ty Jerome"
 ],
 "dtd": [
-"Lawson Lovering",
-"Quinten Post"
+"Lawson Lovering"
 ],
 "spread": 1.5,
 "total": 228.5,
-"p_home": 0.5052
+"p_home": 0.4904
 },
 "401910126": {
 "matchup": "NY @ NO",
@@ -179,8 +86,8 @@
 "AJ Johnson"
 ],
 "spread": 6.5,
-"total": 224.5,
-"p_home": 0.3486
+"total": 226.5,
+"p_home": 0.3415
 },
 "401910127": {
 "matchup": "SAC @ OKC",
@@ -190,15 +97,14 @@
 "Ben Simmons",
 "Cason Wallace",
 "Chet Holmgren",
+"Isaiah Hartenstein",
 "Jalen Williams",
 "Thomas Sorber"
 ],
-"dtd": [
-"Isaiah Hartenstein"
-],
-"spread": -14.5,
+"dtd": [],
+"spread": -15.5,
 "total": 224.5,
-"p_home": 0.8245
+"p_home": 0.8246
 },
 "401910128": {
 "matchup": "MIL @ HOU",
@@ -207,16 +113,14 @@
 "out": [
 "Jaime Jaquez Jr.",
 "Kasparas Jakucionis",
+"Kyle Kuzma",
 "Myles Turner",
 "Nate Ament"
 ],
-"dtd": [
-"Alperen Sengun",
-"Kyle Kuzma"
-],
-"spread": -15.5,
-"total": 230.5,
-"p_home": 0.8801
+"dtd": [],
+"spread": -16.5,
+"total": 231.5,
+"p_home": 0.8947
 },
 "401910129": {
 "matchup": "LAL @ MIN",
@@ -226,17 +130,16 @@
 "Anthony Edwards",
 "Bronny James",
 "Donte DiVincenzo",
-"Jaylen Clark",
 "Joan Beringer",
 "Terrence Shannon Jr."
 ],
 "dtd": [
 "Bones Hyland",
-"Luka Doncic"
+"Cameron Carr"
 ],
-"spread": -3.5,
-"total": 223.5,
-"p_home": 0.5631
+"spread": 1.5,
+"total": 224.5,
+"p_home": 0.5023
 },
 "_tips": [],
 "_game_day": "2026-12-16"

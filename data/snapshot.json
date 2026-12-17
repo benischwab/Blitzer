@@ -10,15 +10,16 @@
 "Jrue Holiday",
 "Quenton Jackson",
 "Shaedon Sharpe",
+"Tyrese Haliburton",
 "Vit Krejci",
 "Yang Hansen"
 ],
 "dtd": [
-"Tyrese Haliburton"
+"T.J. McConnell"
 ],
-"spread": null,
-"total": null,
-"p_home": 0.5637
+"spread": 2.5,
+"total": 227.5,
+"p_home": 0.471
 },
 "401910131": {
 "matchup": "DAL @ PHI",
@@ -30,17 +31,19 @@
 "Dereck Lively II",
 "Jaylen Brown",
 "Jett Howard",
+"Kyrie Irving",
 "P.J. Washington",
 "Sergio de Larrea",
-"Tarik Biberovic",
-"Tobi Lawal"
+"Tarik Biberovic"
 ],
 "dtd": [
-"Labaron Philon Jr."
+"Jabari Walker",
+"Labaron Philon Jr.",
+"Tobi Lawal"
 ],
-"spread": -7.5,
-"total": 223.5,
-"p_home": 0.6427
+"spread": -9.5,
+"total": 224.5,
+"p_home": 0.7017
 },
 "401910132": {
 "matchup": "ATL @ DEN",
@@ -49,18 +52,23 @@
 "out": [
 "Asa Newell",
 "CJ McCollum",
+"Derrick Jones Jr.",
 "Henri Veesaar",
 "Jalen Johnson",
+"Kris Dunn",
 "Mouhamed Gueye",
+"Rui Hachimura",
 "Spencer Jones"
 ],
 "dtd": [],
-"spread": -6.5,
-"total": 232.5,
-"p_home": 0.6546
+"spread": -4.5,
+"total": 234.5,
+"p_home": 0.6114
 },
 "_tips": [
-"DAL +7.5 (DAL @ PHI)"
+"Under 227.5 (POR @ IND)",
+"DAL +9.5 (DAL @ PHI)",
+"Under 234.5 (ATL @ DEN)"
 ],
 "_game_day": "2026-12-17"
 }

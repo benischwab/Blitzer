@@ -1,5 +1,19 @@
-ÄNDERUNGEN:
-• Gestrichen: Under 227.5 (POR @ IND); Under 234.5 (ATL @ DEN)
+TIPPS (ab Mindestquote):
+• GS +1.5 (GS @ TOR) 57% – ab 1.80
+• Under 221.5 (UTAH @ BOS) 56% – ab 1.83
+• CHI +13.5 (CHI @ SA) 55% – ab 1.87
+• 2er-Kombi: Sieg BOS + Sieg PHX – 57%, ab 1.81
+• 3er-Kombi: Sieg MIA + Sieg NO + Sieg OKC – 35%, ab 2.91
 
-
-03:00 ATL@DEN: DEN 61% · U233.5 54%
+01:00 OKC@CHA: OKC 62% · U212.5 54%
+01:00 NY@WSH: NY 66% · U219.5 51%
+01:00 GS@TOR: GS 54% · U222.5 53%
+01:30 UTAH@BOS: BOS 84% · U221.5 56%
+01:30 ORL@BKN: ORL 53% · O215.5 52%
+01:30 CLE@DET: DET 54% · U223.5 50%
+02:00 LAC@MIA: MIA 78% · O228.5 51%
+02:00 HOU@MEM: HOU 56% · O222.5 50%
+02:00 PHX@MIL: PHX 67% · U227.5 51%
+02:00 LAL@MIN: MIN 53% · U223.5 50%
+02:00 SAC@NO: NO 74% · U232.5 53%
+02:00 CHI@SA: SA 80% · U225.5 51%

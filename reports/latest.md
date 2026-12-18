@@ -1,6 +1,15 @@
 # NBA-Tipps für die Nacht 18.12.–19.12.2026
 
-Stand: Fr 18.12. 20:55 Uhr · 12 Spiele · Datenbasis: 399 Saisonspiele · Heimvorteil 1.8 Pkt · Liga-Schnitt 112.4 Pkt/Team
+Stand: Fr 18.12. 23:57 Uhr · 12 Spiele · Datenbasis: 399 Saisonspiele · Heimvorteil 1.8 Pkt · Liga-Schnitt 112.4 Pkt/Team
+
+## Änderungen seit dem letzten Bericht
+- GS @ TOR: De'Anthony Melton fällt NEU aus
+- GS @ TOR: Jamison Battle fällt NEU aus
+- GS @ TOR: Collin Murray-Boyles wieder dabei / nicht mehr out
+- GS @ TOR: Total 224.5 → 226.5
+- ORL @ BKN: Egor Demin fällt NEU aus
+- Neue Tipps: Under 226.5 (GS @ TOR)
+- Gestrichen: BKN +4.5 (ORL @ BKN); Under 224.5 (GS @ TOR)
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -10,9 +19,9 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 
 | Tipp | Spiel | Chance | DK-Quote | EV (DK) | Mindestquote |
 |---|---|---|---|---|---|
-| Under 223.5 | UTAH @ BOS | 58% | 1.87 | +7.6% | **1.79** |
-| BKN +4.5 | ORL @ BKN | 56% | 1.87 | +5.1% | **1.83** |
-| Under 224.5 | GS @ TOR | 55% | 1.91 | +5.1% | **1.87** |
+| Under 226.5 | GS @ TOR | 58% | 1.91 | +10.8% | **1.77** |
+| Under 223.5 | UTAH @ BOS | 58% | 1.95 | +12.4% | **1.79** |
+| Sieg OKC | OKC @ CHA | 62% | 1.60 | -1.2% | **1.67** | _(nur mit besserer Quote)_
 
 **Sichere 2er-Kombi**
 - Sieg BOS (UTAH @ BOS) — 83%, DK 1.16
@@ -36,12 +45,12 @@ _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. L
 
 ## Auffälligkeiten (eigenes Modell ≠ Buchmacher)
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
+- GS @ TOR: Under 226.5 — Modell-Total 214.0 (72%)
 - UTAH @ BOS: Under 223.5 — Modell-Total 211.7 (71%)
-- ORL @ BKN: Handicap BKN +4.5 — Modell 68%
-- ORL @ BKN: Sieg BKN — Modell 56% vs. Markt 39%
-- GS @ TOR: Under 224.5 — Modell-Total 216.7 (64%)
 - HOU @ MEM: Sieg MEM — Modell 48% vs. Markt 35%
 - HOU @ MEM: Handicap MEM +5.5 — Modell 63%
+- CHI @ SA: Handicap CHI +12.5 — Modell 63%
+- CHI @ SA: Sieg CHI — Modell 29% vs. Markt 18%
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 188/289 richtig (65%), Brier 0.216
@@ -67,12 +76,12 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 
 ### OKC @ CHA — Sa 01:00 Uhr
 **Sieg:** CHA 38% (faire Quote 2.61) · OKC 62% (1.62) — Markt CHA 40%
-**Prognose:** CHA 102.8 – OKC 107.8 (Diff. OKC +4.9, Total 210.6)
-**Handicap** CHA +4.5: CHA deckt 49% · OKC -4.5 deckt 51%
-**Over/Under 212.5:** Over 46% (2.18) · Under 54% (1.85)
-**Total-Faustregel:** Over lohnt bis 206.5 · Under lohnt ab 214.5 (≥57%)
+**Prognose:** CHA 102.8 – OKC 107.1 (Diff. OKC +4.2, Total 209.9)
+**Handicap** CHA +3.5: CHA deckt 48% · OKC -3.5 deckt 52%
+**Over/Under 211.5:** Over 47% (2.15) · Under 53% (1.87)
+**Total-Faustregel:** Over lohnt bis 206.5 · Under lohnt ab 213.5 (≥57%)
 **Form (letzte 5):** CHA NNSSS (+4.6) · OKC NNSSS (+4.8)
-_CHA out: Coby White*, Kon Knueppel · OKC out: Alex Caruso*, Jalen Williams, Thomas Sorber, Cason Wallace, Chet Holmgren_ (* = Meldung der letzten 24 h)
+_CHA out: Coby White*, Kon Knueppel · OKC out: Alex Caruso, Jalen Williams, Thomas Sorber, Cason Wallace, Chet Holmgren_ (* = Meldung der letzten 24 h)
 > 📰 NBA trade season preview: Key decisions and deals to watch for all 30 teams
 > 📰 Sources: NBA proposes part of expansion draft structure
 
@@ -96,7 +105,6 @@ _CHA out: Coby White*, Kon Knueppel · OKC out: Alex Caruso*, Jalen Williams, Th
 **Form (letzte 5):** WSH SSNNN (-7.6) · NY NSNSS (+1.8)
 _WSH out: Tristan Vukcevic, Justin Champagnie, Jamir Watkins · WSH fraglich: Alex Sarr* · NY out: Mohamed Diawara*, Miles McBride*, Jordan Clarkson_ (* = Meldung der letzten 24 h)
 > 📰 NBA trade season preview: Key decisions and deals to watch for all 30 teams
-> 📰 Wizards take on the Knicks on 3-game losing streak
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
@@ -110,13 +118,13 @@ _WSH out: Tristan Vukcevic, Justin Champagnie, Jamir Watkins · WSH fraglich: Al
 | Mikal Bridges (NY) | 32 | 14.1 (10.5 / 14.5) | 3.7 | 3.2 | 2.1 | 21.0 |
 
 ### GS @ TOR — Sa 01:00 Uhr
-**Sieg:** TOR 42% (faire Quote 2.40) · GS 58% (1.71) — Markt TOR 44%
-**Prognose:** TOR 109.4 – GS 112.7 (Diff. GS +3.3, Total 222.2)
-**Handicap** TOR +2.5: TOR deckt 48% · GS -2.5 deckt 52%
-**Over/Under 224.5:** Over 45% (2.22) · Under 55% (1.82)
-**Total-Faustregel:** Over lohnt bis 218.5 · Under lohnt ab 225.5 (≥57%)
+**Sieg:** TOR 41% (faire Quote 2.42) · GS 59% (1.70) — Markt TOR 42%
+**Prognose:** TOR 109.9 – GS 112.8 (Diff. GS +2.9, Total 222.7)
+**Handicap** TOR +2.5: TOR deckt 49% · GS -2.5 deckt 51%
+**Over/Under 226.5:** Over 42% (2.38) · Under 58% (1.72)
+**Total-Faustregel:** Over lohnt bis 218.5 · Under lohnt ab 226.5 (≥57%)
 **Form (letzte 5):** TOR SSNNN (-2.6) · GS SSSNN (+1.4)
-_TOR out: Collin Murray-Boyles*, Scottie Barnes*, Kawhi Leonard, Trayce Jackson-Davis · TOR fraglich: Jamison Battle*, Kevin McCullar Jr. · GS out: Draymond Green*, Moses Moody, Jimmy Butler III, Kristaps Porzingis · GS fraglich: De'Anthony Melton*, Stephen Curry*_ (* = Meldung der letzten 24 h)
+_TOR out: Jamison Battle*, Scottie Barnes, Kawhi Leonard, Trayce Jackson-Davis · TOR fraglich: Kevin McCullar Jr. · GS out: De'Anthony Melton*, Draymond Green*, Moses Moody, Jimmy Butler III, Kristaps Porzingis · GS fraglich: Stephen Curry_ (* = Meldung der letzten 24 h)
 > 📰 NBA trade season preview: Key decisions and deals to watch for all 30 teams
 > 📰 Kelly Oubre Jr. scores 33 as Haliburton leaves early and Pacers rout short-handed Warriors 129-106
 
@@ -125,10 +133,9 @@ _TOR out: Collin Murray-Boyles*, Scottie Barnes*, Kawhi Leonard, Trayce Jackson-
 | Immanuel Quickley (TOR) | 33 | 15.7 (13.5 / 16.5) | 4.3 | 7.8 | 2.1 | 27.9 |
 | Jakob Poeltl (TOR) | 28 | 12.6 (9.5 / 13.5) | 7.5 | 1.8 | 0.0 | 21.9 |
 | Ja'Kobe Walter (TOR) | 32 | 10.7 (7.5 / 10.5) | 3.6 | 2.0 | 1.9 | 16.3 |
-| Jamal Shead (TOR) | 23 | 7.9 (4.5 / 7.5) | 1.7 | 5.6 | 1.0 | 15.2 |
+| Collin Murray-Boyles (TOR) | 24 | 10.4 (7.5 / 10.5) | 5.1 | 1.5 | 0.5 | 17.0 |
 | Yaxel Lendeborg (GS) | 32 | 18.4 (15.5 / 19.5) | 7.5 | 4.3 | 1.6 | 30.2 |
 | Brandin Podziemski (GS) | 33 | 17.3 (14.5 / 18.5) | 4.9 | 4.0 | 2.7 | 26.2 |
-| De'Anthony Melton (GS) | 24 | 10.5 (7.5 / 10.5) | 3.6 | 3.6 | 2.4 | 17.7 |
 
 ### UTAH @ BOS — Sa 01:30 Uhr
 **Sieg:** BOS 83% (faire Quote 1.21) · UTAH 17% (5.82) — Markt BOS 83%
@@ -137,7 +144,7 @@ _TOR out: Collin Murray-Boyles*, Scottie Barnes*, Kawhi Leonard, Trayce Jackson-
 **Over/Under 223.5:** Over 42% (2.36) · Under 58% (1.74)
 **Total-Faustregel:** Over lohnt bis 216.5 · Under lohnt ab 223.5 (≥57%)
 **Form (letzte 5):** BOS SSSSS (+14.0) · UTAH SSNNN (-5.0)
-_BOS out: Payton Pritchard* · BOS fraglich: Baylor Scheierman* · UTAH out: Darryn Peterson, Josh Green_ (* = Meldung der letzten 24 h)
+_BOS out: Payton Pritchard · BOS fraglich: Baylor Scheierman · UTAH out: Darryn Peterson, Josh Green_
 > 📰 NBA trade season preview: Key decisions and deals to watch for all 30 teams
 > 📰 'Foundational part of the team's success': Celtics re-sign Brad Stevens
 
@@ -153,15 +160,14 @@ _BOS out: Payton Pritchard* · BOS fraglich: Baylor Scheierman* · UTAH out: Dar
 | Jaxson Hayes (UTAH) | 22 | 9.5 (6.5 / 9.5) | 6.1 | 1.8 | 0.0 | 17.3 |
 
 ### ORL @ BKN — Sa 01:30 Uhr
-**Sieg:** BKN 44% (faire Quote 2.27) · ORL 56% (1.78) — Markt BKN 39%
+**Sieg:** BKN 44% (faire Quote 2.30) · ORL 56% (1.77) — Markt BKN 41%
 **Prognose:** BKN 106.4 – ORL 108.8 (Diff. ORL +2.5, Total 215.2)
-**Handicap** BKN +4.5: BKN deckt 56% · ORL -4.5 deckt 44%
-**Over/Under 213.5:** Over 54% (1.87) · Under 46% (2.15)
+**Handicap** BKN +3.5: BKN deckt 53% · ORL -3.5 deckt 47%
+**Over/Under 214.5:** Over 51% (1.94) · Under 49% (2.06)
 **Total-Faustregel:** Over lohnt bis 211.5 · Under lohnt ab 218.5 (≥57%)
 **Form (letzte 5):** BKN SSNSN (+3.6) · ORL SNSSN (+8.0)
-_BKN out: Nolan Traore · BKN fraglich: Egor Demin* · ORL out: Noah Penda, Jonathan Isaac, Paolo Banchero, Franz Wagner, Izaiyah Nelson · ORL fraglich: Wendell Carter Jr.*_ (* = Meldung der letzten 24 h)
+_BKN out: Egor Demin*, Nolan Traore · ORL out: Noah Penda, Jonathan Isaac, Paolo Banchero, Franz Wagner, Izaiyah Nelson · ORL fraglich: Wendell Carter Jr.*_ (* = Meldung der letzten 24 h)
 > 📰 NBA trade season preview: Key decisions and deals to watch for all 30 teams
-> 📰 Orlando takes road win streak into matchup with Brooklyn
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
@@ -181,7 +187,7 @@ _BKN out: Nolan Traore · BKN fraglich: Egor Demin* · ORL out: Noah Penda, Jona
 **Over/Under 222.5:** Over 50% (1.99) · Under 50% (2.01)
 **Total-Faustregel:** Over lohnt bis 218.5 · Under lohnt ab 226.5 (≥57%)
 **Form (letzte 5):** DET NSNNN (-5.0) · CLE NNNNS (-11.8)
-_DET out: Javonte Green*, Paul Reed*, Cade Cunningham, Taurean Prince · DET fraglich: Isaiah Joe* · CLE out: Nae'Qwan Tomlin_ (* = Meldung der letzten 24 h)
+_DET out: Javonte Green*, Paul Reed*, Cade Cunningham, Taurean Prince · DET fraglich: Isaiah Joe · CLE out: Nae'Qwan Tomlin_ (* = Meldung der letzten 24 h)
 > 📰 NBA trade season preview: Key decisions and deals to watch for all 30 teams
 > 📰 NBA trade intel: Execs dissect Nuggets-Clippers deal, struggling Cavs' options
 
@@ -203,7 +209,7 @@ _DET out: Javonte Green*, Paul Reed*, Cade Cunningham, Taurean Prince · DET fra
 **Over/Under 230.5:** Over 48% (2.07) · Under 52% (1.94)
 **Total-Faustregel:** Over lohnt bis 226.5 · Under lohnt ab 233.5 (≥57%)
 **Form (letzte 5):** MIA NSSSN (+5.2) · LAC NNNNN (-9.0)
-_MIA out: Andrew Wiggins* · MIA fraglich: Davion Mitchell* · LAC out: Zeke Nnaji*, Aaron Gordon*, Bradley Beal, Jordan Miller_ (* = Meldung der letzten 24 h)
+_MIA out: Andrew Wiggins* · MIA fraglich: Davion Mitchell* · LAC out: Zeke Nnaji, Aaron Gordon, Bradley Beal, Jordan Miller_ (* = Meldung der letzten 24 h)
 > 📰 NBA trade season preview: Key decisions and deals to watch for all 30 teams
 > 📰 NBA trade intel: Execs dissect Nuggets-Clippers deal, struggling Cavs' options
 
@@ -220,14 +226,13 @@ _MIA out: Andrew Wiggins* · MIA fraglich: Davion Mitchell* · LAC out: Zeke Nna
 
 ### HOU @ MEM — Sa 02:00 Uhr
 **Sieg:** MEM 39% (faire Quote 2.59) · HOU 61% (1.63) — Markt MEM 35%
-**Prognose:** MEM 109.0 – HOU 113.0 (Diff. HOU +4.1, Total 222.0)
+**Prognose:** MEM 109.3 – HOU 113.4 (Diff. HOU +4.1, Total 222.7)
 **Handicap** MEM +5.5: MEM deckt 54% · HOU -5.5 deckt 46%
-**Over/Under 221.5:** Over 51% (1.96) · Under 49% (2.04)
-**Total-Faustregel:** Over lohnt bis 218.5 · Under lohnt ab 225.5 (≥57%)
+**Over/Under 222.5:** Over 50% (1.98) · Under 50% (2.02)
+**Total-Faustregel:** Over lohnt bis 218.5 · Under lohnt ab 226.5 (≥57%)
 **Form (letzte 5):** MEM SNSSS (+8.4) · HOU SSNNS (+4.4)
 _MEM out: Karim Lopez, Ty Jerome, Cameron Boozer, GG Jackson, Richie Saunders · MEM fraglich: Quinten Post*, Lawson Lovering · HOU fraglich: Steven Adams*_ (* = Meldung der letzten 24 h)
 > 📰 NBA trade season preview: Key decisions and deals to watch for all 30 teams
-> 📰 Memphis plays Houston, aims for 4th straight win
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
@@ -242,12 +247,12 @@ _MEM out: Karim Lopez, Ty Jerome, Cameron Boozer, GG Jackson, Richie Saunders ·
 
 ### PHX @ MIL — Sa 02:00 Uhr
 **Sieg:** MIL 33% (faire Quote 3.01) · PHX 67% (1.50) — Markt MIL 32%
-**Prognose:** MIL 109.7 – PHX 116.7 (Diff. PHX +6.9, Total 226.4)
-**Handicap** MIL +7.5: MIL deckt 52% · PHX -7.5 deckt 48%
+**Prognose:** MIL 110.1 – PHX 116.3 (Diff. PHX +6.2, Total 226.4)
+**Handicap** MIL +6.5: MIL deckt 51% · PHX -6.5 deckt 49%
 **Over/Under 226.5:** Over 50% (2.01) · Under 50% (1.99)
 **Total-Faustregel:** Over lohnt bis 222.5 · Under lohnt ab 230.5 (≥57%)
 **Form (letzte 5):** MIL NNNNN (-19.4) · PHX NNNSS (-2.4)
-_MIL out: Nate Ament*, Jaime Jaquez Jr.*, Myles Turner · MIL fraglich: Caris LeVert*, Tyler Herro* · PHX out: Luke Kennard*, Koa Peat*, Collin Gillespie*, Mark Williams_ (* = Meldung der letzten 24 h)
+_MIL out: Nate Ament*, Jaime Jaquez Jr., Myles Turner · MIL fraglich: Caris LeVert*, Tyler Herro* · PHX out: Luke Kennard*, Koa Peat*, Collin Gillespie*, Mark Williams_ (* = Meldung der letzten 24 h)
 > 📰 NBA trade season preview: Key decisions and deals to watch for all 30 teams
 > 📰 2026-27 NBA trade grades: Aaron Gordon, Michael Porter Jr. and more deals
 
@@ -263,11 +268,11 @@ _MIL out: Nate Ament*, Jaime Jaquez Jr.*, Myles Turner · MIL fraglich: Caris Le
 | Oso Ighodaro (PHX) | 23 | 5.5 (3.5 / 5.5) | 4.6 | 3.0 | 0.0 | 13.3 |
 
 ### LAL @ MIN — Sa 02:00 Uhr
-**Sieg:** MIN 56% (faire Quote 1.78) · LAL 44% (2.28) — Markt MIN 58%
-**Prognose:** MIN 113.4 – LAL 110.8 (Diff. MIN +2.6, Total 224.1)
-**Handicap** MIN -3.5: MIN deckt 47% · LAL +3.5 deckt 53%
-**Over/Under 224.5:** Over 49% (2.03) · Under 51% (1.97)
-**Total-Faustregel:** Over lohnt bis 220.5 · Under lohnt ab 227.5 (≥57%)
+**Sieg:** MIN 53% (faire Quote 1.88) · LAL 47% (2.14) — Markt MIN 54%
+**Prognose:** MIN 113.4 – LAL 111.5 (Diff. MIN +1.9, Total 224.8)
+**Handicap** MIN -2.5: MIN deckt 48% · LAL +2.5 deckt 52%
+**Over/Under 225.5:** Over 49% (2.06) · Under 51% (1.94)
+**Total-Faustregel:** Over lohnt bis 221.5 · Under lohnt ab 228.5 (≥57%)
 **Form (letzte 5):** MIN SNSSN (+2.2) · LAL SSNSS (+4.0)
 _MIN out: Terrence Shannon Jr.*, Joan Beringer, Donte DiVincenzo, Anthony Edwards · LAL out: Bronny James* · LAL fraglich: Luka Doncic*_ (* = Meldung der letzten 24 h)
 > 📰 NBA trade season preview: Key decisions and deals to watch for all 30 teams
@@ -291,7 +296,7 @@ _MIN out: Terrence Shannon Jr.*, Joan Beringer, Donte DiVincenzo, Anthony Edward
 **Over/Under 231.5:** Over 46% (2.16) · Under 54% (1.86)
 **Total-Faustregel:** Over lohnt bis 225.5 · Under lohnt ab 233.5 (≥57%)
 **Form (letzte 5):** NO NNSNN (-0.6) · SAC NNSNN (-9.6)
-_NO out: Bryce McGowens*, Bennedict Mathurin*, Karlo Matkovic* · NO fraglich: AJ Johnson · SAC out: Keegan Murray*, Ben Simmons_ (* = Meldung der letzten 24 h)
+_NO out: Bryce McGowens*, Bennedict Mathurin, Karlo Matkovic · NO fraglich: AJ Johnson · SAC out: Keegan Murray, Ben Simmons_ (* = Meldung der letzten 24 h)
 > 📰 NBA trade season preview: Key decisions and deals to watch for all 30 teams
 > 📰 2026-27 NBA trade grades: Aaron Gordon, Michael Porter Jr. and more deals
 
@@ -306,11 +311,11 @@ _NO out: Bryce McGowens*, Bennedict Mathurin*, Karlo Matkovic* · NO fraglich: A
 | Domantas Sabonis (SAC) | 29 | 13.4 (10.5 / 13.5) | 12.0 | 3.9 | 0.2 | 29.5 |
 
 ### CHI @ SA — Sa 02:00 Uhr
-**Sieg:** SA 79% (faire Quote 1.27) · CHI 21% (4.71) — Markt SA 82%
-**Prognose:** SA 117.4 – CHI 106.3 (Diff. SA +11.1, Total 223.7)
+**Sieg:** SA 79% (faire Quote 1.27) · CHI 21% (4.72) — Markt SA 82%
+**Prognose:** SA 117.8 – CHI 106.7 (Diff. SA +11.1, Total 224.4)
 **Handicap** SA -12.5: SA deckt 46% · CHI +12.5 deckt 54%
-**Over/Under 223.5:** Over 51% (1.98) · Under 49% (2.02)
-**Total-Faustregel:** Over lohnt bis 219.5 · Under lohnt ab 227.5 (≥57%)
+**Over/Under 224.5:** Over 50% (2.00) · Under 50% (2.00)
+**Total-Faustregel:** Over lohnt bis 220.5 · Under lohnt ab 228.5 (≥57%)
 **Form (letzte 5):** SA SNSSS (+6.0) · CHI NSSNS (+3.2)
 _SA out: Jayden Quaintance, De'Aaron Fox, Keldon Johnson · CHI out: Caleb Wilson · CHI fraglich: Noa Essengue_
 > 📰 NBA trade season preview: Key decisions and deals to watch for all 30 teams

@@ -3665,17 +3665,17 @@
 "p_over": 0.455
 },
 "401910132": {
-"p_home": 0.6114,
+"p_home": 0.6115,
 "margin": 4.3,
-"total": 232.14,
+"total": 231.44,
 "matchup": "ATL @ DEN",
 "home": "DEN",
 "away": "ATL",
 "day": "2026-12-17",
 "home_spread": -4.5,
-"p_cover": 0.4938,
-"line_total": 234.5,
-"p_over": 0.4493
+"p_cover": 0.4939,
+"line_total": 233.5,
+"p_over": 0.4557
 }
 },
 "singles": {
@@ -4498,16 +4498,6 @@
 "p": 0.5592,
 "dk": 1.8928571428571428,
 "label": "Under 227.5"
-},
-{
-"game_id": "401910132",
-"matchup": "ATL @ DEN",
-"market": "total",
-"side": "under",
-"line": 234.5,
-"p": 0.5507,
-"dk": 1.9090909090909092,
-"label": "Under 234.5"
 }
 ]
 },

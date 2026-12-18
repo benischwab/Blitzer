@@ -1,14 +1,5 @@
 ÄNDERUNGEN:
-• DAL @ PHI: Jabari Walker fällt NEU aus
-• DAL @ PHI: Tobi Lawal fällt NEU aus
-• DAL @ PHI: Handicap PHI -9.5 → -7.5
-• Gestrichen: DAL +9.5 (DAL @ PHI)
+• Gestrichen: Under 227.5 (POR @ IND); Under 234.5 (ATL @ DEN)
 
-TIPPS (ab Mindestquote):
-• Under 227.5 (POR @ IND) 56% – ab 1.84
-• Under 234.5 (ATL @ DEN) 55% – ab 1.87
-• 2er-Kombi: Sieg PHI + Sieg DEN – 42%, ab 2.46
 
-01:00 POR@IND: POR 52% · U227.5 56%
-01:00 DAL@PHI: PHI 69% · U223.5 54%
-03:00 ATL@DEN: DEN 61% · U234.5 55%
+03:00 ATL@DEN: DEN 61% · U233.5 54%

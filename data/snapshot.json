@@ -1,46 +1,4 @@
 {
-"401910130": {
-"matchup": "POR @ IND",
-"home": "IND",
-"away": "POR",
-"out": [
-"Ben Sheppard",
-"Damian Lillard",
-"Johnny Furphy",
-"Jrue Holiday",
-"Quenton Jackson",
-"Shaedon Sharpe",
-"Tyrese Haliburton",
-"Vit Krejci",
-"Yang Hansen"
-],
-"dtd": [],
-"spread": 1.5,
-"total": 227.5,
-"p_home": 0.4836
-},
-"401910131": {
-"matchup": "DAL @ PHI",
-"home": "PHI",
-"away": "DAL",
-"out": [
-"Ariel Hukporti",
-"Dean Wade",
-"Dereck Lively II",
-"Jabari Walker",
-"Jaylen Brown",
-"Jett Howard",
-"Kyrie Irving",
-"P.J. Washington",
-"Sergio de Larrea",
-"Tarik Biberovic",
-"Tobi Lawal"
-],
-"dtd": [],
-"spread": -7.5,
-"total": 223.5,
-"p_home": 0.6861
-},
 "401910132": {
 "matchup": "ATL @ DEN",
 "home": "DEN",
@@ -58,12 +16,9 @@
 ],
 "dtd": [],
 "spread": -4.5,
-"total": 234.5,
-"p_home": 0.6114
+"total": 233.5,
+"p_home": 0.6115
 },
-"_tips": [
-"Under 227.5 (POR @ IND)",
-"Under 234.5 (ATL @ DEN)"
-],
+"_tips": [],
 "_game_day": "2026-12-17"
 }

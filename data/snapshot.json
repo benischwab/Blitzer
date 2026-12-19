@@ -4,7 +4,6 @@
 "home": "CHA",
 "away": "POR",
 "out": [
-"Coby White",
 "Damian Lillard",
 "Jrue Holiday",
 "Kon Knueppel",
@@ -15,9 +14,9 @@
 "dtd": [
 "Brandon Miller"
 ],
-"spread": null,
-"total": null,
-"p_home": 0.3385
+"spread": 3.5,
+"total": 213.5,
+"p_home": 0.4203
 },
 "401910146": {
 "matchup": "ORL @ ATL",
@@ -34,13 +33,14 @@
 "Jonathan Isaac",
 "Mouhamed Gueye",
 "Noah Penda",
-"Paolo Banchero",
+"Paolo Banchero"
+],
+"dtd": [
 "Wendell Carter Jr."
 ],
-"dtd": [],
 "spread": -4.5,
-"total": 219.5,
-"p_home": 0.5975
+"total": 216.5,
+"p_home": 0.5977
 },
 "401910147": {
 "matchup": "CHI @ DAL",
@@ -51,15 +51,16 @@
 "Dereck Lively II",
 "Jett Howard",
 "Kyrie Irving",
-"Noa Essengue",
 "P.J. Washington",
 "Sergio de Larrea",
 "Tarik Biberovic"
 ],
-"dtd": [],
+"dtd": [
+"Noa Essengue"
+],
 "spread": -6.5,
 "total": 227.5,
-"p_home": 0.6368
+"p_home": 0.6506
 },
 "401910148": {
 "matchup": "LAL @ DEN",
@@ -67,7 +68,6 @@
 "away": "LAL",
 "out": [
 "Bronny James",
-"Spencer Jones",
 "Trevon Brazile"
 ],
 "dtd": [
@@ -76,13 +76,13 @@
 "Matisse Thybulle",
 "Rui Hachimura"
 ],
-"spread": null,
-"total": null,
-"p_home": 0.405
+"spread": -5.5,
+"total": 232.5,
+"p_home": 0.5869
 },
 "_tips": [
-"Under 219.5 (ORL @ ATL)",
-"CHI +6.5 (CHI @ DAL)"
+"LAL +5.5 (LAL @ DEN)",
+"Under 216.5 (ORL @ ATL)"
 ],
 "_game_day": "2026-12-19"
 }

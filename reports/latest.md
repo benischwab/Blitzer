@@ -1,6 +1,14 @@
 # NBA-Tipps für die Nacht 19.12.–20.12.2026
 
-Stand: Sa 19.12. 20:12 Uhr · 4 Spiele · Datenbasis: 411 Saisonspiele · Heimvorteil 1.7 Pkt · Liga-Schnitt 112.6 Pkt/Team
+Stand: Sa 19.12. 23:25 Uhr · 4 Spiele · Datenbasis: 411 Saisonspiele · Heimvorteil 1.7 Pkt · Liga-Schnitt 112.6 Pkt/Team
+
+## Änderungen seit dem letzten Bericht
+- POR @ CHA: Jrue Holiday wieder dabei / nicht mehr out
+- POR @ CHA: Yang Hansen wieder dabei / nicht mehr out
+- LAL @ DEN: Luka Doncic fällt NEU aus
+- LAL @ DEN: Handicap DEN -5.5 → -7.5
+- LAL @ DEN: Sieg DEN 59% → 67%
+- Gestrichen: LAL +5.5 (LAL @ DEN)
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -10,33 +18,35 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 
 | Tipp | Spiel | Chance | DK-Quote | EV (DK) | Mindestquote |
 |---|---|---|---|---|---|
-| LAL +5.5 | LAL @ DEN | 57% | 1.94 | +11.7% | **1.79** |
-| Under 216.5 | ORL @ ATL | 56% | 1.93 | +7.5% | **1.84** |
-| Sieg POR | POR @ CHA | 58% | 1.62 | -6.2% | **1.78** | _(nur mit besserer Quote)_
+| Under 216.5 | ORL @ ATL | 56% | 1.95 | +9.0% | **1.84** |
+| Sieg POR | POR @ CHA | 60% | 1.59 | -4.8% | **1.72** | _(nur mit besserer Quote)_
+| Sieg ATL | ORL @ ATL | 59% | 1.58 | -6.3% | **1.74** | _(nur mit besserer Quote)_
 
 **Sichere 2er-Kombi**
-- Keine passende Kombi heute.
+- Sieg DEN (LAL @ DEN) — 67%, DK 1.38
+- Sieg DAL (CHI @ DAL) — 64%, DK 1.42
+- **Trefferchance 42%** · DK-Quote 1.96 (-17.0%) · **lohnt ab Sporttip-Gesamtquote 2.43** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
 
 **3er-Kombi (höhere Quote)**
 - Keine passende Kombi heute.
 
 **Sichere Spieler-Linien** (konstanteste Spieler, Chance ≈ 75 %)
 - Walker Kessler (LAL, LAL @ DEN): über 20.5 P+R+A — 79% · lohnt ab Quote **1.30**
-- Luka Doncic (LAL, LAL @ DEN): über 42.5 P+R+A — 76% · lohnt ab Quote **1.35**
 - Nikola Jokic (DEN, LAL @ DEN): über 35.5 P+R+A — 75% · lohnt ab Quote **1.36**
 - Deni Avdija (POR, POR @ CHA): über 30.5 P+R+A — 76% · lohnt ab Quote **1.35**
 - Cooper Flagg (DAL, CHI @ DAL): über 35.5 P+R+A — 75% · lohnt ab Quote **1.37**
+- Desmond Bane (ORL, ORL @ ATL): über 20.5 P+R+A — 76% · lohnt ab Quote **1.36**
 
 _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. Lieber 2er als 4er+, und nur, wenn die Sporttip-Gesamtquote über der Mindestquote liegt._
 
 ## Auffälligkeiten (eigenes Modell ≠ Buchmacher)
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
-- LAL @ DEN: Sieg LAL — Modell 57% vs. Markt 34%
-- LAL @ DEN: Handicap LAL +5.5 — Modell 71%
 - ORL @ ATL: Under 216.5 — Modell-Total 207.4 (67%)
+- CHI @ DAL: Sieg CHI — Modell 46% vs. Markt 32%
 - CHI @ DAL: Handicap CHI +6.5 — Modell 63%
-- ORL @ ATL: Sieg ORL — Modell 44% vs. Markt 38%
-- POR @ CHA: Sieg CHA — Modell 45% vs. Markt 41%
+- LAL @ DEN: Under 231.5 — Modell-Total 224.6 (63%)
+- LAL @ DEN: Handicap LAL +7.5 — Modell 61%
+- LAL @ DEN: Sieg LAL — Modell 41% vs. Markt 30%
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 194/301 richtig (64%), Brier 0.219
@@ -71,13 +81,13 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 ## Spiele
 
 ### POR @ CHA — So 00:00 Uhr
-**Sieg:** CHA 42% (faire Quote 2.38) · POR 58% (1.73) — Markt CHA 41%
-**Prognose:** CHA 104.7 – POR 107.6 (Diff. POR +3.0, Total 212.3)
-**Handicap** CHA +3.5: CHA deckt 52% · POR -3.5 deckt 48%
-**Over/Under 213.5:** Over 47% (2.11) · Under 53% (1.90)
+**Sieg:** CHA 40% (faire Quote 2.49) · POR 60% (1.67) — Markt CHA 40%
+**Prognose:** CHA 104.3 – POR 108.4 (Diff. POR +4.1, Total 212.8)
+**Handicap** CHA +4.5: CHA deckt 51% · POR -4.5 deckt 49%
+**Over/Under 213.5:** Over 48% (2.07) · Under 52% (1.94)
 **Total-Faustregel:** Over lohnt bis 208.5 · Under lohnt ab 216.5 (≥57%)
 **Form (letzte 5):** CHA NSSSS (+8.2) · POR NNNNS (-11.2)
-_CHA spielt Back-to-Back · CHA out: Kon Knueppel · CHA fraglich: Brandon Miller* · POR out: Yang Hansen*, Jrue Holiday*, Damian Lillard, Vit Krejci, Shaedon Sharpe_ (* = Meldung der letzten 24 h)
+_CHA spielt Back-to-Back · CHA out: Kon Knueppel · POR out: Damian Lillard, Vit Krejci, Shaedon Sharpe_
 > 📰 Naz Reid, 26 games into Hornets tenure, wants to stay in Charlotte
 > 📰 Charlotte faces Portland, seeks 4th straight home win
 
@@ -89,11 +99,11 @@ _CHA spielt Back-to-Back · CHA out: Kon Knueppel · CHA fraglich: Brandon Mille
 | Grayson Allen (CHA) | 29 | 14.4 (11.5 / 14.5) | 3.0 | 3.2 | 2.9 | 20.6 |
 | Deni Avdija (POR) | 34 | 23.3 (20.5 / 24.5) | 7.7 | 6.3 | 2.1 | 37.4 |
 | Ja Morant (POR) | 31 | 17.7 (15.5 / 18.5) | 3.3 | 5.5 | 1.5 | 26.5 |
+| Jrue Holiday (POR) | 29 | 13.6 (11.5 / 14.5) | 3.9 | 4.7 | 2.2 | 22.3 |
 | Toumani Camara (POR) | 34 | 13.2 (10.5 / 13.5) | 4.9 | 1.6 | 2.9 | 19.7 |
-| Scoot Henderson (POR) | 26 | 12.5 (9.5 / 12.5) | 3.0 | 2.5 | 1.9 | 18.0 |
 
 ### ORL @ ATL — So 01:00 Uhr
-**Sieg:** ATL 60% (faire Quote 1.67) · ORL 40% (2.49) — Markt ATL 62%
+**Sieg:** ATL 59% (faire Quote 1.69) · ORL 41% (2.45) — Markt ATL 61%
 **Prognose:** ATL 108.8 – ORL 105.0 (Diff. ATL +3.8, Total 213.8)
 **Handicap** ATL -4.5: ATL deckt 48% · ORL +4.5 deckt 52%
 **Over/Under 216.5:** Over 44% (2.26) · Under 56% (1.79)
@@ -115,13 +125,13 @@ _ATL out: Aaron Wiggins*, Mouhamed Gueye, CJ McCollum, Jalen Johnson, Asa Newell
 | Anthony Black (ORL) | 31 | 12.2 (9.5 / 12.5) | 5.0 | 5.1 | 1.5 | 22.2 |
 
 ### CHI @ DAL — So 02:00 Uhr
-**Sieg:** DAL 65% (faire Quote 1.54) · CHI 35% (2.86)
-**Prognose:** DAL 115.8 – CHI 110.8 (Diff. DAL +5.0, Total 226.6)
+**Sieg:** DAL 64% (faire Quote 1.57) · CHI 36% (2.75) — Markt DAL 68%
+**Prognose:** DAL 115.5 – CHI 110.4 (Diff. DAL +5.0, Total 225.9)
 **Handicap** DAL -6.5: DAL deckt 45% · CHI +6.5 deckt 55%
-**Over/Under 227.5:** Over 48% (2.08) · Under 52% (1.92)
-**Total-Faustregel:** Over lohnt bis 222.5 · Under lohnt ab 230.5 (≥57%)
+**Over/Under 226.5:** Over 49% (2.06) · Under 51% (1.95)
+**Total-Faustregel:** Over lohnt bis 222.5 · Under lohnt ab 229.5 (≥57%)
 **Form (letzte 5):** DAL NSSSN (+9.0) · CHI SSNSS (+9.4)
-_DAL out: Jett Howard*, Sergio de Larrea*, Tarik Biberovic*, Kyrie Irving*, P.J. Washington, Dereck Lively II · CHI spielt Back-to-Back · CHI out: Caleb Wilson · CHI fraglich: Noa Essengue*_ (* = Meldung der letzten 24 h)
+_DAL out: Sergio de Larrea*, Tarik Biberovic*, Jett Howard*, Kyrie Irving*, P.J. Washington, Dereck Lively II · CHI spielt Back-to-Back · CHI out: Caleb Wilson · CHI fraglich: Norman Powell*, Patrick Williams*, Jalen Smith*, Tre Jones*, Noa Essengue*, Josh Giddey*_ (* = Meldung der letzten 24 h)
 > 📰 Chicago takes on Dallas, seeks 5th straight road win
 > 📰 Giddey's triple-double leads Bulls past Spurs
 
@@ -137,15 +147,15 @@ _DAL out: Jett Howard*, Sergio de Larrea*, Tarik Biberovic*, Kyrie Irving*, P.J.
 | Isaac Okoro (CHI) | 27 | 9.5 (6.5 / 9.5) | 3.1 | 2.2 | 1.3 | 14.8 |
 
 ### LAL @ DEN — So 03:00 Uhr
-**Sieg:** DEN 59% (faire Quote 1.70) · LAL 41% (2.42) — Markt DEN 66%
-**Prognose:** DEN 117.5 – LAL 114.5 (Diff. DEN +3.0, Total 232.0)
-**Handicap** DEN -5.5: DEN deckt 43% · LAL +5.5 deckt 57%
-**Over/Under 232.5:** Over 49% (2.05) · Under 51% (1.96)
-**Total-Faustregel:** Over lohnt bis 228.5 · Under lohnt ab 235.5 (≥57%)
+**Sieg:** DEN 67% (faire Quote 1.50) · LAL 33% (2.99) — Markt DEN 70%
+**Prognose:** DEN 117.9 – LAL 111.6 (Diff. DEN +6.3, Total 229.4)
+**Handicap** DEN -7.5: DEN deckt 46% · LAL +7.5 deckt 54%
+**Over/Under 231.5:** Over 46% (2.20) · Under 54% (1.84)
+**Total-Faustregel:** Over lohnt bis 225.5 · Under lohnt ab 233.5 (≥57%)
 **Form (letzte 5):** DEN SNSSN (+0.8) · LAL SNSSS (+5.8)
-_DEN out: Trevon Brazile* · DEN fraglich: Derrick Jones Jr.*, Rui Hachimura*, Kris Dunn* · LAL spielt Back-to-Back · LAL out: Bronny James · LAL fraglich: Matisse Thybulle*_ (* = Meldung der letzten 24 h)
+_DEN out: Trevon Brazile* · LAL spielt Back-to-Back · LAL out: Bronny James*, Luka Doncic* · LAL fraglich: Adou Thiero*, Matisse Thybulle*_ (* = Meldung der letzten 24 h)
+> 📰 Nuggets' newcomers to make team debut vs. Lakers; Doncic ruled out
 > 📰 Doncic leads Los Angeles against Denver after 42-point showing
-> 📰 Los Angeles Lakers vs. Minnesota Timberwolves: Game Highlights
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
@@ -153,10 +163,10 @@ _DEN out: Trevon Brazile* · DEN fraglich: Derrick Jones Jr.*, Rui Hachimura*, K
 | Nikola Jokic (DEN) | 36 | 24.4 (22.5 / 25.5) | 10.0 | 8.6 | 1.4 | 43.0 |
 | Christian Braun (DEN) | 32 | 12.2 (9.5 / 12.5) | 4.4 | 2.6 | 1.4 | 19.3 |
 | Cameron Johnson (DEN) | 27 | 11.6 (9.5 / 12.5) | 3.2 | 2.6 | 2.0 | 17.4 |
-| Luka Doncic (LAL) | 37 | 37.0 (34.5 / 38.5) | 6.4 | 7.9 | 4.8 | 51.2 |
 | Austin Reaves (LAL) | 37 | 28.0 (25.5 / 29.5) | 4.7 | 5.4 | 2.8 | 38.0 |
 | Quentin Grimes (LAL) | 30 | 14.0 (10.5 / 14.5) | 3.0 | 3.0 | 2.5 | 20.0 |
 | Walker Kessler (LAL) | 32 | 11.5 (9.5 / 12.5) | 11.1 | 2.5 | 0.0 | 25.2 |
+| Jake LaRavia (LAL) | 27 | 7.5 (5.5 / 7.5) | 4.6 | 2.3 | 1.0 | 14.4 |
 
 ---
 _Wahrscheinlichkeiten = 70% Buchmacherlinie (DraftKings via ESPN) + 30% eigenes Modell (Team-Ratings, Heimvorteil, Back-to-Back, Ausfälle). Spieler-Linien: 'Over bis X' = bis zu dieser Linie liegt P(Over) ≥ 57%. Keine Garantie – Wetten mit Verlustrisiko, nur mit Geld, das du verlieren kannst._

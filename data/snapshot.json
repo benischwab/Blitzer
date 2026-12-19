@@ -1,111 +1,88 @@
 {
-"401910134": {
-"matchup": "LAC @ MIA",
-"home": "MIA",
-"away": "LAC",
+"401910145": {
+"matchup": "POR @ CHA",
+"home": "CHA",
+"away": "POR",
 "out": [
-"Aaron Gordon",
-"Andrew Wiggins",
-"Bradley Beal",
-"Davion Mitchell",
-"Jordan Miller",
-"Zeke Nnaji"
-],
-"dtd": [],
-"spread": null,
-"total": null,
-"p_home": 0.6031
-},
-"401910140": {
-"matchup": "HOU @ MEM",
-"home": "MEM",
-"away": "HOU",
-"out": [
-"Cameron Boozer",
-"GG Jackson",
-"Karim Lopez",
-"Quinten Post",
-"Richie Saunders",
-"Steven Adams",
-"Ty Jerome"
+"Coby White",
+"Damian Lillard",
+"Jrue Holiday",
+"Kon Knueppel",
+"Shaedon Sharpe",
+"Vit Krejci",
+"Yang Hansen"
 ],
 "dtd": [
-"Lawson Lovering"
+"Brandon Miller"
 ],
 "spread": null,
 "total": null,
-"p_home": 0.4794
+"p_home": 0.3385
 },
-"401910141": {
-"matchup": "PHX @ MIL",
-"home": "MIL",
-"away": "PHX",
+"401910146": {
+"matchup": "ORL @ ATL",
+"home": "ATL",
+"away": "ORL",
 "out": [
-"Caris LeVert",
-"Collin Gillespie",
-"Jaime Jaquez Jr.",
-"Koa Peat",
-"Luke Kennard",
-"Mark Williams",
-"Myles Turner",
-"Nate Ament",
-"Tyler Herro"
+"Aaron Wiggins",
+"Asa Newell",
+"CJ McCollum",
+"Franz Wagner",
+"Henri Veesaar",
+"Izaiyah Nelson",
+"Jalen Johnson",
+"Jonathan Isaac",
+"Mouhamed Gueye",
+"Noah Penda",
+"Paolo Banchero",
+"Wendell Carter Jr."
 ],
 "dtd": [],
-"spread": null,
-"total": null,
-"p_home": 0.259
+"spread": -4.5,
+"total": 219.5,
+"p_home": 0.5975
 },
-"401910142": {
-"matchup": "LAL @ MIN",
-"home": "MIN",
-"away": "LAL",
-"out": [
-"Anthony Edwards",
-"Bronny James",
-"Donte DiVincenzo",
-"Joan Beringer",
-"Terrence Shannon Jr."
-],
-"dtd": [],
-"spread": null,
-"total": null,
-"p_home": 0.5107
-},
-"401910143": {
-"matchup": "SAC @ NO",
-"home": "NO",
-"away": "SAC",
-"out": [
-"Ben Simmons",
-"Bennedict Mathurin",
-"Bryce McGowens",
-"Karlo Matkovic",
-"Keegan Murray"
-],
-"dtd": [
-"AJ Johnson"
-],
-"spread": null,
-"total": null,
-"p_home": 0.6662
-},
-"401910144": {
-"matchup": "CHI @ SA",
-"home": "SA",
+"401910147": {
+"matchup": "CHI @ DAL",
+"home": "DAL",
 "away": "CHI",
 "out": [
 "Caleb Wilson",
-"De'Aaron Fox",
-"Jayden Quaintance",
-"Keldon Johnson",
-"Noa Essengue"
+"Dereck Lively II",
+"Jett Howard",
+"Kyrie Irving",
+"Noa Essengue",
+"P.J. Washington",
+"Sergio de Larrea",
+"Tarik Biberovic"
 ],
 "dtd": [],
+"spread": -6.5,
+"total": 227.5,
+"p_home": 0.6368
+},
+"401910148": {
+"matchup": "LAL @ DEN",
+"home": "DEN",
+"away": "LAL",
+"out": [
+"Bronny James",
+"Spencer Jones",
+"Trevon Brazile"
+],
+"dtd": [
+"Derrick Jones Jr.",
+"Kris Dunn",
+"Matisse Thybulle",
+"Rui Hachimura"
+],
 "spread": null,
 "total": null,
-"p_home": 0.7058
+"p_home": 0.405
 },
-"_tips": [],
-"_game_day": "2026-12-18"
+"_tips": [
+"Under 219.5 (ORL @ ATL)",
+"CHI +6.5 (CHI @ DAL)"
+],
+"_game_day": "2026-12-19"
 }

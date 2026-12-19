@@ -3808,6 +3808,50 @@
 "home": "SA",
 "away": "CHI",
 "day": "2026-12-18"
+},
+"401910145": {
+"p_home": 0.3385,
+"margin": -6.04,
+"total": 205.46,
+"matchup": "POR @ CHA",
+"home": "CHA",
+"away": "POR",
+"day": "2026-12-19"
+},
+"401910146": {
+"p_home": 0.5975,
+"margin": 4.19,
+"total": 215.94,
+"matchup": "ORL @ ATL",
+"home": "ATL",
+"away": "ORL",
+"day": "2026-12-19",
+"home_spread": -4.5,
+"p_cover": 0.4906,
+"line_total": 219.5,
+"p_over": 0.4237
+},
+"401910147": {
+"p_home": 0.6368,
+"margin": 4.87,
+"total": 227.2,
+"matchup": "CHI @ DAL",
+"home": "DAL",
+"away": "CHI",
+"day": "2026-12-19",
+"home_spread": -6.5,
+"p_cover": 0.45,
+"line_total": 227.5,
+"p_over": 0.4935
+},
+"401910148": {
+"p_home": 0.405,
+"margin": -3.49,
+"total": 231.75,
+"matchup": "LAL @ DEN",
+"home": "DEN",
+"away": "LAL",
+"day": "2026-12-19"
 }
 },
 "singles": {
@@ -4653,6 +4697,28 @@
 "dk": 1.9523809523809523,
 "label": "Under 223.5"
 }
+],
+"2026-12-19": [
+{
+"game_id": "401910146",
+"matchup": "ORL @ ATL",
+"market": "total",
+"side": "under",
+"line": 219.5,
+"p": 0.5763,
+"dk": 1.9090909090909092,
+"label": "Under 219.5"
+},
+{
+"game_id": "401910147",
+"matchup": "CHI @ DAL",
+"market": "spread",
+"side": "CHI",
+"line": 6.5,
+"p": 0.55,
+"dk": 1.9090909090909092,
+"label": "CHI +6.5"
+}
 ]
 },
 "combos": {
@@ -4850,6 +4916,7 @@
 "2026-12-15": [],
 "2026-12-16": [],
 "2026-12-17": [],
-"2026-12-18": []
+"2026-12-18": [],
+"2026-12-19": []
 }
 }

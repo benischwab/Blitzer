@@ -1,19 +1,9 @@
-ÄNDERUNGEN:
-• LAC @ MIA: Davion Mitchell fällt NEU aus
-• LAC @ MIA: Sieg MIA 75% → 60%
-• HOU @ MEM: Quinten Post fällt NEU aus
-• HOU @ MEM: Steven Adams fällt NEU aus
-• HOU @ MEM: Sieg MEM 39% → 48%
-• PHX @ MIL: Caris LeVert fällt NEU aus
-• PHX @ MIL: Tyler Herro fällt NEU aus
-• PHX @ MIL: Sieg MIL 33% → 26%
+TIPPS (ab Mindestquote):
+• Under 219.5 (ORL @ ATL) 58% – ab 1.79
+• CHI +6.5 (CHI @ DAL) 55% – ab 1.87
+• 2er-Kombi: Sieg POR + Sieg DAL – 42%, ab 2.45
 
-• 2er-Kombi: Sieg PHX + Sieg SA – 52%, ab 1.97
-• 3er-Kombi: Sieg PHX + Sieg SA + Sieg NO – 35%, ab 2.96
-
-02:00 LAC@MIA: MIA 60%
-02:00 HOU@MEM: HOU 52%
-02:00 PHX@MIL: PHX 74%
-02:00 LAL@MIN: MIN 51%
-02:00 SAC@NO: NO 67%
-02:00 CHI@SA: SA 71%
+00:00 POR@CHA: POR 66%
+01:00 ORL@ATL: ATL 60% · U219.5 58%
+02:00 CHI@DAL: DAL 64% · U227.5 51%
+03:00 LAL@DEN: LAL 60%

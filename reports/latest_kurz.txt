@@ -1,16 +1,14 @@
 ÄNDERUNGEN:
-• POR @ CHA: Jrue Holiday wieder dabei / nicht mehr out
-• POR @ CHA: Yang Hansen wieder dabei / nicht mehr out
-• LAL @ DEN: Luka Doncic fällt NEU aus
-• LAL @ DEN: Handicap DEN -5.5 → -7.5
-• LAL @ DEN: Sieg DEN 59% → 67%
-• Gestrichen: LAL +5.5 (LAL @ DEN)
+• CHI @ DAL: Jalen Smith fällt NEU aus
+• CHI @ DAL: Noa Essengue fällt NEU aus
+• LAL @ DEN: Adou Thiero fällt NEU aus
+• LAL @ DEN: Matisse Thybulle fällt NEU aus
+• Neue Tipps: Under 232.5 (LAL @ DEN)
+• Gestrichen: Under 216.5 (ORL @ ATL)
 
 TIPPS (ab Mindestquote):
-• Under 216.5 (ORL @ ATL) 56% – ab 1.84
-• 2er-Kombi: Sieg DEN + Sieg DAL – 42%, ab 2.43
+• Under 232.5 (LAL @ DEN) 56% – ab 1.84
+• 2er-Kombi: Sieg DEN + Sieg DAL – 43%, ab 2.37
 
-00:00 POR@CHA: POR 60% · U213.5 52%
-01:00 ORL@ATL: ATL 59% · U216.5 56%
-02:00 CHI@DAL: DAL 64% · U226.5 51%
-03:00 LAL@DEN: DEN 67% · U231.5 54%
+02:00 CHI@DAL: DAL 64% · U227.5 54%
+03:00 LAL@DEN: DEN 68% · U232.5 56%

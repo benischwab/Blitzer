@@ -1,43 +1,4 @@
 {
-"401910145": {
-"matchup": "POR @ CHA",
-"home": "CHA",
-"away": "POR",
-"out": [
-"Damian Lillard",
-"Kon Knueppel",
-"Shaedon Sharpe",
-"Vit Krejci"
-],
-"dtd": [],
-"spread": 4.5,
-"total": 213.5,
-"p_home": 0.4018
-},
-"401910146": {
-"matchup": "ORL @ ATL",
-"home": "ATL",
-"away": "ORL",
-"out": [
-"Aaron Wiggins",
-"Asa Newell",
-"CJ McCollum",
-"Franz Wagner",
-"Henri Veesaar",
-"Izaiyah Nelson",
-"Jalen Johnson",
-"Jonathan Isaac",
-"Mouhamed Gueye",
-"Noah Penda",
-"Paolo Banchero"
-],
-"dtd": [
-"Wendell Carter Jr."
-],
-"spread": -4.5,
-"total": 216.5,
-"p_home": 0.5922
-},
 "401910147": {
 "matchup": "CHI @ DAL",
 "home": "DAL",
@@ -45,43 +6,37 @@
 "out": [
 "Caleb Wilson",
 "Dereck Lively II",
+"Jalen Smith",
 "Jett Howard",
 "Kyrie Irving",
+"Noa Essengue",
 "P.J. Washington",
 "Sergio de Larrea",
 "Tarik Biberovic"
 ],
-"dtd": [
-"Jalen Smith",
-"Josh Giddey",
-"Noa Essengue",
-"Norman Powell",
-"Patrick Williams",
-"Tre Jones"
-],
-"spread": -6.5,
-"total": 226.5,
-"p_home": 0.6367
+"dtd": [],
+"spread": -5.5,
+"total": 227.5,
+"p_home": 0.6431
 },
 "401910148": {
 "matchup": "LAL @ DEN",
 "home": "DEN",
 "away": "LAL",
 "out": [
+"Adou Thiero",
 "Bronny James",
 "Luka Doncic",
+"Matisse Thybulle",
 "Trevon Brazile"
 ],
-"dtd": [
-"Adou Thiero",
-"Matisse Thybulle"
-],
+"dtd": [],
 "spread": -7.5,
-"total": 231.5,
-"p_home": 0.6661
+"total": 232.5,
+"p_home": 0.6757
 },
 "_tips": [
-"Under 216.5 (ORL @ ATL)"
+"Under 232.5 (LAL @ DEN)"
 ],
 "_game_day": "2026-12-19"
 }

@@ -3836,30 +3836,30 @@
 "p_over": 0.4416
 },
 "401910147": {
-"p_home": 0.6367,
-"margin": 5.03,
-"total": 225.88,
+"p_home": 0.6431,
+"margin": 5.38,
+"total": 225.53,
 "matchup": "CHI @ DAL",
 "home": "DAL",
 "away": "CHI",
 "day": "2026-12-19",
-"home_spread": -6.5,
-"p_cover": 0.455,
-"line_total": 226.5,
-"p_over": 0.4865
+"home_spread": -5.5,
+"p_cover": 0.4963,
+"line_total": 227.5,
+"p_over": 0.4575
 },
 "401910148": {
-"p_home": 0.6661,
-"margin": 6.29,
-"total": 229.43,
+"p_home": 0.6757,
+"margin": 6.65,
+"total": 229.76,
 "matchup": "LAL @ DEN",
 "home": "DEN",
 "away": "LAL",
 "day": "2026-12-19",
 "home_spread": -7.5,
-"p_cover": 0.4628,
-"line_total": 231.5,
-"p_over": 0.4554
+"p_cover": 0.4739,
+"line_total": 232.5,
+"p_over": 0.4412
 }
 },
 "singles": {
@@ -4716,6 +4716,16 @@
 "p": 0.5584,
 "dk": 1.9523809523809523,
 "label": "Under 216.5"
+},
+{
+"game_id": "401910148",
+"matchup": "LAL @ DEN",
+"market": "total",
+"side": "under",
+"line": 232.5,
+"p": 0.5588,
+"dk": 1.8928571428571428,
+"label": "Under 232.5"
 }
 ]
 },

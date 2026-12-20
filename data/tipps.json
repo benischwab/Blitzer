@@ -3901,59 +3901,59 @@
 "p_over": 0.5069
 },
 "401910152": {
-"p_home": 0.6994,
-"margin": 6.97,
-"total": 235.87,
+"p_home": 0.7039,
+"margin": 7.67,
+"total": 235.17,
 "matchup": "UTAH @ CLE",
 "home": "CLE",
 "away": "UTAH",
 "day": "2026-12-20",
-"home_spread": -7.5,
-"p_cover": 0.4836,
-"line_total": 237.5,
-"p_over": 0.465
+"home_spread": -8.5,
+"p_cover": 0.4744,
+"line_total": 236.5,
+"p_over": 0.4714
 },
 "401910153": {
-"p_home": 0.8368,
-"margin": 13.55,
-"total": 231.08,
+"p_home": 0.8369,
+"margin": 13.82,
+"total": 230.65,
 "matchup": "SAC @ MIA",
 "home": "MIA",
 "away": "SAC",
 "day": "2026-12-20",
-"home_spread": -13.5,
-"p_cover": 0.5017,
+"home_spread": -14.5,
+"p_cover": 0.4793,
 "line_total": 232.5,
-"p_over": 0.4695
+"p_over": 0.4602
 },
 "401910154": {
 "p_home": 0.5057,
 "margin": -0.56,
-"total": 223.03,
+"total": 223.73,
 "matchup": "OKC @ ATL",
 "home": "ATL",
 "away": "OKC",
 "day": "2026-12-20",
 "home_spread": 1.5,
 "p_cover": 0.5287,
-"line_total": 228.5,
-"p_over": 0.3837
+"line_total": 229.5,
+"p_over": 0.3775
 },
 "401910155": {
-"p_home": 0.2474,
-"margin": -9.45,
+"p_home": 0.2477,
+"margin": -9.44,
 "total": 225.12,
 "matchup": "SA @ NO",
 "home": "NO",
 "away": "SA",
 "day": "2026-12-20",
 "home_spread": 10.5,
-"p_cover": 0.5323,
+"p_cover": 0.5324,
 "line_total": 225.5,
 "p_over": 0.4918
 },
 "401910156": {
-"p_home": 0.7484,
+"p_home": 0.7492,
 "margin": 9.37,
 "total": 213.54,
 "matchup": "DET @ BOS",
@@ -3963,10 +3963,10 @@
 "home_spread": -9.5,
 "p_cover": 0.4961,
 "line_total": 214.5,
-"p_over": 0.4793
+"p_over": 0.4794
 },
 "401910157": {
-"p_home": 0.3844,
+"p_home": 0.379,
 "margin": -4.6,
 "total": 231.08,
 "matchup": "GS @ MIL",
@@ -3979,17 +3979,17 @@
 "p_over": 0.4695
 },
 "401910158": {
-"p_home": 0.3901,
-"margin": -4.23,
-"total": 223.24,
+"p_home": 0.4031,
+"margin": -3.53,
+"total": 223.94,
 "matchup": "IND @ LAC",
 "home": "LAC",
 "away": "IND",
 "day": "2026-12-20",
-"home_spread": 5.5,
-"p_cover": 0.5388,
-"line_total": 224.5,
-"p_over": 0.4729
+"home_spread": 4.5,
+"p_cover": 0.5296,
+"line_total": 225.5,
+"p_over": 0.4665
 }
 },
 "singles": {
@@ -4860,16 +4860,6 @@
 ],
 "2026-12-20": [
 {
-"game_id": "401910154",
-"matchup": "OKC @ ATL",
-"market": "total",
-"side": "under",
-"line": 228.5,
-"p": 0.6163,
-"dk": 1.9523809523809523,
-"label": "Under 228.5"
-},
-{
 "game_id": "401910150",
 "matchup": "HOU @ TOR",
 "market": "spread",
@@ -4878,6 +4868,16 @@
 "p": 0.5528,
 "dk": 1.8771929824561404,
 "label": "HOU -8.5"
+},
+{
+"game_id": "401910154",
+"matchup": "OKC @ ATL",
+"market": "total",
+"side": "under",
+"line": 229.5,
+"p": 0.6225,
+"dk": 1.900900900900901,
+"label": "Under 229.5"
 }
 ]
 },
@@ -5092,32 +5092,6 @@
 "label": "Under 228.5"
 },
 {
-"game_id": "401910153",
-"matchup": "SAC @ MIA",
-"market": "ml",
-"side": "MIA",
-"line": null,
-"p": 0.8368,
-"dk": 1.1428571428571428,
-"label": "Sieg MIA"
-}
-],
-"p": 0.5157,
-"dk": 2.231
-},
-{
-"legs": [
-{
-"game_id": "401910154",
-"matchup": "OKC @ ATL",
-"market": "total",
-"side": "under",
-"line": 228.5,
-"p": 0.6163,
-"dk": 1.9523809523809523,
-"label": "Under 228.5"
-},
-{
 "game_id": "401910150",
 "matchup": "HOU @ TOR",
 "market": "ml",
@@ -5140,6 +5114,68 @@
 ],
 "p": 0.3947,
 "dk": 2.918
+},
+{
+"legs": [
+{
+"game_id": "401910154",
+"matchup": "OKC @ ATL",
+"market": "total",
+"side": "under",
+"line": 229.5,
+"p": 0.6225,
+"dk": 1.900900900900901,
+"label": "Under 229.5"
+},
+{
+"game_id": "401910153",
+"matchup": "SAC @ MIA",
+"market": "ml",
+"side": "MIA",
+"line": null,
+"p": 0.8369,
+"dk": 1.1265822784810127,
+"label": "Sieg MIA"
+}
+],
+"p": 0.5209,
+"dk": 2.142
+},
+{
+"legs": [
+{
+"game_id": "401910154",
+"matchup": "OKC @ ATL",
+"market": "total",
+"side": "under",
+"line": 229.5,
+"p": 0.6225,
+"dk": 1.900900900900901,
+"label": "Under 229.5"
+},
+{
+"game_id": "401910153",
+"matchup": "SAC @ MIA",
+"market": "ml",
+"side": "MIA",
+"line": null,
+"p": 0.8369,
+"dk": 1.1265822784810127,
+"label": "Sieg MIA"
+},
+{
+"game_id": "401910155",
+"matchup": "SA @ NO",
+"market": "ml",
+"side": "SA",
+"line": null,
+"p": 0.7523,
+"dk": 1.2298850574712643,
+"label": "Sieg SA"
+}
+],
+"p": 0.3919,
+"dk": 2.634
 }
 ]
 }

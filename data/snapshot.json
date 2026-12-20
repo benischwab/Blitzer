@@ -1,24 +1,4 @@
 {
-"401910147": {
-"matchup": "CHI @ DAL",
-"home": "DAL",
-"away": "CHI",
-"out": [
-"Caleb Wilson",
-"Dereck Lively II",
-"Jalen Smith",
-"Jett Howard",
-"Kyrie Irving",
-"Noa Essengue",
-"P.J. Washington",
-"Sergio de Larrea",
-"Tarik Biberovic"
-],
-"dtd": [],
-"spread": -5.5,
-"total": 227.5,
-"p_home": 0.6431
-},
 "401910148": {
 "matchup": "LAL @ DEN",
 "home": "DEN",
@@ -31,12 +11,12 @@
 "Trevon Brazile"
 ],
 "dtd": [],
-"spread": -7.5,
-"total": 232.5,
-"p_home": 0.6757
+"spread": -6.5,
+"total": 233.5,
+"p_home": 0.6675
 },
 "_tips": [
-"Under 232.5 (LAL @ DEN)"
+"Under 233.5 (LAL @ DEN)"
 ],
 "_game_day": "2026-12-19"
 }

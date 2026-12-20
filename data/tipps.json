@@ -3849,17 +3849,17 @@
 "p_over": 0.4575
 },
 "401910148": {
-"p_home": 0.6757,
-"margin": 6.65,
-"total": 229.76,
+"p_home": 0.6675,
+"margin": 5.95,
+"total": 230.46,
 "matchup": "LAL @ DEN",
 "home": "DEN",
 "away": "LAL",
 "day": "2026-12-19",
-"home_spread": -7.5,
-"p_cover": 0.4739,
-"line_total": 232.5,
-"p_over": 0.4412
+"home_spread": -6.5,
+"p_cover": 0.4831,
+"line_total": 233.5,
+"p_over": 0.4348
 }
 },
 "singles": {
@@ -4722,10 +4722,10 @@
 "matchup": "LAL @ DEN",
 "market": "total",
 "side": "under",
-"line": 232.5,
-"p": 0.5588,
+"line": 233.5,
+"p": 0.5652,
 "dk": 1.8928571428571428,
-"label": "Under 232.5"
+"label": "Under 233.5"
 }
 ]
 },

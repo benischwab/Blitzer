@@ -1,14 +1,10 @@
 # NBA-Tipps für die Nacht 19.12.–20.12.2026
 
-Stand: So 20.12. 01:52 Uhr · 2 Spiele · Datenbasis: 411 Saisonspiele · Heimvorteil 1.7 Pkt · Liga-Schnitt 112.6 Pkt/Team
+Stand: So 20.12. 03:04 Uhr · 1 Spiele · Datenbasis: 411 Saisonspiele · Heimvorteil 1.7 Pkt · Liga-Schnitt 112.6 Pkt/Team
 
 ## Änderungen seit dem letzten Bericht
-- CHI @ DAL: Jalen Smith fällt NEU aus
-- CHI @ DAL: Noa Essengue fällt NEU aus
-- LAL @ DEN: Adou Thiero fällt NEU aus
-- LAL @ DEN: Matisse Thybulle fällt NEU aus
-- Neue Tipps: Under 232.5 (LAL @ DEN)
-- Gestrichen: Under 216.5 (ORL @ ATL)
+- Neue Tipps: Under 233.5 (LAL @ DEN)
+- Gestrichen: Under 232.5 (LAL @ DEN)
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -18,14 +14,11 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 
 | Tipp | Spiel | Chance | DK-Quote | EV (DK) | Mindestquote |
 |---|---|---|---|---|---|
-| Under 232.5 | LAL @ DEN | 56% | 1.89 | +5.8% | **1.84** |
-| Sieg DAL | CHI @ DAL | 64% | 1.49 | -4.3% | **1.60** | _(nur mit besserer Quote)_
-| Sieg DEN | LAL @ DEN | 68% | 1.38 | -6.8% | **1.52** | _(nur mit besserer Quote)_
+| Under 233.5 | LAL @ DEN | 57% | 1.89 | +7.0% | **1.82** |
+| Sieg DEN | LAL @ DEN | 67% | 1.40 | -6.4% | **1.54** | _(nur mit besserer Quote)_
 
 **Sichere 2er-Kombi**
-- Sieg DEN (LAL @ DEN) — 68%, DK 1.38
-- Sieg DAL (CHI @ DAL) — 64%, DK 1.49
-- **Trefferchance 43%** · DK-Quote 2.05 (-10.9%) · **lohnt ab Sporttip-Gesamtquote 2.37** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
+- Keine passende Kombi heute.
 
 **3er-Kombi (höhere Quote)**
 - Keine passende Kombi heute.
@@ -33,17 +26,16 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 **Sichere Spieler-Linien** (konstanteste Spieler, Chance ≈ 75 %)
 - Walker Kessler (LAL, LAL @ DEN): über 20.5 P+R+A — 79% · lohnt ab Quote **1.30**
 - Nikola Jokic (DEN, LAL @ DEN): über 35.5 P+R+A — 75% · lohnt ab Quote **1.36**
-- Cooper Flagg (DAL, CHI @ DAL): über 35.5 P+R+A — 75% · lohnt ab Quote **1.37**
 - Austin Reaves (LAL, LAL @ DEN): über 29.5 P+R+A — 77% · lohnt ab Quote **1.34**
 - Jamal Murray (DEN, LAL @ DEN): über 25.5 P+R+A — 78% · lohnt ab Quote **1.32**
+- Christian Braun (DEN, LAL @ DEN): über 13.5 P+R+A — 77% · lohnt ab Quote **1.34**
 
 _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. Lieber 2er als 4er+, und nur, wenn die Sporttip-Gesamtquote über der Mindestquote liegt._
 
 ## Auffälligkeiten (eigenes Modell ≠ Buchmacher)
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
-- LAL @ DEN: Under 232.5 — Modell-Total 223.4 (67%)
-- CHI @ DAL: Under 227.5 — Modell-Total 220.9 (62%)
-- LAL @ DEN: Sieg LAL — Modell 37% vs. Markt 30%
+- LAL @ DEN: Under 233.5 — Modell-Total 223.4 (69%)
+- LAL @ DEN: Sieg LAL — Modell 37% vs. Markt 31%
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 194/301 richtig (64%), Brier 0.219
@@ -77,33 +69,12 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 
 ## Spiele
 
-### CHI @ DAL — So 02:00 Uhr
-**Sieg:** DAL 64% (faire Quote 1.55) · CHI 36% (2.80) — Markt DAL 65%
-**Prognose:** DAL 115.5 – CHI 110.1 (Diff. DAL +5.4, Total 225.5)
-**Handicap** DAL -5.5: DAL deckt 50% · CHI +5.5 deckt 50%
-**Over/Under 227.5:** Over 46% (2.19) · Under 54% (1.84)
-**Total-Faustregel:** Over lohnt bis 221.5 · Under lohnt ab 229.5 (≥57%)
-**Form (letzte 5):** DAL NSSSN (+9.0) · CHI SSNSS (+9.4)
-_DAL out: Sergio de Larrea*, Tarik Biberovic*, Jett Howard, Kyrie Irving, P.J. Washington, Dereck Lively II · CHI spielt Back-to-Back · CHI out: Noa Essengue*, Jalen Smith*, Caleb Wilson_ (* = Meldung der letzten 24 h)
-> 📰 Chicago takes on Dallas, seeks 5th straight road win
-> 📰 Giddey's triple-double leads Bulls past Spurs
-
-| Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
-|---|---|---|---|---|---|---|
-| Cooper Flagg (DAL) | 36 | 27.5 (24.5 / 28.5) | 7.3 | 8.8 | 1.5 | 43.6 |
-| Daniel Gafford (DAL) | 26 | 12.6 (8.5 / 12.5) | 6.9 | 1.9 | 0.5 | 21.4 |
-| Naji Marshall (DAL) | 22 | 10.6 (7.5 / 10.5) | 2.3 | 2.2 | 1.0 | 15.1 |
-| Zaccharie Risacher (DAL) | 23 | 9.9 (7.5 / 10.5) | 3.8 | 1.0 | 1.1 | 14.6 |
-| Matas Buzelis (CHI) | 29 | 15.9 (13.5 / 16.5) | 4.5 | 2.1 | 2.3 | 22.5 |
-| Josh Giddey (CHI) | 29 | 11.2 (8.5 / 11.5) | 7.3 | 8.8 | 1.2 | 27.2 |
-| Isaac Okoro (CHI) | 27 | 9.5 (6.5 / 9.5) | 3.1 | 2.2 | 1.3 | 14.8 |
-
 ### LAL @ DEN — So 03:00 Uhr
-**Sieg:** DEN 68% (faire Quote 1.48) · LAL 32% (3.08) — Markt DEN 70%
-**Prognose:** DEN 118.2 – LAL 111.6 (Diff. DEN +6.6, Total 229.8)
-**Handicap** DEN -7.5: DEN deckt 47% · LAL +7.5 deckt 53%
-**Over/Under 232.5:** Over 44% (2.27) · Under 56% (1.79)
-**Total-Faustregel:** Over lohnt bis 225.5 · Under lohnt ab 233.5 (≥57%)
+**Sieg:** DEN 67% (faire Quote 1.50) · LAL 33% (3.01) — Markt DEN 69%
+**Prognose:** DEN 118.2 – LAL 112.3 (Diff. DEN +5.9, Total 230.5)
+**Handicap** DEN -6.5: DEN deckt 48% · LAL +6.5 deckt 52%
+**Over/Under 233.5:** Over 43% (2.30) · Under 57% (1.77)
+**Total-Faustregel:** Over lohnt bis 226.5 · Under lohnt ab 234.5 (≥57%)
 **Form (letzte 5):** DEN SNSSN (+0.8) · LAL SNSSS (+5.8)
 _DEN out: Trevon Brazile · LAL spielt Back-to-Back · LAL out: Matisse Thybulle*, Adou Thiero*, Bronny James*, Luka Doncic*_ (* = Meldung der letzten 24 h)
 > 📰 Nuggets' newcomers to make team debut vs. Lakers; Doncic ruled out

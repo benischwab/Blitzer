@@ -1,40 +1,4 @@
 {
-"401910156": {
-"matchup": "DET @ BOS",
-"home": "BOS",
-"away": "DET",
-"out": [
-"Cade Cunningham",
-"Jalen Duren",
-"Neemias Queta",
-"Taurean Prince"
-],
-"dtd": [],
-"spread": null,
-"total": null,
-"p_home": 0.6424
-},
-"401910157": {
-"matchup": "GS @ MIL",
-"home": "MIL",
-"away": "GS",
-"out": [
-"Caris LeVert",
-"De'Anthony Melton",
-"Draymond Green",
-"Jaime Jaquez Jr.",
-"Jimmy Butler III",
-"Kristaps Porzingis",
-"Moses Moody",
-"Myles Turner",
-"Nate Ament",
-"Tyler Herro"
-],
-"dtd": [],
-"spread": null,
-"total": null,
-"p_home": 0.2841
-},
 "401910158": {
 "matchup": "IND @ LAC",
 "home": "LAC",
@@ -43,20 +7,17 @@
 "Aaron Gordon",
 "Ben Sheppard",
 "Bradley Beal",
-"Johnny Furphy",
 "Jordan Miller",
 "Quenton Jackson",
 "Tyrese Haliburton",
 "Yanic Konan Niederhauser"
 ],
 "dtd": [
-"Braden Smith",
-"Brandon Ingram",
-"Isaiah Jackson"
+"Braden Smith"
 ],
 "spread": 4.5,
-"total": 224.5,
-"p_home": 0.4031
+"total": 225.5,
+"p_home": 0.399
 },
 "_tips": [],
 "_game_day": "2026-12-20"

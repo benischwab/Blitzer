@@ -3971,17 +3971,17 @@
 "day": "2026-12-20"
 },
 "401910158": {
-"p_home": 0.4031,
+"p_home": 0.399,
 "margin": -3.53,
-"total": 223.24,
+"total": 223.94,
 "matchup": "IND @ LAC",
 "home": "LAC",
 "away": "IND",
 "day": "2026-12-20",
 "home_spread": 4.5,
 "p_cover": 0.5296,
-"line_total": 224.5,
-"p_over": 0.4729
+"line_total": 225.5,
+"p_over": 0.4665
 }
 },
 "singles": {

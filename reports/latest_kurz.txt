@@ -1,17 +1,15 @@
 ÄNDERUNGEN:
-• SAC @ MIA: Andrew Wiggins fällt NEU aus
-• Neue Tipps: Under 229.5 (OKC @ ATL)
-• Gestrichen: Under 228.5 (OKC @ ATL); HOU -8.5 (HOU @ TOR)
+• DET @ BOS: Neemias Queta fällt NEU aus
+• DET @ BOS: Javonte Green wieder dabei / nicht mehr out
+• DET @ BOS: Paul Reed wieder dabei / nicht mehr out
+• DET @ BOS: Sieg BOS 75% → 64%
+• GS @ MIL: De'Anthony Melton fällt NEU aus
+• GS @ MIL: Tyler Herro fällt NEU aus
+• GS @ MIL: Sieg MIL 38% → 28%
+• Gestrichen: Under 229.5 (OKC @ ATL)
 
-TIPPS (ab Mindestquote):
-• Under 229.5 (OKC @ ATL) 62% – ab 1.65
-• 2er-Kombi: Under 229.5 + Sieg MIA – 52%, ab 1.98
-• 3er-Kombi: Under 229.5 + Sieg MIA + Sieg SA – 39%, ab 2.63
+• 2er-Kombi: Sieg GS + Sieg BOS – 46%, ab 2.24
 
-00:00 UTAH@CLE: CLE 70% · U236.5 53%
-00:00 SAC@MIA: MIA 84% · U232.5 54%
-01:00 OKC@ATL: ATL 51% · U229.5 62%
-01:00 SA@NO: SA 75% · U225.5 51%
-02:00 DET@BOS: BOS 75% · U214.5 52%
-02:00 GS@MIL: GS 62% · U232.5 53%
-04:00 IND@LAC: IND 60% · U225.5 53%
+02:00 DET@BOS: BOS 64%
+02:00 GS@MIL: GS 72%
+04:00 IND@LAC: IND 60% · U224.5 53%

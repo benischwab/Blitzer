@@ -3953,43 +3953,35 @@
 "p_over": 0.4918
 },
 "401910156": {
-"p_home": 0.7492,
-"margin": 9.37,
-"total": 213.54,
+"p_home": 0.6424,
+"margin": 5.29,
+"total": 210.79,
 "matchup": "DET @ BOS",
 "home": "BOS",
 "away": "DET",
-"day": "2026-12-20",
-"home_spread": -9.5,
-"p_cover": 0.4961,
-"line_total": 214.5,
-"p_over": 0.4794
+"day": "2026-12-20"
 },
 "401910157": {
-"p_home": 0.379,
-"margin": -4.6,
-"total": 231.08,
+"p_home": 0.2841,
+"margin": -8.28,
+"total": 222.6,
 "matchup": "GS @ MIL",
 "home": "MIL",
 "away": "GS",
-"day": "2026-12-20",
-"home_spread": 3.5,
-"p_cover": 0.4664,
-"line_total": 232.5,
-"p_over": 0.4695
+"day": "2026-12-20"
 },
 "401910158": {
 "p_home": 0.4031,
 "margin": -3.53,
-"total": 223.94,
+"total": 223.24,
 "matchup": "IND @ LAC",
 "home": "LAC",
 "away": "IND",
 "day": "2026-12-20",
 "home_spread": 4.5,
 "p_cover": 0.5296,
-"line_total": 225.5,
-"p_over": 0.4665
+"line_total": 224.5,
+"p_over": 0.4729
 }
 },
 "singles": {

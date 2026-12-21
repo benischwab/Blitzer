@@ -1,78 +1,4 @@
 {
-"401910152": {
-"matchup": "UTAH @ CLE",
-"home": "CLE",
-"away": "UTAH",
-"out": [
-"Darryn Peterson",
-"Josh Green",
-"Nae'Qwan Tomlin"
-],
-"dtd": [],
-"spread": -8.5,
-"total": 236.5,
-"p_home": 0.7039
-},
-"401910153": {
-"matchup": "SAC @ MIA",
-"home": "MIA",
-"away": "SAC",
-"out": [
-"Andrew Wiggins",
-"Ben Simmons",
-"Keegan Murray"
-],
-"dtd": [],
-"spread": -14.5,
-"total": 232.5,
-"p_home": 0.8369
-},
-"401910154": {
-"matchup": "OKC @ ATL",
-"home": "ATL",
-"away": "OKC",
-"out": [
-"Aaron Wiggins",
-"Ajay Mitchell",
-"Alex Caruso",
-"Asa Newell",
-"CJ McCollum",
-"Cason Wallace",
-"Chet Holmgren",
-"Henri Veesaar",
-"Jalen Johnson",
-"Jalen Williams",
-"Mouhamed Gueye",
-"Thomas Sorber"
-],
-"dtd": [
-"Jaylin Williams"
-],
-"spread": 1.5,
-"total": 229.5,
-"p_home": 0.5057
-},
-"401910155": {
-"matchup": "SA @ NO",
-"home": "NO",
-"away": "SA",
-"out": [
-"Bennedict Mathurin",
-"De'Aaron Fox",
-"Jayden Quaintance",
-"Karlo Matkovic",
-"Keldon Johnson",
-"Tobias Harris"
-],
-"dtd": [
-"AJ Johnson",
-"Bryce McGowens",
-"Trendon Watford"
-],
-"spread": 10.5,
-"total": 225.5,
-"p_home": 0.2477
-},
 "401910156": {
 "matchup": "DET @ BOS",
 "home": "BOS",
@@ -80,16 +6,13 @@
 "out": [
 "Cade Cunningham",
 "Jalen Duren",
-"Javonte Green",
-"Paul Reed",
+"Neemias Queta",
 "Taurean Prince"
 ],
-"dtd": [
-"Neemias Queta"
-],
-"spread": -9.5,
-"total": 214.5,
-"p_home": 0.7492
+"dtd": [],
+"spread": null,
+"total": null,
+"p_home": 0.6424
 },
 "401910157": {
 "matchup": "GS @ MIL",
@@ -97,22 +20,20 @@
 "away": "GS",
 "out": [
 "Caris LeVert",
+"De'Anthony Melton",
 "Draymond Green",
 "Jaime Jaquez Jr.",
 "Jimmy Butler III",
 "Kristaps Porzingis",
 "Moses Moody",
 "Myles Turner",
-"Nate Ament"
+"Nate Ament",
+"Tyler Herro"
 ],
-"dtd": [
-"De'Anthony Melton",
-"Gui Santos",
-"Stephen Curry"
-],
-"spread": 3.5,
-"total": 232.5,
-"p_home": 0.379
+"dtd": [],
+"spread": null,
+"total": null,
+"p_home": 0.2841
 },
 "401910158": {
 "matchup": "IND @ LAC",
@@ -134,11 +55,9 @@
 "Isaiah Jackson"
 ],
 "spread": 4.5,
-"total": 225.5,
+"total": 224.5,
 "p_home": 0.4031
 },
-"_tips": [
-"Under 229.5 (OKC @ ATL)"
-],
+"_tips": [],
 "_game_day": "2026-12-20"
 }

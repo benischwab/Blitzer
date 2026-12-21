@@ -3982,6 +3982,136 @@
 "p_cover": 0.5296,
 "line_total": 225.5,
 "p_over": 0.4665
+},
+"401910159": {
+"p_home": 0.5084,
+"margin": 0.04,
+"total": 213.09,
+"matchup": "PHI @ CHA",
+"home": "CHA",
+"away": "PHI",
+"day": "2026-12-21",
+"home_spread": 1.5,
+"p_cover": 0.5472,
+"line_total": 213.5,
+"p_over": 0.4911
+},
+"401910160": {
+"p_home": 0.5559,
+"margin": 2.47,
+"total": 217.69,
+"matchup": "NY @ CLE",
+"home": "CLE",
+"away": "NY",
+"day": "2026-12-21",
+"home_spread": -1.5,
+"p_cover": 0.5296,
+"line_total": 219.5,
+"p_over": 0.4609
+},
+"401910161": {
+"p_home": 0.7773,
+"margin": 10.34,
+"total": 213.88,
+"matchup": "SAC @ ORL",
+"home": "ORL",
+"away": "SAC",
+"day": "2026-12-21",
+"home_spread": -11.5,
+"p_cover": 0.4645,
+"line_total": 216.5,
+"p_over": 0.4437
+},
+"401910162": {
+"p_home": 0.2321,
+"margin": -10.6,
+"total": 219.47,
+"matchup": "POR @ BKN",
+"home": "BKN",
+"away": "POR",
+"day": "2026-12-21",
+"home_spread": 9.5,
+"p_cover": 0.4664,
+"line_total": 221.5,
+"p_over": 0.4563
+},
+"401910163": {
+"p_home": 0.6972,
+"margin": 7.17,
+"total": 234.69,
+"matchup": "CHI @ MIA",
+"home": "MIA",
+"away": "CHI",
+"day": "2026-12-21",
+"home_spread": -7.5,
+"p_cover": 0.4898,
+"line_total": 235.5,
+"p_over": 0.4825
+},
+"401910164": {
+"p_home": 0.7223,
+"margin": 7.95,
+"total": 217.8,
+"matchup": "PHX @ MIN",
+"home": "MIN",
+"away": "PHX",
+"day": "2026-12-21",
+"home_spread": -8.5,
+"p_cover": 0.4831,
+"line_total": 220.5,
+"p_over": 0.4419
+},
+"401910165": {
+"p_home": 0.3691,
+"margin": -4.8,
+"total": 227.22,
+"matchup": "MEM @ NO",
+"home": "NO",
+"away": "MEM",
+"day": "2026-12-21",
+"home_spread": 4.5,
+"p_cover": 0.4909,
+"line_total": 228.5,
+"p_over": 0.4725
+},
+"401910166": {
+"p_home": 0.7891,
+"margin": 10.98,
+"total": 217.56,
+"matchup": "MIL @ SA",
+"home": "SA",
+"away": "MIL",
+"day": "2026-12-21",
+"home_spread": -11.5,
+"p_cover": 0.4842,
+"line_total": 223.5,
+"p_over": 0.3741
+},
+"401910167": {
+"p_home": 0.7568,
+"margin": 9.24,
+"total": 229.79,
+"matchup": "IND @ LAL",
+"home": "LAL",
+"away": "IND",
+"day": "2026-12-21",
+"home_spread": -9.5,
+"p_cover": 0.4921,
+"line_total": 231.5,
+"p_over": 0.4632
+},
+"401910168": {
+"p_home": 0.2447,
+"margin": -9.92,
+"total": 228.15,
+"matchup": "DEN @ LAC",
+"home": "LAC",
+"away": "DEN",
+"day": "2026-12-21",
+"home_spread": 11.5,
+"p_cover": 0.5483,
+"line_total": 230.5,
+"p_over": 0.4495
 }
 },
 "singles": {
@@ -4871,6 +5001,48 @@
 "dk": 1.900900900900901,
 "label": "Under 229.5"
 }
+],
+"2026-12-21": [
+{
+"game_id": "401910166",
+"matchup": "MIL @ SA",
+"market": "total",
+"side": "under",
+"line": 223.5,
+"p": 0.6259,
+"dk": 1.8849557522123894,
+"label": "Under 223.5"
+},
+{
+"game_id": "401910164",
+"matchup": "PHX @ MIN",
+"market": "total",
+"side": "under",
+"line": 220.5,
+"p": 0.5581,
+"dk": 1.9090909090909092,
+"label": "Under 220.5"
+},
+{
+"game_id": "401910161",
+"matchup": "SAC @ ORL",
+"market": "total",
+"side": "under",
+"line": 216.5,
+"p": 0.5563,
+"dk": 1.9345794392523366,
+"label": "Under 216.5"
+},
+{
+"game_id": "401910168",
+"matchup": "DEN @ LAC",
+"market": "total",
+"side": "under",
+"line": 230.5,
+"p": 0.5505,
+"dk": 1.9345794392523366,
+"label": "Under 230.5"
+}
 ]
 },
 "combos": {
@@ -5168,6 +5340,70 @@
 ],
 "p": 0.3919,
 "dk": 2.634
+}
+],
+"2026-12-21": [
+{
+"legs": [
+{
+"game_id": "401910166",
+"matchup": "MIL @ SA",
+"market": "total",
+"side": "under",
+"line": 223.5,
+"p": 0.6259,
+"dk": 1.8849557522123894,
+"label": "Under 223.5"
+},
+{
+"game_id": "401910161",
+"matchup": "SAC @ ORL",
+"market": "ml",
+"side": "ORL",
+"line": null,
+"p": 0.7773,
+"dk": 1.186219739292365,
+"label": "Sieg ORL"
+}
+],
+"p": 0.4866,
+"dk": 2.236
+},
+{
+"legs": [
+{
+"game_id": "401910166",
+"matchup": "MIL @ SA",
+"market": "total",
+"side": "under",
+"line": 223.5,
+"p": 0.6259,
+"dk": 1.8849557522123894,
+"label": "Under 223.5"
+},
+{
+"game_id": "401910162",
+"matchup": "POR @ BKN",
+"market": "ml",
+"side": "POR",
+"line": null,
+"p": 0.7679,
+"dk": 1.2873563218390804,
+"label": "Sieg POR"
+},
+{
+"game_id": "401910161",
+"matchup": "SAC @ ORL",
+"market": "ml",
+"side": "ORL",
+"line": null,
+"p": 0.7773,
+"dk": 1.186219739292365,
+"label": "Sieg ORL"
+}
+],
+"p": 0.3736,
+"dk": 2.878
 }
 ]
 }

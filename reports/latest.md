@@ -1,6 +1,12 @@
 # NBA-Tipps für die Nacht 22.12.–23.12.2026
 
-Stand: Di 22.12. 21:56 Uhr · 3 Spiele · Datenbasis: 435 Saisonspiele · Heimvorteil 1.6 Pkt · Liga-Schnitt 112.3 Pkt/Team
+Stand: Mi 23.12. 00:54 Uhr · 3 Spiele · Datenbasis: 435 Saisonspiele · Heimvorteil 1.6 Pkt · Liga-Schnitt 112.3 Pkt/Team
+
+## Änderungen seit dem letzten Bericht
+- TOR @ WSH: Jakob Poeltl fällt NEU aus
+- TOR @ WSH: Handicap WSH -1.5 → +1.5
+- DET @ OKC: Jaylin Williams fällt NEU aus
+- Neue Tipps: WSH +1.5 (TOR @ WSH)
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -10,8 +16,9 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 
 | Tipp | Spiel | Chance | DK-Quote | EV (DK) | Mindestquote |
 |---|---|---|---|---|---|
-| DET +1.5 | DET @ OKC | 56% | 1.88 | +5.1% | **1.85** |
-| Sieg DAL | DAL @ GS | 57% | 1.77 | +0.1% | **1.82** | _(nur mit besserer Quote)_
+| WSH +1.5 | TOR @ WSH | 56% | 1.90 | +6.5% | **1.84** |
+| DET +1.5 | DET @ OKC | 56% | 1.88 | +5.4% | **1.84** |
+| Sieg DAL | DAL @ GS | 59% | 1.65 | -1.9% | **1.74** | _(nur mit besserer Quote)_
 
 **Sichere 2er-Kombi**
 - Keine passende Kombi heute.
@@ -30,12 +37,12 @@ _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. L
 
 ## Auffälligkeiten (eigenes Modell ≠ Buchmacher)
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
+- TOR @ WSH: Handicap WSH +1.5 — Modell 67%
 - DET @ OKC: Handicap DET +1.5 — Modell 67%
-- DET @ OKC: Sieg DET — Modell 63% vs. Markt 48%
+- TOR @ WSH: Sieg WSH — Modell 64% vs. Markt 47%
+- DET @ OKC: Sieg DET — Modell 63% vs. Markt 49%
 - DAL @ GS: Under 221.5 — Modell-Total 215.0 (62%)
-- DAL @ GS: Sieg DAL — Modell 62% vs. Markt 54%
-- DET @ OKC: Under 218.5 — Modell-Total 214.4 (58%)
-- TOR @ WSH: Sieg WSH — Modell 57% vs. Markt 52%
+- TOR @ WSH: Under 221.5 — Modell-Total 217.3 (58%)
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 212/325 richtig (65%), Brier 0.218
@@ -71,13 +78,13 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 ## Spiele
 
 ### TOR @ WSH — Mi 01:00 Uhr
-**Sieg:** WSH 53% (faire Quote 1.88) · TOR 47% (2.14) — Markt WSH 52%
-**Prognose:** WSH 111.4 – TOR 109.6 (Diff. WSH +1.8, Total 221.0)
-**Handicap** WSH -1.5: WSH deckt 51% · TOR +1.5 deckt 49%
-**Over/Under 221.5:** Over 49% (2.04) · Under 51% (1.96)
-**Total-Faustregel:** Over lohnt bis 217.5 · Under lohnt ab 224.5 (≥57%)
+**Sieg:** WSH 52% (faire Quote 1.91) · TOR 48% (2.10) — Markt WSH 47%
+**Prognose:** WSH 110.4 – TOR 109.9 (Diff. WSH +0.5, Total 220.2)
+**Handicap** WSH +1.5: WSH deckt 56% · TOR -1.5 deckt 44%
+**Over/Under 221.5:** Over 47% (2.12) · Under 53% (1.90)
+**Total-Faustregel:** Over lohnt bis 216.5 · Under lohnt ab 224.5 (≥57%)
 **Form (letzte 5):** WSH NNNSN (-8.4) · TOR NNNSS (-5.0)
-_WSH out: Tristan Vukcevic, Justin Champagnie, Jamir Watkins · WSH fraglich: Tre Johnson* · TOR out: Trayce Jackson-Davis*, Scottie Barnes, Kawhi Leonard · TOR fraglich: Jakob Poeltl*_ (* = Meldung der letzten 24 h)
+_WSH out: Tristan Vukcevic, Justin Champagnie, Jamir Watkins · TOR out: Jakob Poeltl*, Trayce Jackson-Davis, Scottie Barnes, Kawhi Leonard_ (* = Meldung der letzten 24 h)
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
@@ -87,18 +94,18 @@ _WSH out: Tristan Vukcevic, Justin Champagnie, Jamir Watkins · WSH fraglich: Tr
 | Kyshawn George (WSH) | 34 | 16.2 (13.5 / 16.5) | 5.1 | 3.9 | 2.4 | 25.2 |
 | RJ Barrett (TOR) | 34 | 19.6 (17.5 / 20.5) | 6.1 | 4.3 | 1.4 | 30.0 |
 | Immanuel Quickley (TOR) | 33 | 17.5 (14.5 / 18.5) | 3.7 | 7.6 | 2.5 | 28.8 |
-| Jakob Poeltl (TOR) | 27 | 12.3 (9.5 / 12.5) | 7.3 | 1.6 | 0.0 | 21.2 |
 | Collin Murray-Boyles (TOR) | 25 | 12.1 (9.5 / 12.5) | 5.6 | 2.3 | 0.5 | 20.0 |
+| Ja'Kobe Walter (TOR) | 32 | 11.8 (8.5 / 12.5) | 3.9 | 2.1 | 2.1 | 17.9 |
 
 ### DET @ OKC — Mi 02:00 Uhr
-**Sieg:** OKC 47% (faire Quote 2.11) · DET 53% (1.90) — Markt OKC 52%
-**Prognose:** OKC 108.4 – DET 108.8 (Diff. DET +0.4, Total 217.3)
+**Sieg:** OKC 47% (faire Quote 2.14) · DET 53% (1.88) — Markt OKC 51%
+**Prognose:** OKC 108.0 – DET 108.5 (Diff. DET +0.4, Total 216.5)
 **Handicap** OKC -1.5: OKC deckt 44% · DET +1.5 deckt 56%
-**Over/Under 218.5:** Over 47% (2.11) · Under 53% (1.90)
-**Total-Faustregel:** Over lohnt bis 213.5 · Under lohnt ab 221.5 (≥57%)
+**Over/Under 217.5:** Over 48% (2.09) · Under 52% (1.92)
+**Total-Faustregel:** Over lohnt bis 212.5 · Under lohnt ab 220.5 (≥57%)
 **Form (letzte 5):** OKC SSSNS (+6.8) · DET NNNSN (-4.4)
-_OKC out: Alex Caruso*, Ajay Mitchell, Jalen Williams, Thomas Sorber, Cason Wallace, Chet Holmgren · OKC fraglich: Jaylin Williams* · DET out: Jalen Duren*, Cade Cunningham, Taurean Prince · DET fraglich: John Collins*_ (* = Meldung der letzten 24 h)
-> 📰 Diana Taurasi, Derrick Rose among 1st-time HOF candidates
+_OKC out: Jaylin Williams*, Alex Caruso, Ajay Mitchell, Jalen Williams, Thomas Sorber, Cason Wallace, Chet Holmgren · DET out: Jalen Duren, Cade Cunningham, Taurean Prince · DET fraglich: John Collins*_ (* = Meldung der letzten 24 h)
+> 📰 Diana Taurasi, Derrick Rose among 1st-time Hall of Fame candidates
 > 📰 NBA All-Value Team: 15 players wildly outperforming their deals
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
@@ -113,15 +120,15 @@ _OKC out: Alex Caruso*, Ajay Mitchell, Jalen Williams, Thomas Sorber, Cason Wall
 | Isaiah Joe (DET) | 28 | 13.4 (10.5 / 13.5) | 2.6 | 3.3 | 2.7 | 19.4 |
 
 ### DAL @ GS — Mi 04:30 Uhr
-**Sieg:** GS 43% (faire Quote 2.30) · DAL 57% (1.77) — Markt GS 46%
-**Prognose:** GS 108.2 – DAL 111.3 (Diff. DAL +3.1, Total 219.6)
-**Handicap** GS +2.5: GS deckt 48% · DAL -2.5 deckt 52%
+**Sieg:** GS 41% (faire Quote 2.46) · DAL 59% (1.69) — Markt GS 42%
+**Prognose:** GS 107.9 – DAL 111.7 (Diff. DAL +3.8, Total 219.6)
+**Handicap** GS +3.5: GS deckt 49% · DAL -3.5 deckt 51%
 **Over/Under 221.5:** Over 46% (2.18) · Under 54% (1.85)
 **Total-Faustregel:** Over lohnt bis 215.5 · Under lohnt ab 223.5 (≥57%)
 **Form (letzte 5):** GS SNNNS (-1.4) · DAL SSSNS (+14.6)
 _GS out: Al Horford*, Draymond Green*, Stephen Curry*, De'Anthony Melton*, Moses Moody, Jimmy Butler III, Kristaps Porzingis · GS fraglich: Charles Bassey*, Gary Payton II* · DAL out: Tarik Biberovic*, Jett Howard*, Sergio de Larrea*, Kyrie Irving, Dereck Lively II, P.J. Washington · DAL fraglich: Naji Marshall*_ (* = Meldung der letzten 24 h)
+> 📰 Warriors to sit Stephen Curry, Draymond Green, Al Horford vs. Mavericks
 > 📰 NBA All-Value Team: 15 players wildly outperforming their deals
-> 📰 Klay Thompson passes Ray Allen: The sharpshooter's journey to No. 3 all time
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|

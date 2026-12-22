@@ -4110,41 +4110,41 @@
 "p_over": 0.4559
 },
 "401910169": {
-"p_home": 0.5328,
-"margin": 1.8,
-"total": 221.01,
+"p_home": 0.5234,
+"margin": 0.47,
+"total": 220.24,
 "matchup": "TOR @ WSH",
 "home": "WSH",
 "away": "TOR",
 "day": "2026-12-22",
-"home_spread": -1.5,
-"p_cover": 0.5092,
+"home_spread": 1.5,
+"p_cover": 0.5603,
 "line_total": 221.5,
-"p_over": 0.4894
+"p_over": 0.4728
 },
 "401910170": {
-"p_home": 0.475,
-"margin": -0.39,
-"total": 217.26,
+"p_home": 0.4676,
+"margin": -0.44,
+"total": 216.51,
 "matchup": "DET @ OKC",
 "home": "OKC",
 "away": "DET",
 "day": "2026-12-22",
 "home_spread": -1.5,
-"p_cover": 0.4422,
-"line_total": 218.5,
-"p_over": 0.4733
+"p_cover": 0.4408,
+"line_total": 217.5,
+"p_over": 0.4787
 },
 "401910171": {
-"p_home": 0.4344,
-"margin": -3.1,
+"p_home": 0.407,
+"margin": -3.8,
 "total": 219.56,
 "matchup": "DAL @ GS",
 "home": "GS",
 "away": "DAL",
 "day": "2026-12-22",
-"home_spread": 2.5,
-"p_cover": 0.4816,
+"home_spread": 3.5,
+"p_cover": 0.4908,
 "line_total": 221.5,
 "p_over": 0.4582
 }
@@ -5071,12 +5071,22 @@
 ],
 "2026-12-22": [
 {
+"game_id": "401910169",
+"matchup": "TOR @ WSH",
+"market": "spread",
+"side": "WSH",
+"line": 1.5,
+"p": 0.5603,
+"dk": 1.900900900900901,
+"label": "WSH +1.5"
+},
+{
 "game_id": "401910170",
 "matchup": "DET @ OKC",
 "market": "spread",
 "side": "DET",
 "line": 1.5,
-"p": 0.5578,
+"p": 0.5592,
 "dk": 1.8849557522123894,
 "label": "DET +1.5"
 }

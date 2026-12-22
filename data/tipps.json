@@ -4090,28 +4090,28 @@
 "401910167": {
 "p_home": 0.7568,
 "margin": 9.24,
-"total": 229.79,
+"total": 230.49,
 "matchup": "IND @ LAL",
 "home": "LAL",
 "away": "IND",
 "day": "2026-12-21",
 "home_spread": -9.5,
 "p_cover": 0.4921,
-"line_total": 231.5,
-"p_over": 0.4632
+"line_total": 232.5,
+"p_over": 0.4567
 },
 "401910168": {
-"p_home": 0.2447,
-"margin": -9.92,
-"total": 228.15,
+"p_home": 0.2499,
+"margin": -9.22,
+"total": 226.75,
 "matchup": "DEN @ LAC",
 "home": "LAC",
 "away": "DEN",
 "day": "2026-12-21",
-"home_spread": 11.5,
-"p_cover": 0.5483,
-"line_total": 230.5,
-"p_over": 0.4495
+"home_spread": 10.5,
+"p_cover": 0.5392,
+"line_total": 228.5,
+"p_over": 0.4623
 }
 },
 "singles": {
@@ -5032,16 +5032,6 @@
 "p": 0.5563,
 "dk": 1.9345794392523366,
 "label": "Under 216.5"
-},
-{
-"game_id": "401910168",
-"matchup": "DEN @ LAC",
-"market": "total",
-"side": "under",
-"line": 230.5,
-"p": 0.5505,
-"dk": 1.9345794392523366,
-"label": "Under 230.5"
 }
 ]
 },

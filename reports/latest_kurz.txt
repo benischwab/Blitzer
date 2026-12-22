@@ -1,17 +1,7 @@
-TIPPS (ab Mindestquote):
-• Under 223.5 (MIL @ SA) 63% – ab 1.65
-• Under 220.5 (PHX @ MIN) 56% – ab 1.85
-• Under 216.5 (SAC @ ORL) 56% – ab 1.85
-• 2er-Kombi: Under 223.5 + Sieg ORL – 49%, ab 2.12
-• 3er-Kombi: Under 223.5 + Sieg POR + Sieg ORL – 37%, ab 2.76
+ÄNDERUNGEN:
+• DEN @ LAC: Total 230.5 → 228.5
+• Gestrichen: Under 223.5 (MIL @ SA); Under 220.5 (PHX @ MIN); Under 216.5 (SAC @ ORL); Under 230.5 (DEN @ LAC)
 
-01:00 PHI@CHA: CHA 51% · U213.5 51%
-01:00 NY@CLE: CLE 56% · U219.5 54%
-01:00 SAC@ORL: ORL 78% · U216.5 56%
-01:30 POR@BKN: POR 77% · U221.5 54%
-01:30 CHI@MIA: MIA 70% · U235.5 52%
-02:00 PHX@MIN: MIN 72% · U220.5 56%
-02:00 MEM@NO: MEM 63% · U228.5 53%
-02:00 MIL@SA: SA 79% · U223.5 63%
-04:00 IND@LAL: LAL 76% · U231.5 54%
-04:30 DEN@LAC: DEN 76% · U230.5 55%
+
+04:00 IND@LAL: LAL 76% · U232.5 54%
+04:30 DEN@LAC: DEN 75% · U228.5 54%

@@ -1,24 +1,24 @@
-## Rückblick: Nacht 20.12.–21.12.
+## Rückblick: Nacht 21.12.–22.12.
 
 | Spiel | Prognose | Resultat | Sieger | Total (Prog./Ist) | O/U-Linie |
 |---|---|---|---|---|---|
-| WSH @ BKN | BKN 54% · WSH 111–113 BKN | WSH 102–105 BKN | ✅ | 225 / 207 (-18) | Over 223.5 (52%) ❌ |
-| HOU @ TOR | HOU 77% · HOU 116–105 TOR | HOU 106–108 TOR | ❌ | 221 / 214 (-7) | Under 222.5 (53%) ✅ |
-| PHX @ MEM | MEM 65% · PHX 107–113 MEM | PHX 105–96 MEM | ❌ | 221 / 201 (-20) | Over 220.5 (51%) ❌ |
-| UTAH @ CLE | CLE 70% · UTAH 114–121 CLE | UTAH 115–119 CLE | ✅ | 235 / 234 (-1) | Under 236.5 (53%) ✅ |
-| SAC @ MIA | MIA 84% · SAC 108–122 MIA | SAC 107–119 MIA | ✅ | 231 / 226 (-5) | Under 232.5 (54%) ✅ |
-| OKC @ ATL | ATL 51% · OKC 112–112 ATL | OKC 120–110 ATL | ❌ | 224 / 230 (+6) | Under 229.5 (62%) ❌ |
-| SA @ NO | SA 75% · SA 117–108 NO | SA 109–96 NO | ✅ | 225 / 205 (-20) | Under 225.5 (51%) ✅ |
-| DET @ BOS | BOS 64% · DET 103–108 BOS | DET 115–118 BOS | ✅ | 211 / 233 (+22) | – |
-| GS @ MIL | GS 72% · GS 115–107 MIL | GS 116–101 MIL | ✅ | 223 / 217 (-6) | – |
-| IND @ LAC | IND 60% · IND 114–110 LAC | IND 132–124 LAC | ✅ | 224 / 256 (+32) | Under 225.5 (53%) ❌ |
+| PHI @ CHA | CHA 51% · PHI 107–107 CHA | PHI 96–107 CHA | ✅ | 213 / 203 (-10) | Under 213.5 (51%) ✅ |
+| NY @ CLE | CLE 56% · NY 108–110 CLE | NY 100–107 CLE | ✅ | 218 / 207 (-11) | Under 219.5 (54%) ✅ |
+| SAC @ ORL | ORL 78% · SAC 102–112 ORL | SAC 103–136 ORL | ✅ | 214 / 239 (+25) | Under 216.5 (56%) ❌ |
+| POR @ BKN | POR 77% · POR 115–104 BKN | POR 95–112 BKN | ❌ | 219 / 207 (-12) | Under 221.5 (54%) ✅ |
+| CHI @ MIA | MIA 70% · CHI 114–121 MIA | CHI 122–128 MIA | ✅ | 235 / 250 (+15) | Under 235.5 (52%) ❌ |
+| PHX @ MIN | MIN 72% · PHX 105–113 MIN | PHX 119–113 MIN | ❌ | 218 / 232 (+14) | Under 220.5 (56%) ❌ |
+| MEM @ NO | MEM 63% · MEM 116–111 NO | MEM 102–90 NO | ✅ | 227 / 192 (-35) | Under 228.5 (53%) ✅ |
+| MIL @ SA | SA 79% · MIL 103–114 SA | MIL 103–118 SA | ✅ | 218 / 221 (+3) | Under 223.5 (63%) ✅ |
+| IND @ LAL | LAL 76% · IND 107–117 LAL | IND 108–109 LAL | ✅ | 224 / 217 (-7) | – |
+| DEN @ LAC | DEN 75% · DEN 118–109 LAC | DEN 126–88 LAC | ✅ | 227 / 214 (-13) | Under 229.5 (54%) ✅ |
 
-**Sieger richtig:** 7/10 (70%) · **Mittlerer Fehler:** Differenz 6.0 Pkt, Total 13.7 Pkt · **Over/Under:** 4/8
+**Sieger richtig:** 8/10 (80%) · **Mittlerer Fehler:** Differenz 13.0 Pkt, Total 14.7 Pkt · **Over/Under:** 6/9
 
 **Tipps dieser Nacht:**
-- ❌ HOU -8.5 (HOU @ TOR) (Quote 1.88)
-- ❌ Under 229.5 (OKC @ ATL) (Quote 1.90)
-- ❌ Kombi: Under 228.5 (OKC @ ATL) + Sieg HOU (HOU @ TOR) + Sieg MIA (SAC @ MIA) (Quote 2.92)
-- ❌ Kombi: Under 229.5 (OKC @ ATL) + Sieg MIA (SAC @ MIA) (Quote 2.14)
-- ❌ Kombi: Under 229.5 (OKC @ ATL) + Sieg MIA (SAC @ MIA) + Sieg SA (SA @ NO) (Quote 2.63)
-- **Ergebnis:** 0/5 getroffen · -5.00 Fr. bei 1 Fr. pro Tipp (DK-Quoten)
+- ✅ Under 223.5 (MIL @ SA) (Quote 1.88)
+- ❌ Under 220.5 (PHX @ MIN) (Quote 1.91)
+- ❌ Under 216.5 (SAC @ ORL) (Quote 1.93)
+- ✅ Kombi: Under 223.5 (MIL @ SA) + Sieg ORL (SAC @ ORL) (Quote 2.24)
+- ❌ Kombi: Under 223.5 (MIL @ SA) + Sieg POR (POR @ BKN) + Sieg ORL (SAC @ ORL) (Quote 2.88)
+- **Ergebnis:** 2/5 getroffen · -0.88 Fr. bei 1 Fr. pro Tipp (DK-Quoten)

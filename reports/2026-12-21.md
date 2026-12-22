@@ -1,10 +1,9 @@
 # NBA-Tipps für die Nacht 21.12.–22.12.2026
 
-Stand: Di 22.12. 02:41 Uhr · 2 Spiele · Datenbasis: 425 Saisonspiele · Heimvorteil 1.6 Pkt · Liga-Schnitt 112.4 Pkt/Team
+Stand: Di 22.12. 04:18 Uhr · 2 Spiele · Datenbasis: 425 Saisonspiele · Heimvorteil 1.6 Pkt · Liga-Schnitt 112.4 Pkt/Team
 
 ## Änderungen seit dem letzten Bericht
-- DEN @ LAC: Total 230.5 → 228.5
-- Gestrichen: Under 223.5 (MIL @ SA); Under 220.5 (PHX @ MIN); Under 216.5 (SAC @ ORL); Under 230.5 (DEN @ LAC)
+- IND @ LAL: T.J. McConnell fällt NEU aus
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -33,11 +32,9 @@ _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. L
 
 ## Auffälligkeiten (eigenes Modell ≠ Buchmacher)
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
-- IND @ LAL: Under 232.5 — Modell-Total 225.8 (63%)
+- DEN @ LAC: Under 229.5 — Modell-Total 222.7 (63%)
 - DEN @ LAC: Sieg LAC — Modell 33% vs. Markt 21%
 - DEN @ LAC: Handicap LAC +10.5 — Modell 62%
-- DEN @ LAC: Under 228.5 — Modell-Total 222.7 (61%)
-- IND @ LAL: Sieg IND — Modell 28% vs. Markt 23%
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 204/315 richtig (65%), Brier 0.218
@@ -73,13 +70,11 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 ## Spiele
 
 ### IND @ LAL — Di 04:00 Uhr
-**Sieg:** LAL 76% (faire Quote 1.32) · IND 24% (4.11) — Markt LAL 77%
-**Prognose:** LAL 119.9 – IND 110.6 (Diff. LAL +9.2, Total 230.5)
-**Handicap** LAL -9.5: LAL deckt 49% · IND +9.5 deckt 51%
-**Over/Under 232.5:** Over 46% (2.19) · Under 54% (1.84)
-**Total-Faustregel:** Over lohnt bis 226.5 · Under lohnt ab 234.5 (≥57%)
+**Sieg:** LAL 76% (faire Quote 1.32) · IND 24% (4.11)
+**Prognose:** LAL 117.2 – IND 107.1 (Diff. LAL +10.1, Total 224.3)
+**Total-Faustregel:** Over lohnt bis 220.5 · Under lohnt ab 228.5 (≥57%)
 **Form (letzte 5):** LAL NSSSS (+6.6) · IND NSSNS (+7.2)
-_LAL out: Adou Thiero* · LAL fraglich: Matisse Thybulle · IND spielt Back-to-Back · IND out: Braden Smith*, Tyrese Haliburton, Quenton Jackson, Ben Sheppard · IND fraglich: Johnny Furphy*, T.J. McConnell*_ (* = Meldung der letzten 24 h)
+_LAL out: Adou Thiero* · IND spielt Back-to-Back · IND out: T.J. McConnell*, Braden Smith*, Tyrese Haliburton, Quenton Jackson, Ben Sheppard_ (* = Meldung der letzten 24 h)
 > 📰 Lakers might mount legal challenge amid RSN's possible closure
 > 📰 Has 'Grand Theft Auto VI' affected NBA performance leaguewide?
 
@@ -96,10 +91,10 @@ _LAL out: Adou Thiero* · LAL fraglich: Matisse Thybulle · IND spielt Back-to-B
 
 ### DEN @ LAC — Di 04:30 Uhr
 **Sieg:** LAC 25% (faire Quote 4.00) · DEN 75% (1.33) — Markt LAC 21%
-**Prognose:** LAC 108.8 – DEN 118.0 (Diff. DEN +9.2, Total 226.7)
+**Prognose:** LAC 109.1 – DEN 118.3 (Diff. DEN +9.2, Total 227.4)
 **Handicap** LAC +10.5: LAC deckt 54% · DEN -10.5 deckt 46%
-**Over/Under 228.5:** Over 46% (2.16) · Under 54% (1.86)
-**Total-Faustregel:** Over lohnt bis 222.5 · Under lohnt ab 230.5 (≥57%)
+**Over/Under 229.5:** Over 46% (2.19) · Under 54% (1.84)
+**Total-Faustregel:** Over lohnt bis 223.5 · Under lohnt ab 231.5 (≥57%)
 **Form (letzte 5):** LAC NNNNN (-12.2) · DEN NSSNN (-3.4)
 _LAC spielt Back-to-Back · LAC out: Isaiah Jackson*, Darius Garland*, Bradley Beal, Jordan Miller · DEN out: Trevon Brazile_ (* = Meldung der letzten 24 h)
 > 📰 Has 'Grand Theft Auto VI' affected NBA performance leaguewide?

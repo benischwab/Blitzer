@@ -4089,29 +4089,25 @@
 },
 "401910167": {
 "p_home": 0.7568,
-"margin": 9.24,
-"total": 230.49,
+"margin": 10.09,
+"total": 224.35,
 "matchup": "IND @ LAL",
 "home": "LAL",
 "away": "IND",
-"day": "2026-12-21",
-"home_spread": -9.5,
-"p_cover": 0.4921,
-"line_total": 232.5,
-"p_over": 0.4567
+"day": "2026-12-21"
 },
 "401910168": {
 "p_home": 0.2499,
 "margin": -9.22,
-"total": 226.75,
+"total": 227.45,
 "matchup": "DEN @ LAC",
 "home": "LAC",
 "away": "DEN",
 "day": "2026-12-21",
 "home_spread": 10.5,
 "p_cover": 0.5392,
-"line_total": 228.5,
-"p_over": 0.4623
+"line_total": 229.5,
+"p_over": 0.4559
 }
 },
 "singles": {

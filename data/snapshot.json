@@ -8,15 +8,12 @@
 "Ben Sheppard",
 "Braden Smith",
 "Quenton Jackson",
+"T.J. McConnell",
 "Tyrese Haliburton"
 ],
-"dtd": [
-"Johnny Furphy",
-"Matisse Thybulle",
-"T.J. McConnell"
-],
-"spread": -9.5,
-"total": 232.5,
+"dtd": [],
+"spread": null,
+"total": null,
 "p_home": 0.7568
 },
 "401910168": {
@@ -32,7 +29,7 @@
 ],
 "dtd": [],
 "spread": 10.5,
-"total": 228.5,
+"total": 229.5,
 "p_home": 0.2499
 },
 "_tips": [],

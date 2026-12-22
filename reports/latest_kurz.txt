@@ -1,7 +1,6 @@
 ÄNDERUNGEN:
-• DEN @ LAC: Total 230.5 → 228.5
-• Gestrichen: Under 223.5 (MIL @ SA); Under 220.5 (PHX @ MIN); Under 216.5 (SAC @ ORL); Under 230.5 (DEN @ LAC)
+• IND @ LAL: T.J. McConnell fällt NEU aus
 
 
-04:00 IND@LAL: LAL 76% · U232.5 54%
-04:30 DEN@LAC: DEN 75% · U228.5 54%
+04:00 IND@LAL: LAL 76%
+04:30 DEN@LAC: DEN 75% · U229.5 54%

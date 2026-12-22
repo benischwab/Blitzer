@@ -13,12 +13,11 @@
 ],
 "dtd": [
 "Jakob Poeltl",
-"Tre Johnson",
-"Will Riley"
+"Tre Johnson"
 ],
-"spread": null,
-"total": null,
-"p_home": 0.5645
+"spread": -1.5,
+"total": 221.5,
+"p_home": 0.5328
 },
 "401910170": {
 "matchup": "DET @ OKC",
@@ -36,19 +35,22 @@
 "Thomas Sorber"
 ],
 "dtd": [
-"Jaylin Williams"
+"Jaylin Williams",
+"John Collins"
 ],
-"spread": null,
-"total": null,
-"p_home": 0.3772
+"spread": -1.5,
+"total": 218.5,
+"p_home": 0.475
 },
 "401910171": {
 "matchup": "DAL @ GS",
 "home": "GS",
 "away": "DAL",
 "out": [
+"Al Horford",
 "De'Anthony Melton",
 "Dereck Lively II",
+"Draymond Green",
 "Jett Howard",
 "Jimmy Butler III",
 "Kristaps Porzingis",
@@ -56,18 +58,20 @@
 "Moses Moody",
 "P.J. Washington",
 "Sergio de Larrea",
+"Stephen Curry",
 "Tarik Biberovic"
 ],
 "dtd": [
-"Al Horford",
-"Draymond Green",
+"Charles Bassey",
 "Gary Payton II",
 "Naji Marshall"
 ],
-"spread": null,
-"total": null,
-"p_home": 0.5354
+"spread": 2.5,
+"total": 221.5,
+"p_home": 0.4344
 },
-"_tips": [],
+"_tips": [
+"DET +1.5 (DET @ OKC)"
+],
 "_game_day": "2026-12-22"
 }

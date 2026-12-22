@@ -1,37 +1,73 @@
 {
-"401910167": {
-"matchup": "IND @ LAL",
-"home": "LAL",
-"away": "IND",
+"401910169": {
+"matchup": "TOR @ WSH",
+"home": "WSH",
+"away": "TOR",
 "out": [
-"Adou Thiero",
-"Ben Sheppard",
-"Braden Smith",
-"Quenton Jackson",
-"T.J. McConnell",
-"Tyrese Haliburton"
+"Jamir Watkins",
+"Justin Champagnie",
+"Kawhi Leonard",
+"Scottie Barnes",
+"Trayce Jackson-Davis",
+"Tristan Vukcevic"
 ],
-"dtd": [],
+"dtd": [
+"Jakob Poeltl",
+"Tre Johnson",
+"Will Riley"
+],
 "spread": null,
 "total": null,
-"p_home": 0.7568
+"p_home": 0.5645
 },
-"401910168": {
-"matchup": "DEN @ LAC",
-"home": "LAC",
-"away": "DEN",
+"401910170": {
+"matchup": "DET @ OKC",
+"home": "OKC",
+"away": "DET",
 "out": [
-"Bradley Beal",
-"Darius Garland",
-"Isaiah Jackson",
-"Jordan Miller",
-"Trevon Brazile"
+"Ajay Mitchell",
+"Alex Caruso",
+"Cade Cunningham",
+"Cason Wallace",
+"Chet Holmgren",
+"Jalen Duren",
+"Jalen Williams",
+"Taurean Prince",
+"Thomas Sorber"
 ],
-"dtd": [],
-"spread": 10.5,
-"total": 229.5,
-"p_home": 0.2499
+"dtd": [
+"Jaylin Williams"
+],
+"spread": null,
+"total": null,
+"p_home": 0.3772
+},
+"401910171": {
+"matchup": "DAL @ GS",
+"home": "GS",
+"away": "DAL",
+"out": [
+"De'Anthony Melton",
+"Dereck Lively II",
+"Jett Howard",
+"Jimmy Butler III",
+"Kristaps Porzingis",
+"Kyrie Irving",
+"Moses Moody",
+"P.J. Washington",
+"Sergio de Larrea",
+"Tarik Biberovic"
+],
+"dtd": [
+"Al Horford",
+"Draymond Green",
+"Gary Payton II",
+"Naji Marshall"
+],
+"spread": null,
+"total": null,
+"p_home": 0.5354
 },
 "_tips": [],
-"_game_day": "2026-12-21"
+"_game_day": "2026-12-22"
 }

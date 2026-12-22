@@ -1,9 +1,6 @@
-# NBA-Tipps für die Nacht 21.12.–22.12.2026
+# NBA-Tipps für die Nacht 22.12.–23.12.2026
 
-Stand: Di 22.12. 04:18 Uhr · 2 Spiele · Datenbasis: 425 Saisonspiele · Heimvorteil 1.6 Pkt · Liga-Schnitt 112.4 Pkt/Team
-
-## Änderungen seit dem letzten Bericht
-- IND @ LAL: T.J. McConnell fällt NEU aus
+Stand: Di 22.12. 05:00 Uhr · 3 Spiele · Datenbasis: 425 Saisonspiele · Heimvorteil 1.6 Pkt · Liga-Schnitt 112.4 Pkt/Team
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -22,19 +19,17 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 - Keine passende Kombi heute.
 
 **Sichere Spieler-Linien** (konstanteste Spieler, Chance ≈ 75 %)
-- Walker Kessler (LAL, IND @ LAL): über 20.5 P+R+A — 78% · lohnt ab Quote **1.32**
-- Luka Doncic (LAL, IND @ LAL): über 41.5 P+R+A — 77% · lohnt ab Quote **1.33**
-- Nikola Jokic (DEN, DEN @ LAC): über 34.5 P+R+A — 76% · lohnt ab Quote **1.36**
-- Austin Reaves (LAL, IND @ LAL): über 29.5 P+R+A — 77% · lohnt ab Quote **1.34**
-- Pascal Siakam (IND, IND @ LAL): über 21.5 P+R+A — 79% · lohnt ab Quote **1.30**
+- Shai Gilgeous-Alexander (OKC, DET @ OKC): über 32.5 P+R+A — 79% · lohnt ab Quote **1.31**
+- AJ Dybantsa (WSH, TOR @ WSH): über 22.5 P+R+A — 76% · lohnt ab Quote **1.36**
+- Cooper Flagg (DAL, DAL @ GS): über 35.5 P+R+A — 76% · lohnt ab Quote **1.35**
+- Immanuel Quickley (TOR, TOR @ WSH): über 22.5 P+R+A — 77% · lohnt ab Quote **1.34**
+- Anthony Davis (WSH, TOR @ WSH): über 30.5 P+R+A — 77% · lohnt ab Quote **1.34**
 
 _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. Lieber 2er als 4er+, und nur, wenn die Sporttip-Gesamtquote über der Mindestquote liegt._
 
 ## Auffälligkeiten (eigenes Modell ≠ Buchmacher)
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
-- DEN @ LAC: Under 229.5 — Modell-Total 222.7 (63%)
-- DEN @ LAC: Sieg LAC — Modell 33% vs. Markt 21%
-- DEN @ LAC: Handicap LAC +10.5 — Modell 62%
+- Keine grossen Abweichungen – Markt und Modell sind sich einig.
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 204/315 richtig (65%), Brier 0.218
@@ -69,46 +64,65 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 
 ## Spiele
 
-### IND @ LAL — Di 04:00 Uhr
-**Sieg:** LAL 76% (faire Quote 1.32) · IND 24% (4.11)
-**Prognose:** LAL 117.2 – IND 107.1 (Diff. LAL +10.1, Total 224.3)
-**Total-Faustregel:** Over lohnt bis 220.5 · Under lohnt ab 228.5 (≥57%)
-**Form (letzte 5):** LAL NSSSS (+6.6) · IND NSSNS (+7.2)
-_LAL out: Adou Thiero* · IND spielt Back-to-Back · IND out: T.J. McConnell*, Braden Smith*, Tyrese Haliburton, Quenton Jackson, Ben Sheppard_ (* = Meldung der letzten 24 h)
-> 📰 Lakers might mount legal challenge amid RSN's possible closure
+### TOR @ WSH — Mi 01:00 Uhr
+**Sieg:** WSH 56% (faire Quote 1.77) · TOR 44% (2.30)
+**Prognose:** WSH 111.1 – TOR 108.7 (Diff. WSH +2.4, Total 219.7)
+**Total-Faustregel:** Over lohnt bis 215.5 · Under lohnt ab 223.5 (≥57%)
+**Form (letzte 5):** WSH NNNSN (-8.4) · TOR NNNSS (-5.0)
+_WSH out: Tristan Vukcevic, Justin Champagnie, Jamir Watkins · WSH fraglich: Will Riley*, Tre Johnson* · TOR out: Trayce Jackson-Davis*, Scottie Barnes, Kawhi Leonard · TOR fraglich: Jakob Poeltl*_ (* = Meldung der letzten 24 h)
+> 📰 Has 'Grand Theft Auto VI' affected NBA performance leaguewide?
+> 📰 The seven most intriguing NBA players ahead of trade deadline, 2027 playoffs
+
+| Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
+|---|---|---|---|---|---|---|
+| Anthony Davis (WSH) | 35 | 24.4 (21.5 / 25.5) | 12.0 | 2.9 | 0.4 | 39.2 |
+| Trae Young (WSH) | 34 | 17.0 (14.5 / 17.5) | 2.4 | 8.9 | 2.6 | 28.3 |
+| AJ Dybantsa (WSH) | 35 | 16.7 (14.5 / 17.5) | 7.7 | 3.3 | 1.2 | 27.8 |
+| Kyshawn George (WSH) | 34 | 16.2 (13.5 / 16.5) | 5.1 | 3.9 | 2.4 | 25.2 |
+| RJ Barrett (TOR) | 34 | 19.6 (17.5 / 20.5) | 6.1 | 4.3 | 1.4 | 30.0 |
+| Immanuel Quickley (TOR) | 33 | 17.5 (14.5 / 18.5) | 3.7 | 7.6 | 2.5 | 28.8 |
+| Jakob Poeltl (TOR) | 27 | 12.3 (9.5 / 12.5) | 7.3 | 1.6 | 0.0 | 21.2 |
+| Collin Murray-Boyles (TOR) | 25 | 12.1 (9.5 / 12.5) | 5.6 | 2.3 | 0.5 | 20.0 |
+
+### DET @ OKC — Mi 02:00 Uhr
+**Sieg:** OKC 38% (faire Quote 2.65) · DET 62% (1.61)
+**Prognose:** OKC 104.8 – DET 109.3 (Diff. DET +4.5, Total 214.1)
+**Total-Faustregel:** Over lohnt bis 209.5 · Under lohnt ab 218.5 (≥57%)
+**Form (letzte 5):** OKC SSSNS (+6.8) · DET NNNSN (-4.4)
+_OKC out: Alex Caruso*, Ajay Mitchell, Jalen Williams, Thomas Sorber, Cason Wallace, Chet Holmgren · OKC fraglich: Jaylin Williams* · DET out: Jalen Duren*, Cade Cunningham, Taurean Prince_ (* = Meldung der letzten 24 h)
+> 📰 Has 'Grand Theft Auto VI' affected NBA performance leaguewide?
+> 📰 The seven most intriguing NBA players ahead of trade deadline, 2027 playoffs
+
+| Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
+|---|---|---|---|---|---|---|
+| Shai Gilgeous-Alexander (OKC) | 35 | 29.5 (27.5 / 30.5) | 4.4 | 5.6 | 1.8 | 39.6 |
+| Jared McCain (OKC) | 30 | 16.8 (14.5 / 17.5) | 2.4 | 1.8 | 2.7 | 21.2 |
+| Aday Mara (OKC) | 26 | 11.9 (9.5 / 12.5) | 8.5 | 2.1 | 0.0 | 22.4 |
+| Bennett Stirtz (OKC) | 23 | 9.6 (7.5 / 9.5) | 2.3 | 1.9 | 2.2 | 13.9 |
+| Daniss Jenkins (DET) | 33 | 16.9 (14.5 / 17.5) | 2.8 | 4.3 | 2.8 | 24.0 |
+| Duncan Robinson (DET) | 30 | 14.3 (12.5 / 15.5) | 2.1 | 2.6 | 3.0 | 19.0 |
+| John Collins (DET) | 26 | 13.5 (10.5 / 13.5) | 5.9 | 1.5 | 1.9 | 20.9 |
+| Isaiah Joe (DET) | 28 | 13.4 (10.5 / 13.5) | 2.6 | 3.3 | 2.7 | 19.3 |
+
+### DAL @ GS — Mi 04:30 Uhr
+**Sieg:** GS 54% (faire Quote 1.87) · DAL 46% (2.15)
+**Prognose:** GS 110.9 – DAL 109.6 (Diff. GS +1.3, Total 220.5)
+**Total-Faustregel:** Over lohnt bis 216.5 · Under lohnt ab 224.5 (≥57%)
+**Form (letzte 5):** GS SNNNS (-1.4) · DAL SSSNS (+14.6)
+_GS out: De'Anthony Melton*, Moses Moody, Jimmy Butler III, Kristaps Porzingis · GS fraglich: Gary Payton II*, Al Horford*, Draymond Green* · DAL out: Jett Howard*, Sergio de Larrea*, Tarik Biberovic*, Kyrie Irving*, Dereck Lively II*, P.J. Washington · DAL fraglich: Naji Marshall*_ (* = Meldung der letzten 24 h)
+> 📰 Heat's Klay Thompson reaches 3,000 career 3-pointers
 > 📰 Has 'Grand Theft Auto VI' affected NBA performance leaguewide?
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
-| Luka Doncic (LAL) | 37 | 36.2 (33.5 / 37.5) | 6.4 | 7.9 | 4.7 | 50.5 |
-| Austin Reaves (LAL) | 37 | 27.4 (24.5 / 28.5) | 4.6 | 5.6 | 2.9 | 37.6 |
-| Quentin Grimes (LAL) | 31 | 14.8 (10.5 / 14.5) | 3.0 | 3.4 | 2.4 | 21.2 |
-| Walker Kessler (LAL) | 33 | 11.2 (9.5 / 11.5) | 11.4 | 2.3 | 0.0 | 24.9 |
-| Pascal Siakam (IND) | 31 | 21.1 (18.5 / 22.5) | 4.5 | 3.2 | 1.9 | 28.8 |
-| Kelly Oubre Jr. (IND) | 27 | 14.6 (11.5 / 15.5) | 3.6 | 1.0 | 2.1 | 19.2 |
-| Aaron Nesmith (IND) | 30 | 14.0 (10.5 / 14.5) | 3.8 | 2.4 | 2.1 | 20.3 |
-| Ivica Zubac (IND) | 27 | 13.0 (10.5 / 13.5) | 11.0 | 2.0 | 0.0 | 26.0 |
-
-### DEN @ LAC — Di 04:30 Uhr
-**Sieg:** LAC 25% (faire Quote 4.00) · DEN 75% (1.33) — Markt LAC 21%
-**Prognose:** LAC 109.1 – DEN 118.3 (Diff. DEN +9.2, Total 227.4)
-**Handicap** LAC +10.5: LAC deckt 54% · DEN -10.5 deckt 46%
-**Over/Under 229.5:** Over 46% (2.19) · Under 54% (1.84)
-**Total-Faustregel:** Over lohnt bis 223.5 · Under lohnt ab 231.5 (≥57%)
-**Form (letzte 5):** LAC NNNNN (-12.2) · DEN NSSNN (-3.4)
-_LAC spielt Back-to-Back · LAC out: Isaiah Jackson*, Darius Garland*, Bradley Beal, Jordan Miller · DEN out: Trevon Brazile_ (* = Meldung der letzten 24 h)
-> 📰 Has 'Grand Theft Auto VI' affected NBA performance leaguewide?
-> 📰 Los Angeles faces Denver on 5-game home skid
-
-| Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
-|---|---|---|---|---|---|---|
-| Brandon Ingram (LAC) | 29 | 17.6 (14.5 / 18.5) | 4.8 | 4.2 | 1.5 | 26.5 |
-| Brook Lopez (LAC) | 24 | 12.1 (8.5 / 11.5) | 4.9 | 1.6 | 1.7 | 18.5 |
-| Max Strus (LAC) | 26 | 8.6 (5.5 / 8.5) | 4.3 | 2.4 | 2.2 | 15.3 |
-| Jamal Murray (DEN) | 36 | 26.7 (23.5 / 27.5) | 4.2 | 5.7 | 3.0 | 36.5 |
-| Nikola Jokic (DEN) | 36 | 24.5 (22.5 / 25.5) | 9.5 | 8.5 | 1.4 | 42.5 |
-| Christian Braun (DEN) | 32 | 12.2 (9.5 / 12.5) | 4.5 | 2.8 | 1.5 | 19.4 |
-| Cameron Johnson (DEN) | 28 | 12.1 (9.5 / 12.5) | 3.3 | 2.3 | 2.0 | 17.8 |
+| Stephen Curry (GS) | 29 | 28.4 (24.5 / 29.5) | 3.5 | 4.3 | 4.9 | 36.3 |
+| Yaxel Lendeborg (GS) | 32 | 17.8 (14.5 / 18.5) | 6.8 | 4.4 | 1.5 | 29.0 |
+| Brandin Podziemski (GS) | 34 | 16.6 (13.5 / 17.5) | 5.1 | 3.9 | 2.7 | 25.6 |
+| Draymond Green (GS) | 26 | 4.6 (2.5 / 4.5) | 4.5 | 5.5 | 0.7 | 14.5 |
+| Cooper Flagg (DAL) | 36 | 28.8 (25.5 / 29.5) | 7.3 | 8.8 | 1.5 | 44.9 |
+| Daniel Gafford (DAL) | 26 | 11.9 (8.5 / 11.5) | 6.7 | 1.7 | 0.5 | 20.4 |
+| Naji Marshall (DAL) | 22 | 10.4 (7.5 / 10.5) | 2.5 | 2.2 | 0.9 | 15.1 |
+| Zaccharie Risacher (DAL) | 24 | 10.2 (7.5 / 10.5) | 3.9 | 1.1 | 1.0 | 15.1 |
 
 ---
 _Wahrscheinlichkeiten = 70% Buchmacherlinie (DraftKings via ESPN) + 30% eigenes Modell (Team-Ratings, Heimvorteil, Back-to-Back, Ausfälle). Spieler-Linien: 'Over bis X' = bis zu dieser Linie liegt P(Over) ≥ 57%. Keine Garantie – Wetten mit Verlustrisiko, nur mit Geld, das du verlieren kannst._

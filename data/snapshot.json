@@ -1,45 +1,4 @@
 {
-"401910169": {
-"matchup": "TOR @ WSH",
-"home": "WSH",
-"away": "TOR",
-"out": [
-"Jakob Poeltl",
-"Jamir Watkins",
-"Justin Champagnie",
-"Kawhi Leonard",
-"Scottie Barnes",
-"Trayce Jackson-Davis",
-"Tristan Vukcevic"
-],
-"dtd": [],
-"spread": 1.5,
-"total": 221.5,
-"p_home": 0.5234
-},
-"401910170": {
-"matchup": "DET @ OKC",
-"home": "OKC",
-"away": "DET",
-"out": [
-"Ajay Mitchell",
-"Alex Caruso",
-"Cade Cunningham",
-"Cason Wallace",
-"Chet Holmgren",
-"Jalen Duren",
-"Jalen Williams",
-"Jaylin Williams",
-"Taurean Prince",
-"Thomas Sorber"
-],
-"dtd": [
-"John Collins"
-],
-"spread": -1.5,
-"total": 217.5,
-"p_home": 0.4676
-},
 "401910171": {
 "matchup": "DAL @ GS",
 "home": "GS",
@@ -55,22 +14,14 @@
 "Kyrie Irving",
 "Moses Moody",
 "P.J. Washington",
-"Sergio de Larrea",
 "Stephen Curry",
 "Tarik Biberovic"
 ],
-"dtd": [
-"Charles Bassey",
-"Gary Payton II",
-"Naji Marshall"
-],
+"dtd": [],
 "spread": 3.5,
 "total": 221.5,
 "p_home": 0.407
 },
-"_tips": [
-"WSH +1.5 (TOR @ WSH)",
-"DET +1.5 (DET @ OKC)"
-],
+"_tips": [],
 "_game_day": "2026-12-22"
 }

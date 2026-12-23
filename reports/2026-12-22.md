@@ -1,10 +1,6 @@
 # NBA-Tipps für die Nacht 22.12.–23.12.2026
 
-Stand: Mi 23.12. 03:14 Uhr · 1 Spiele · Datenbasis: 435 Saisonspiele · Heimvorteil 1.6 Pkt · Liga-Schnitt 112.3 Pkt/Team
-
-## Änderungen seit dem letzten Bericht
-- DAL @ GS: Sergio de Larrea wieder dabei / nicht mehr out
-- Gestrichen: WSH +1.5 (TOR @ WSH); DET +1.5 (DET @ OKC)
+Stand: Mi 23.12. 04:27 Uhr · 1 Spiele · Datenbasis: 435 Saisonspiele · Heimvorteil 1.6 Pkt · Liga-Schnitt 112.3 Pkt/Team
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -33,7 +29,7 @@ _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. L
 
 ## Auffälligkeiten (eigenes Modell ≠ Buchmacher)
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
-- DAL @ GS: Under 221.5 — Modell-Total 215.0 (62%)
+- DAL @ GS: Under 222.5 — Modell-Total 215.0 (64%)
 - DAL @ GS: Sieg DAL — Modell 62% vs. Markt 58%
 
 ## Bilanz bisheriger Tipps
@@ -71,12 +67,12 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 
 ### DAL @ GS — Mi 04:30 Uhr
 **Sieg:** GS 41% (faire Quote 2.46) · DAL 59% (1.69) — Markt GS 42%
-**Prognose:** GS 107.9 – DAL 111.7 (Diff. DAL +3.8, Total 219.6)
+**Prognose:** GS 108.2 – DAL 112.0 (Diff. DAL +3.8, Total 220.3)
 **Handicap** GS +3.5: GS deckt 49% · DAL -3.5 deckt 51%
-**Over/Under 221.5:** Over 46% (2.18) · Under 54% (1.85)
-**Total-Faustregel:** Over lohnt bis 215.5 · Under lohnt ab 223.5 (≥57%)
+**Over/Under 222.5:** Over 45% (2.21) · Under 55% (1.82)
+**Total-Faustregel:** Over lohnt bis 216.5 · Under lohnt ab 224.5 (≥57%)
 **Form (letzte 5):** GS SNNNS (-1.4) · DAL SSSNS (+14.6)
-_GS out: Al Horford*, Draymond Green*, Stephen Curry*, De'Anthony Melton, Moses Moody, Jimmy Butler III, Kristaps Porzingis · DAL out: Tarik Biberovic*, Jett Howard, Kyrie Irving, Dereck Lively II, P.J. Washington_ (* = Meldung der letzten 24 h)
+_GS out: De'Anthony Melton*, Al Horford*, Draymond Green*, Stephen Curry*, Moses Moody, Jimmy Butler III, Kristaps Porzingis · DAL out: Tarik Biberovic*, Jett Howard, Kyrie Irving, Dereck Lively II, P.J. Washington_ (* = Meldung der letzten 24 h)
 > 📰 Warriors to sit Stephen Curry, Draymond Green, Al Horford vs. Mavericks
 > 📰 NBA All-Value Team: 15 players wildly outperforming their deals
 

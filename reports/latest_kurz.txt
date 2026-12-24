@@ -1,32 +1,11 @@
 ÄNDERUNGEN:
-• CLE @ WSH: Anthony Davis fällt NEU aus
-• CLE @ WSH: Handicap WSH +8.5 → +10.5
-• CLE @ WSH: Total 224.5 → 226.5
-• CLE @ WSH: Sieg WSH 32% → 26%
-• CHI @ MIA: Noa Essengue fällt NEU aus
-• CHI @ MIA: Patrick Williams fällt NEU aus
-• UTAH @ NY: Handicap NY -6.5 → -8.5
-• UTAH @ NY: Total 224.5 → 226.5
+• Gestrichen: Under 226.5 (UTAH @ NY); BKN +11.5 (SA @ BKN); MEM -6.5 (TOR @ MEM)
 
 TIPPS (ab Mindestquote):
-• Under 226.5 (UTAH @ NY) 58% – ab 1.79
 • Under 228.5 (GS @ LAC) 56% – ab 1.84
-• BKN +11.5 (SA @ BKN) 56% – ab 1.85
-• 2er-Kombi: Sieg BOS + Sieg MEM – 57%, ab 1.80
-• 3er-Kombi: Sieg BOS + Sieg MEM + Sieg HOU – 39%, ab 2.62
+• Under 227.5 (DAL @ SAC) 55% – ab 1.86
+• 2er-Kombi: Sieg DAL + Sieg GS – 42%, ab 2.46
 
-01:00 DET@ATL: ATL 52% · U219.5 54%
-01:00 CHA@ORL: ORL 60% · U208.5 54%
-01:00 CLE@WSH: CLE 74% · U226.5 52%
-01:30 POR@BOS: BOS 79% · U215.5 51%
-01:30 SA@BKN: SA 75% · O216.5 51%
-01:30 CHI@MIA: MIA 75% · U236.5 52%
-01:30 UTAH@NY: NY 71% · U226.5 58%
-01:30 HOU@PHI: HOU 69% · U223.5 55%
-02:00 TOR@MEM: MEM 72% · U218.5 55%
-02:00 MIN@MIL: MIN 79% · U226.5 52%
-02:00 OKC@NO: OKC 57% · U226.5 55%
-03:00 IND@PHX: IND 50% · U224.5 53%
-04:00 DEN@LAL: LAL 62% · U233.5 52%
+04:00 DEN@LAL: LAL 60% · U232.5 52%
 04:00 DAL@SAC: DAL 70% · U227.5 55%
-04:30 GS@LAC: GS 61% · U228.5 56%
+04:30 GS@LAC: GS 60% · U228.5 56%

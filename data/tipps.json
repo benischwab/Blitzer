@@ -4305,17 +4305,17 @@
 "p_over": 0.4712
 },
 "401910184": {
-"p_home": 0.6168,
+"p_home": 0.5989,
 "margin": 4.23,
-"total": 232.38,
+"total": 231.67,
 "matchup": "DEN @ LAL",
 "home": "LAL",
 "away": "DEN",
 "day": "2026-12-23",
 "home_spread": -3.5,
 "p_cover": 0.5225,
-"line_total": 233.5,
-"p_over": 0.4758
+"line_total": 232.5,
+"p_over": 0.4822
 },
 "401910185": {
 "p_home": 0.3039,
@@ -4326,12 +4326,12 @@
 "away": "DAL",
 "day": "2026-12-23",
 "home_spread": 7.5,
-"p_cover": 0.5047,
+"p_cover": 0.5048,
 "line_total": 227.5,
 "p_over": 0.4464
 },
 "401910186": {
-"p_home": 0.3905,
+"p_home": 0.3993,
 "margin": -4.15,
 "total": 225.75,
 "matchup": "GS @ LAC",
@@ -5298,16 +5298,6 @@
 "label": "Under 226.5"
 },
 {
-"game_id": "401910186",
-"matchup": "GS @ LAC",
-"market": "total",
-"side": "under",
-"line": 228.5,
-"p": 0.559,
-"dk": 1.9433962264150944,
-"label": "Under 228.5"
-},
-{
 "game_id": "401910176",
 "matchup": "SA @ BKN",
 "market": "spread",
@@ -5318,16 +5308,6 @@
 "label": "BKN +11.5"
 },
 {
-"game_id": "401910185",
-"matchup": "DAL @ SAC",
-"market": "total",
-"side": "under",
-"line": 227.5,
-"p": 0.5536,
-"dk": 1.8695652173913042,
-"label": "Under 227.5"
-},
-{
 "game_id": "401910180",
 "matchup": "TOR @ MEM",
 "market": "spread",
@@ -5336,6 +5316,26 @@
 "p": 0.5521,
 "dk": 1.8928571428571428,
 "label": "MEM -6.5"
+},
+{
+"game_id": "401910186",
+"matchup": "GS @ LAC",
+"market": "total",
+"side": "under",
+"line": 228.5,
+"p": 0.559,
+"dk": 1.9090909090909092,
+"label": "Under 228.5"
+},
+{
+"game_id": "401910185",
+"matchup": "DAL @ SAC",
+"market": "total",
+"side": "under",
+"line": 227.5,
+"p": 0.5536,
+"dk": 1.8928571428571428,
+"label": "Under 227.5"
 }
 ]
 },

@@ -1,234 +1,4 @@
 {
-"401910172": {
-"matchup": "DET @ ATL",
-"home": "ATL",
-"away": "DET",
-"out": [
-"Aaron Wiggins",
-"Asa Newell",
-"CJ McCollum",
-"Cade Cunningham",
-"Henri Veesaar",
-"Jalen Duren",
-"Jalen Johnson",
-"Mouhamed Gueye",
-"Taurean Prince"
-],
-"dtd": [],
-"spread": -2.5,
-"total": 219.5,
-"p_home": 0.5158
-},
-"401910173": {
-"matchup": "CHA @ ORL",
-"home": "ORL",
-"away": "CHA",
-"out": [
-"Franz Wagner",
-"Goga Bitadze",
-"Izaiyah Nelson",
-"Jase Richardson",
-"Jonathan Isaac",
-"Kon Knueppel",
-"Moussa Diabate",
-"Noah Penda",
-"Paolo Banchero"
-],
-"dtd": [],
-"spread": -3.5,
-"total": 208.5,
-"p_home": 0.5975
-},
-"401910174": {
-"matchup": "CLE @ WSH",
-"home": "WSH",
-"away": "CLE",
-"out": [
-"Anthony Davis",
-"Jamir Watkins",
-"Jaylon Tyson",
-"Justin Champagnie",
-"Nae'Qwan Tomlin",
-"Tristan Vukcevic"
-],
-"dtd": [],
-"spread": 10.5,
-"total": 226.5,
-"p_home": 0.2591
-},
-"401910175": {
-"matchup": "POR @ BOS",
-"home": "BOS",
-"away": "POR",
-"out": [
-"Amari Williams",
-"Damian Lillard",
-"Ja Morant",
-"Shaedon Sharpe",
-"Vit Krejci"
-],
-"dtd": [],
-"spread": -10.5,
-"total": 215.5,
-"p_home": 0.7945
-},
-"401910176": {
-"matchup": "SA @ BKN",
-"home": "BKN",
-"away": "SA",
-"out": [
-"De'Aaron Fox",
-"Jayden Quaintance",
-"Keldon Johnson",
-"Nolan Traore"
-],
-"dtd": [
-"Maliq Brown"
-],
-"spread": 11.5,
-"total": 216.5,
-"p_home": 0.2471
-},
-"401910177": {
-"matchup": "CHI @ MIA",
-"home": "MIA",
-"away": "CHI",
-"out": [
-"Caleb Wilson",
-"Jalen Smith",
-"Noa Essengue",
-"Patrick Williams"
-],
-"dtd": [],
-"spread": -8.5,
-"total": 236.5,
-"p_home": 0.7485
-},
-"401910178": {
-"matchup": "UTAH @ NY",
-"home": "NY",
-"away": "UTAH",
-"out": [
-"Darryn Peterson",
-"Jordan Clarkson",
-"Josh Green",
-"Landry Shamet",
-"Miles McBride",
-"Mohamed Diawara"
-],
-"dtd": [],
-"spread": -8.5,
-"total": 226.5,
-"p_home": 0.7119
-},
-"401910179": {
-"matchup": "HOU @ PHI",
-"home": "PHI",
-"away": "HOU",
-"out": [
-"Ariel Hukporti",
-"Jabari Smith Jr.",
-"Joel Embiid",
-"LeBron James"
-],
-"dtd": [],
-"spread": 5.5,
-"total": 223.5,
-"p_home": 0.314
-},
-"401910180": {
-"matchup": "TOR @ MEM",
-"home": "MEM",
-"away": "TOR",
-"out": [
-"GG Jackson",
-"Jakob Poeltl",
-"Karim Lopez",
-"Kawhi Leonard",
-"Quinten Post",
-"Richie Saunders",
-"Scottie Barnes",
-"Trayce Jackson-Davis",
-"Ty Jerome"
-],
-"dtd": [
-"Cedric Coward",
-"Jamison Battle",
-"Jaylen Wells",
-"Lawson Lovering"
-],
-"spread": -6.5,
-"total": 218.5,
-"p_home": 0.7208
-},
-"401910181": {
-"matchup": "MIN @ MIL",
-"home": "MIL",
-"away": "MIN",
-"out": [
-"Anthony Edwards",
-"Caris LeVert",
-"Donte DiVincenzo",
-"Jaime Jaquez Jr.",
-"Joan Beringer",
-"Myles Turner",
-"Terrence Shannon Jr.",
-"Tyler Herro"
-],
-"dtd": [
-"Bones Hyland",
-"Nate Ament"
-],
-"spread": 11.5,
-"total": 226.5,
-"p_home": 0.2069
-},
-"401910182": {
-"matchup": "OKC @ NO",
-"home": "NO",
-"away": "OKC",
-"out": [
-"Ajay Mitchell",
-"Alex Caruso",
-"Bennedict Mathurin",
-"Cason Wallace",
-"Chet Holmgren",
-"Jalen Williams",
-"Jaylin Williams",
-"Karlo Matkovic",
-"Thomas Sorber",
-"Zion Williamson"
-],
-"dtd": [],
-"spread": 2.5,
-"total": 226.5,
-"p_home": 0.4282
-},
-"401910183": {
-"matchup": "IND @ PHX",
-"home": "PHX",
-"away": "IND",
-"out": [
-"Ben Sheppard",
-"Collin Gillespie",
-"Dillon Brooks",
-"Koa Peat",
-"Mark Williams",
-"Quenton Jackson",
-"Tyrese Haliburton"
-],
-"dtd": [
-"Braden Smith",
-"Ivica Zubac",
-"Johnny Furphy",
-"Kelly Oubre Jr.",
-"Miles Bridges",
-"T.J. McConnell"
-],
-"spread": -1.5,
-"total": 224.5,
-"p_home": 0.4998
-},
 "401910184": {
 "matchup": "DEN @ LAL",
 "home": "LAL",
@@ -236,12 +6,10 @@
 "out": [
 "Trevon Brazile"
 ],
-"dtd": [
-"Adou Thiero"
-],
+"dtd": [],
 "spread": -3.5,
-"total": 233.5,
-"p_home": 0.6168
+"total": 232.5,
+"p_home": 0.5989
 },
 "401910185": {
 "matchup": "DAL @ SAC",
@@ -286,14 +54,11 @@
 ],
 "spread": 4.5,
 "total": 228.5,
-"p_home": 0.3905
+"p_home": 0.3993
 },
 "_tips": [
-"Under 226.5 (UTAH @ NY)",
 "Under 228.5 (GS @ LAC)",
-"BKN +11.5 (SA @ BKN)",
-"Under 227.5 (DAL @ SAC)",
-"MEM -6.5 (TOR @ MEM)"
+"Under 227.5 (DAL @ SAC)"
 ],
 "_game_day": "2026-12-23"
 }

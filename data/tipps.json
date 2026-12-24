@@ -4331,17 +4331,17 @@
 "p_over": 0.4464
 },
 "401910186": {
-"p_home": 0.3993,
-"margin": -4.15,
-"total": 225.75,
+"p_home": 0.3577,
+"margin": -5.04,
+"total": 226.64,
 "matchup": "GS @ LAC",
 "home": "LAC",
 "away": "GS",
 "day": "2026-12-23",
-"home_spread": 4.5,
-"p_cover": 0.5106,
-"line_total": 228.5,
-"p_over": 0.441
+"home_spread": 5.5,
+"p_cover": 0.5142,
+"line_total": 229.5,
+"p_over": 0.4385
 }
 },
 "singles": {
@@ -5318,16 +5318,6 @@
 "label": "MEM -6.5"
 },
 {
-"game_id": "401910186",
-"matchup": "GS @ LAC",
-"market": "total",
-"side": "under",
-"line": 228.5,
-"p": 0.559,
-"dk": 1.9090909090909092,
-"label": "Under 228.5"
-},
-{
 "game_id": "401910185",
 "matchup": "DAL @ SAC",
 "market": "total",
@@ -5336,6 +5326,16 @@
 "p": 0.5536,
 "dk": 1.8928571428571428,
 "label": "Under 227.5"
+},
+{
+"game_id": "401910186",
+"matchup": "GS @ LAC",
+"market": "total",
+"side": "under",
+"line": 229.5,
+"p": 0.5615,
+"dk": 1.925925925925926,
+"label": "Under 229.5"
 }
 ]
 },

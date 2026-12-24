@@ -1,38 +1,4 @@
 {
-"401910184": {
-"matchup": "DEN @ LAL",
-"home": "LAL",
-"away": "DEN",
-"out": [
-"Trevon Brazile"
-],
-"dtd": [],
-"spread": -3.5,
-"total": 232.5,
-"p_home": 0.5989
-},
-"401910185": {
-"matchup": "DAL @ SAC",
-"home": "SAC",
-"away": "DAL",
-"out": [
-"Ben Simmons",
-"Dereck Lively II",
-"Jett Howard",
-"Keegan Murray",
-"Kyrie Irving",
-"Leaky Black",
-"P.J. Washington",
-"Tarik Biberovic",
-"Tobi Lawal"
-],
-"dtd": [
-"Naji Marshall"
-],
-"spread": 7.5,
-"total": 227.5,
-"p_home": 0.3039
-},
 "401910186": {
 "matchup": "GS @ LAC",
 "home": "LAC",
@@ -40,7 +6,6 @@
 "out": [
 "Bradley Beal",
 "De'Anthony Melton",
-"Draymond Green",
 "Isaiah Jackson",
 "Jimmy Butler III",
 "Jordan Miller",
@@ -48,17 +13,13 @@
 "Kristaps Porzingis",
 "Moses Moody"
 ],
-"dtd": [
-"Charles Bassey",
-"Stephen Curry"
-],
-"spread": 4.5,
-"total": 228.5,
-"p_home": 0.3993
+"dtd": [],
+"spread": 5.5,
+"total": 229.5,
+"p_home": 0.3577
 },
 "_tips": [
-"Under 228.5 (GS @ LAC)",
-"Under 227.5 (DAL @ SAC)"
+"Under 229.5 (GS @ LAC)"
 ],
 "_game_day": "2026-12-23"
 }

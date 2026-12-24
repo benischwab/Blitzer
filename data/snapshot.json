@@ -1,25 +1,93 @@
 {
-"401910186": {
-"matchup": "GS @ LAC",
-"home": "LAC",
-"away": "GS",
+"401909097": {
+"matchup": "SA @ NY",
+"home": "NY",
+"away": "SA",
 "out": [
-"Bradley Beal",
-"De'Anthony Melton",
-"Isaiah Jackson",
-"Jimmy Butler III",
-"Jordan Miller",
-"Keaton Wagler",
-"Kristaps Porzingis",
-"Moses Moody"
+"De'Aaron Fox",
+"Jayden Quaintance",
+"Jordan Clarkson",
+"Keldon Johnson",
+"Landry Shamet",
+"Miles McBride",
+"Mohamed Diawara"
+],
+"dtd": [
+"Maliq Brown"
+],
+"spread": 5.5,
+"total": 213.5,
+"p_home": 0.3504
+},
+"401909098": {
+"matchup": "MIA @ BOS",
+"home": "BOS",
+"away": "MIA",
+"out": [
+"Amari Williams"
 ],
 "dtd": [],
-"spread": 5.5,
-"total": 229.5,
-"p_home": 0.3577
+"spread": -6.5,
+"total": 226.5,
+"p_home": 0.6782
+},
+"401909099": {
+"matchup": "PHI @ LAL",
+"home": "LAL",
+"away": "PHI",
+"out": [
+"Ariel Hukporti",
+"Joel Embiid"
+],
+"dtd": [
+"LeBron James",
+"Luka Doncic"
+],
+"spread": -3.5,
+"total": 223.5,
+"p_home": 0.626
+},
+"401909100": {
+"matchup": "OKC @ MIN",
+"home": "MIN",
+"away": "OKC",
+"out": [
+"Ajay Mitchell",
+"Alex Caruso",
+"Anthony Edwards",
+"Cason Wallace",
+"Chet Holmgren",
+"Jalen Williams",
+"Jaylin Williams",
+"Joan Beringer",
+"Thomas Sorber"
+],
+"dtd": [
+"Terrence Shannon Jr."
+],
+"spread": -5.5,
+"total": 225.5,
+"p_home": 0.6674
+},
+"401909101": {
+"matchup": "DEN @ GS",
+"home": "GS",
+"away": "DEN",
+"out": [
+"De'Anthony Melton",
+"Jimmy Butler III",
+"Kristaps Porzingis",
+"Moses Moody",
+"Trevon Brazile"
+],
+"dtd": [],
+"spread": 2.5,
+"total": 235.5,
+"p_home": 0.4394
 },
 "_tips": [
-"Under 229.5 (GS @ LAC)"
+"Sieg LAL (PHI @ LAL)",
+"LAL -3.5 (PHI @ LAL)"
 ],
-"_game_day": "2026-12-23"
+"_game_day": "2026-12-25"
 }

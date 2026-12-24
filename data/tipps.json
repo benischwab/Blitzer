@@ -4344,7 +4344,7 @@
 "p_over": 0.4385
 },
 "401909097": {
-"p_home": 0.3504,
+"p_home": 0.3408,
 "margin": -5.7,
 "total": 211.63,
 "matchup": "SA @ NY",
@@ -4365,12 +4365,12 @@
 "away": "MIA",
 "day": "2026-12-25",
 "home_spread": -6.5,
-"p_cover": 0.5103,
+"p_cover": 0.5102,
 "line_total": 226.5,
 "p_over": 0.502
 },
 "401909099": {
-"p_home": 0.626,
+"p_home": 0.6397,
 "margin": 5.32,
 "total": 223.2,
 "matchup": "PHI @ LAL",
@@ -4383,30 +4383,30 @@
 "p_over": 0.4936
 },
 "401909100": {
-"p_home": 0.6674,
-"margin": 5.93,
-"total": 223.72,
+"p_home": 0.6088,
+"margin": 3.9,
+"total": 221.13,
 "matchup": "OKC @ MIN",
 "home": "MIN",
 "away": "OKC",
 "day": "2026-12-25",
 "home_spread": -5.5,
-"p_cover": 0.5131,
-"line_total": 225.5,
-"p_over": 0.4616
+"p_cover": 0.4511,
+"line_total": 223.5,
+"p_over": 0.4491
 },
 "401909101": {
-"p_home": 0.4394,
-"margin": -2.18,
-"total": 233.62,
+"p_home": 0.4282,
+"margin": -2.88,
+"total": 234.32,
 "matchup": "DEN @ GS",
 "home": "GS",
 "away": "DEN",
 "day": "2026-12-25",
-"home_spread": 2.5,
-"p_cover": 0.5098,
-"line_total": 235.5,
-"p_over": 0.4594
+"home_spread": 3.5,
+"p_cover": 0.519,
+"line_total": 236.5,
+"p_over": 0.453
 }
 },
 "singles": {
@@ -5410,8 +5410,8 @@
 "market": "ml",
 "side": "LAL",
 "line": null,
-"p": 0.626,
-"dk": 1.6711409395973154,
+"p": 0.6397,
+"dk": 1.617283950617284,
 "label": "Sieg LAL"
 },
 {
@@ -5423,6 +5423,16 @@
 "p": 0.5557,
 "dk": 1.8849557522123894,
 "label": "LAL -3.5"
+},
+{
+"game_id": "401909100",
+"matchup": "OKC @ MIN",
+"market": "total",
+"side": "under",
+"line": 223.5,
+"p": 0.5509,
+"dk": 1.9090909090909092,
+"label": "Under 223.5"
 }
 ]
 },

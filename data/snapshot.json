@@ -17,7 +17,7 @@
 ],
 "spread": 5.5,
 "total": 213.5,
-"p_home": 0.3504
+"p_home": 0.3408
 },
 "401909098": {
 "matchup": "MIA @ BOS",
@@ -45,7 +45,7 @@
 ],
 "spread": -3.5,
 "total": 223.5,
-"p_home": 0.626
+"p_home": 0.6397
 },
 "401909100": {
 "matchup": "OKC @ MIN",
@@ -53,21 +53,23 @@
 "away": "OKC",
 "out": [
 "Ajay Mitchell",
-"Alex Caruso",
 "Anthony Edwards",
+"Bones Hyland",
 "Cason Wallace",
 "Chet Holmgren",
+"Donte DiVincenzo",
 "Jalen Williams",
 "Jaylin Williams",
 "Joan Beringer",
+"Terrence Shannon Jr.",
 "Thomas Sorber"
 ],
 "dtd": [
-"Terrence Shannon Jr."
+"Jonathan Kuminga"
 ],
 "spread": -5.5,
-"total": 225.5,
-"p_home": 0.6674
+"total": 223.5,
+"p_home": 0.6088
 },
 "401909101": {
 "matchup": "DEN @ GS",
@@ -81,13 +83,14 @@
 "Trevon Brazile"
 ],
 "dtd": [],
-"spread": 2.5,
-"total": 235.5,
-"p_home": 0.4394
+"spread": 3.5,
+"total": 236.5,
+"p_home": 0.4282
 },
 "_tips": [
 "Sieg LAL (PHI @ LAL)",
-"LAL -3.5 (PHI @ LAL)"
+"LAL -3.5 (PHI @ LAL)",
+"Under 223.5 (OKC @ MIN)"
 ],
 "_game_day": "2026-12-25"
 }

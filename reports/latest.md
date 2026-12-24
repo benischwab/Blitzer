@@ -1,6 +1,15 @@
 # NBA-Tipps für die Nacht 25.12.–26.12.2026
 
-Stand: Do 24.12. 21:45 Uhr · 5 Spiele · Datenbasis: 453 Saisonspiele · Heimvorteil 1.3 Pkt · Liga-Schnitt 112.4 Pkt/Team
+Stand: Fr 25.12. 00:39 Uhr · 5 Spiele · Datenbasis: 453 Saisonspiele · Heimvorteil 1.3 Pkt · Liga-Schnitt 112.4 Pkt/Team
+
+## Änderungen seit dem letzten Bericht
+- OKC @ MIN: Bones Hyland fällt NEU aus
+- OKC @ MIN: Donte DiVincenzo fällt NEU aus
+- OKC @ MIN: Terrence Shannon Jr. fällt NEU aus
+- OKC @ MIN: Alex Caruso wieder dabei / nicht mehr out
+- OKC @ MIN: Total 225.5 → 223.5
+- OKC @ MIN: Sieg MIN 67% → 61%
+- Neue Tipps: Under 223.5 (OKC @ MIN)
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -10,20 +19,20 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 
 | Tipp | Spiel | Chance | DK-Quote | EV (DK) | Mindestquote |
 |---|---|---|---|---|---|
-| Sieg LAL | PHI @ LAL | 63% | 1.67 | +4.6% | **1.65** |
+| Sieg LAL | PHI @ LAL | 64% | 1.62 | +3.5% | **1.61** |
 | LAL -3.5 | PHI @ LAL | 56% | 1.88 | +4.7% | **1.85** |
-| Sieg BOS | MIA @ BOS | 68% | 1.44 | -2.6% | **1.52** | _(nur mit besserer Quote)_
+| Under 223.5 | OKC @ MIN | 55% | 1.91 | +5.2% | **1.87** |
 
 **Sichere 2er-Kombi**
 - Sieg BOS (MIA @ BOS) — 68%, DK 1.44
-- Sieg MIN (OKC @ MIN) — 67%, DK 1.45
-- **Trefferchance 45%** · DK-Quote 2.09 (-5.4%) · **lohnt ab Sporttip-Gesamtquote 2.28** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
+- Sieg SA (SA @ NY) — 66%, DK 1.46
+- **Trefferchance 45%** · DK-Quote 2.10 (-6.0%) · **lohnt ab Sporttip-Gesamtquote 2.30** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
 
 **3er-Kombi (höhere Quote)**
 - Sieg BOS (MIA @ BOS) — 68%, DK 1.44
-- Sieg MIN (OKC @ MIN) — 67%, DK 1.45
-- Sieg SA (SA @ NY) — 65%, DK 1.49
-- **Trefferchance 29%** · DK-Quote 3.12 (-8.3%) · **lohnt ab Sporttip-Gesamtquote 3.50** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
+- Sieg SA (SA @ NY) — 66%, DK 1.46
+- Sieg LAL (PHI @ LAL) — 64%, DK 1.62
+- **Trefferchance 29%** · DK-Quote 3.40 (-2.8%) · **lohnt ab Sporttip-Gesamtquote 3.60** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
 
 **Sichere Spieler-Linien** (konstanteste Spieler, Chance ≈ 75 %)
 - Giannis Antetokounmpo (MIA, MIA @ BOS): über 36.5 P+R+A — 77% · lohnt ab Quote **1.33**
@@ -36,11 +45,12 @@ _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. L
 
 ## Auffälligkeiten (eigenes Modell ≠ Buchmacher)
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
-- PHI @ LAL: Sieg LAL — Modell 75% vs. Markt 57%
 - PHI @ LAL: Handicap LAL -3.5 — Modell 66%
-- DEN @ GS: Under 235.5 — Modell-Total 229.2 (62%)
-- SA @ NY: Under 213.5 — Modell-Total 207.3 (62%)
-- OKC @ MIN: Under 225.5 — Modell-Total 219.6 (61%)
+- PHI @ LAL: Sieg LAL — Modell 75% vs. Markt 59%
+- OKC @ MIN: Sieg OKC — Modell 50% vs. Markt 35%
+- OKC @ MIN: Under 223.5 — Modell-Total 215.6 (65%)
+- OKC @ MIN: Handicap OKC +5.5 — Modell 64%
+- DEN @ GS: Under 236.5 — Modell-Total 229.2 (64%)
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 225/343 richtig (66%), Brier 0.218
@@ -81,13 +91,13 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 ## Spiele
 
 ### SA @ NY — Fr 18:00 Uhr
-**Sieg:** NY 35% (faire Quote 2.85) · SA 65% (1.54) — Markt NY 36%
+**Sieg:** NY 34% (faire Quote 2.93) · SA 66% (1.52) — Markt NY 34%
 **Prognose:** NY 103.0 – SA 108.7 (Diff. SA +5.7, Total 211.6)
 **Handicap** NY +5.5: NY deckt 49% · SA -5.5 deckt 51%
 **Over/Under 213.5:** Over 46% (2.17) · Under 54% (1.85)
 **Total-Faustregel:** Over lohnt bis 207.5 · Under lohnt ab 215.5 (≥57%)
 **Form (letzte 5):** NY SSNNN (-3.2) · SA SNSSS (+8.2)
-_NY out: Miles McBride, Landry Shamet, Mohamed Diawara, Jordan Clarkson · SA out: Jayden Quaintance, De'Aaron Fox, Keldon Johnson · SA fraglich: Maliq Brown_
+_NY out: Miles McBride*, Landry Shamet*, Jordan Clarkson*, Mohamed Diawara · SA out: Jayden Quaintance, De'Aaron Fox, Keldon Johnson · SA fraglich: Maliq Brown_ (* = Meldung der letzten 24 h)
 > 📰 Vincent Goodwill: 'The vibes have been bad' for Knicks
 > 📰 NBA on Christmas Day: Key storylines, bold predictions, fantasy stats and more
 
@@ -125,7 +135,7 @@ _BOS out: Amari Williams*_ (* = Meldung der letzten 24 h)
 | Davion Mitchell (MIA) | 35 | 13.1 (11.5 / 13.5) | 2.9 | 9.1 | 1.5 | 25.0 |
 
 ### PHI @ LAL — Fr 23:00 Uhr
-**Sieg:** LAL 63% (faire Quote 1.60) · PHI 37% (2.67) — Markt LAL 57%
+**Sieg:** LAL 64% (faire Quote 1.56) · PHI 36% (2.78) — Markt LAL 59%
 **Prognose:** LAL 114.3 – PHI 108.9 (Diff. LAL +5.3, Total 223.2)
 **Handicap** LAL -3.5: LAL deckt 56% · PHI +3.5 deckt 44%
 **Over/Under 223.5:** Over 49% (2.03) · Under 51% (1.97)
@@ -147,13 +157,13 @@ _LAL fraglich: Luka Doncic* · PHI out: Joel Embiid, Ariel Hukporti · PHI fragl
 | Kentavious Caldwell-Pope (PHI) | 24 | 5.5 (3.5 / 5.5) | 2.4 | 1.4 | 1.2 | 9.3 |
 
 ### OKC @ MIN — Sa 02:00 Uhr
-**Sieg:** MIN 67% (faire Quote 1.50) · OKC 33% (3.01) — Markt MIN 66%
-**Prognose:** MIN 114.8 – OKC 108.9 (Diff. MIN +5.9, Total 223.7)
-**Handicap** MIN -5.5: MIN deckt 51% · OKC +5.5 deckt 49%
-**Over/Under 225.5:** Over 46% (2.17) · Under 54% (1.86)
-**Total-Faustregel:** Over lohnt bis 219.5 · Under lohnt ab 227.5 (≥57%)
+**Sieg:** MIN 61% (faire Quote 1.64) · OKC 39% (2.56) — Markt MIN 65%
+**Prognose:** MIN 112.5 – OKC 108.6 (Diff. MIN +3.9, Total 221.1)
+**Handicap** MIN -5.5: MIN deckt 45% · OKC +5.5 deckt 55%
+**Over/Under 223.5:** Over 45% (2.23) · Under 55% (1.82)
+**Total-Faustregel:** Over lohnt bis 217.5 · Under lohnt ab 224.5 (≥57%)
 **Form (letzte 5):** MIN SNNNS (-2.4) · OKC SNSNS (+1.8)
-_MIN out: Anthony Edwards*, Joan Beringer · MIN fraglich: Terrence Shannon Jr.* · OKC out: Jaylin Williams, Alex Caruso, Ajay Mitchell, Jalen Williams, Thomas Sorber, Cason Wallace, Chet Holmgren_ (* = Meldung der letzten 24 h)
+_MIN out: Donte DiVincenzo*, Terrence Shannon Jr.*, Bones Hyland*, Joan Beringer*, Anthony Edwards* · MIN fraglich: Jonathan Kuminga* · OKC out: Jaylin Williams*, Ajay Mitchell, Jalen Williams, Thomas Sorber, Cason Wallace, Chet Holmgren_ (* = Meldung der letzten 24 h)
 > 📰 Timberwolves' Anthony Edwards starts on-court workouts, targeting January return
 > 📰 Shams: Donte DiVincenzo will make his return on Christmas Day
 
@@ -169,13 +179,13 @@ _MIN out: Anthony Edwards*, Joan Beringer · MIN fraglich: Terrence Shannon Jr.*
 | Kenrich Williams (OKC) | 26 | 10.0 (8.5 / 10.5) | 4.4 | 2.0 | 1.7 | 16.4 |
 
 ### DEN @ GS — Sa 04:30 Uhr
-**Sieg:** GS 44% (faire Quote 2.28) · DEN 56% (1.78) — Markt GS 43%
-**Prognose:** GS 115.7 – DEN 117.9 (Diff. DEN +2.2, Total 233.6)
-**Handicap** GS +2.5: GS deckt 51% · DEN -2.5 deckt 49%
-**Over/Under 235.5:** Over 46% (2.18) · Under 54% (1.85)
-**Total-Faustregel:** Over lohnt bis 229.5 · Under lohnt ab 237.5 (≥57%)
+**Sieg:** GS 43% (faire Quote 2.34) · DEN 57% (1.75) — Markt GS 41%
+**Prognose:** GS 115.7 – DEN 118.6 (Diff. DEN +2.9, Total 234.3)
+**Handicap** GS +3.5: GS deckt 52% · DEN -3.5 deckt 48%
+**Over/Under 236.5:** Over 45% (2.21) · Under 55% (1.83)
+**Total-Faustregel:** Over lohnt bis 230.5 · Under lohnt ab 238.5 (≥57%)
 **Form (letzte 5):** GS NNSNN (-5.2) · DEN SNNSS (+10.8)
-_GS out: De'Anthony Melton*, Moses Moody, Jimmy Butler III, Kristaps Porzingis · DEN out: Trevon Brazile_ (* = Meldung der letzten 24 h)
+_GS out: De'Anthony Melton, Moses Moody, Jimmy Butler III, Kristaps Porzingis · DEN out: Trevon Brazile_
 > 📰 Stephen Curry plays through elbow injury as Warriors lose to Clippers
 > 📰 NBA on Christmas Day: Key storylines, bold predictions, fantasy stats and more
 

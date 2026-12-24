@@ -1,11 +1,21 @@
-TIPPS (ab Mindestquote):
-• Sieg LAL (PHI @ LAL) 63% – ab 1.65
-• LAL -3.5 (PHI @ LAL) 56% – ab 1.85
-• 2er-Kombi: Sieg BOS + Sieg MIN – 45%, ab 2.28
-• 3er-Kombi: Sieg BOS + Sieg MIN + Sieg SA – 29%, ab 3.50
+ÄNDERUNGEN:
+• OKC @ MIN: Bones Hyland fällt NEU aus
+• OKC @ MIN: Donte DiVincenzo fällt NEU aus
+• OKC @ MIN: Terrence Shannon Jr. fällt NEU aus
+• OKC @ MIN: Alex Caruso wieder dabei / nicht mehr out
+• OKC @ MIN: Total 225.5 → 223.5
+• OKC @ MIN: Sieg MIN 67% → 61%
+• Neue Tipps: Under 223.5 (OKC @ MIN)
 
-18:00 SA@NY: SA 65% · U213.5 54%
+TIPPS (ab Mindestquote):
+• Sieg LAL (PHI @ LAL) 64% – ab 1.61
+• LAL -3.5 (PHI @ LAL) 56% – ab 1.85
+• Under 223.5 (OKC @ MIN) 55% – ab 1.87
+• 2er-Kombi: Sieg BOS + Sieg SA – 45%, ab 2.30
+• 3er-Kombi: Sieg BOS + Sieg SA + Sieg LAL – 29%, ab 3.60
+
+18:00 SA@NY: SA 66% · U213.5 54%
 20:30 MIA@BOS: BOS 68% · O226.5 50%
-23:00 PHI@LAL: LAL 63% · U223.5 51%
-02:00 OKC@MIN: MIN 67% · U225.5 54%
-04:30 DEN@GS: DEN 56% · U235.5 54%
+23:00 PHI@LAL: LAL 64% · U223.5 51%
+02:00 OKC@MIN: MIN 61% · U223.5 55%
+04:30 DEN@GS: DEN 57% · U236.5 55%

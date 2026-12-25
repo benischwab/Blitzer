@@ -4357,7 +4357,7 @@
 "p_over": 0.4599
 },
 "401909098": {
-"p_home": 0.6782,
+"p_home": 0.6781,
 "margin": 6.83,
 "total": 226.59,
 "matchup": "MIA @ BOS",
@@ -4372,15 +4372,15 @@
 "401909099": {
 "p_home": 0.5263,
 "margin": 0.2,
-"total": 219.49,
+"total": 218.79,
 "matchup": "PHI @ LAL",
 "home": "LAL",
 "away": "PHI",
 "day": "2026-12-25",
 "home_spread": 1.5,
 "p_cover": 0.5521,
-"line_total": 220.5,
-"p_over": 0.4782
+"line_total": 219.5,
+"p_over": 0.4846
 },
 "401909100": {
 "p_home": 0.6088,

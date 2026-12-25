@@ -1,18 +1,6 @@
 # NBA-Tipps für die Nacht 25.12.–26.12.2026
 
-Stand: Fr 25.12. 03:29 Uhr · 5 Spiele · Datenbasis: 453 Saisonspiele · Heimvorteil 1.3 Pkt · Liga-Schnitt 112.4 Pkt/Team
-
-## Änderungen seit dem letzten Bericht
-- PHI @ LAL: Luka Doncic fällt NEU aus
-- PHI @ LAL: Handicap LAL -3.5 → +1.5
-- PHI @ LAL: Total 223.5 → 220.5
-- PHI @ LAL: Sieg LAL 64% → 53%
-- DEN @ GS: DeMar DeRozan fällt NEU aus
-- DEN @ GS: Draymond Green fällt NEU aus
-- DEN @ GS: Spencer Jones fällt NEU aus
-- DEN @ GS: Total 236.5 → 233.5
-- Neue Tipps: LAL +1.5 (PHI @ LAL)
-- Gestrichen: Sieg LAL (PHI @ LAL); LAL -3.5 (PHI @ LAL)
+Stand: Fr 25.12. 04:15 Uhr · 5 Spiele · Datenbasis: 453 Saisonspiele · Heimvorteil 1.3 Pkt · Liga-Schnitt 112.4 Pkt/Team
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -139,10 +127,10 @@ _BOS out: Amari Williams*_ (* = Meldung der letzten 24 h)
 
 ### PHI @ LAL — Fr 23:00 Uhr
 **Sieg:** LAL 53% (faire Quote 1.90) · PHI 47% (2.11) — Markt LAL 49%
-**Prognose:** LAL 109.8 – PHI 109.6 (Diff. LAL +0.2, Total 219.5)
+**Prognose:** LAL 109.5 – PHI 109.3 (Diff. LAL +0.2, Total 218.8)
 **Handicap** LAL +1.5: LAL deckt 55% · PHI -1.5 deckt 45%
-**Over/Under 220.5:** Over 48% (2.09) · Under 52% (1.92)
-**Total-Faustregel:** Over lohnt bis 215.5 · Under lohnt ab 223.5 (≥57%)
+**Over/Under 219.5:** Over 48% (2.06) · Under 52% (1.94)
+**Total-Faustregel:** Over lohnt bis 215.5 · Under lohnt ab 222.5 (≥57%)
 **Form (letzte 5):** LAL SSSSN (+1.0) · PHI NNSNN (-17.0)
 _LAL out: Luka Doncic* · PHI out: Joel Embiid, Ariel Hukporti · PHI fraglich: Adem Bona*, LeBron James*_ (* = Meldung der letzten 24 h)
 > 📰 Lakers' Luka Doncic out with quad injury for Christmas Day clash with Sixers

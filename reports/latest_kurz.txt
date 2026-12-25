@@ -1,13 +1,3 @@
-ÄNDERUNGEN:
-• PHI @ LAL: Luka Doncic fällt NEU aus
-• PHI @ LAL: Handicap LAL -3.5 → +1.5
-• PHI @ LAL: Total 223.5 → 220.5
-• PHI @ LAL: Sieg LAL 64% → 53%
-• DEN @ GS: DeMar DeRozan fällt NEU aus
-• DEN @ GS: Draymond Green fällt NEU aus
-• DEN @ GS: Spencer Jones fällt NEU aus
-• DEN @ GS: Total 236.5 → 233.5
-
 TIPPS (ab Mindestquote):
 • LAL +1.5 (PHI @ LAL) 55% – ab 1.87
 • Under 223.5 (OKC @ MIN) 55% – ab 1.87
@@ -16,6 +6,6 @@ TIPPS (ab Mindestquote):
 
 18:00 SA@NY: SA 66% · U213.5 54%
 20:30 MIA@BOS: BOS 68% · O226.5 50%
-23:00 PHI@LAL: LAL 53% · U220.5 52%
+23:00 PHI@LAL: LAL 53% · U219.5 52%
 02:00 OKC@MIN: MIN 61% · U223.5 55%
 04:30 DEN@GS: DEN 59% · U233.5 54%

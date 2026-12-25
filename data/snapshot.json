@@ -1,36 +1,4 @@
 {
-"401909097": {
-"matchup": "SA @ NY",
-"home": "NY",
-"away": "SA",
-"out": [
-"De'Aaron Fox",
-"Jayden Quaintance",
-"Jordan Clarkson",
-"Keldon Johnson",
-"Landry Shamet",
-"Miles McBride",
-"Mohamed Diawara"
-],
-"dtd": [
-"Maliq Brown"
-],
-"spread": 5.5,
-"total": 213.5,
-"p_home": 0.3408
-},
-"401909098": {
-"matchup": "MIA @ BOS",
-"home": "BOS",
-"away": "MIA",
-"out": [
-"Amari Williams"
-],
-"dtd": [],
-"spread": -6.5,
-"total": 226.5,
-"p_home": 0.6781
-},
 "401909099": {
 "matchup": "PHI @ LAL",
 "home": "LAL",
@@ -41,12 +9,11 @@
 "Luka Doncic"
 ],
 "dtd": [
-"Adem Bona",
 "LeBron James"
 ],
-"spread": 1.5,
+"spread": -1.5,
 "total": 219.5,
-"p_home": 0.5263
+"p_home": 0.5463
 },
 "401909100": {
 "matchup": "OKC @ MIN",
@@ -62,15 +29,14 @@
 "Jalen Williams",
 "Jaylin Williams",
 "Joan Beringer",
+"Jonathan Kuminga",
 "Terrence Shannon Jr.",
 "Thomas Sorber"
 ],
-"dtd": [
-"Jonathan Kuminga"
-],
-"spread": -5.5,
+"dtd": [],
+"spread": -4.5,
 "total": 223.5,
-"p_home": 0.6088
+"p_home": 0.5579
 },
 "401909101": {
 "matchup": "DEN @ GS",
@@ -83,6 +49,7 @@
 "Jimmy Butler III",
 "Kristaps Porzingis",
 "Moses Moody",
+"Rui Hachimura",
 "Spencer Jones",
 "Trevon Brazile"
 ],
@@ -90,12 +57,14 @@
 "Stephen Curry"
 ],
 "spread": 4.5,
-"total": 233.5,
-"p_home": 0.4086
+"total": 235.5,
+"p_home": 0.4217
 },
 "_tips": [
-"LAL +1.5 (PHI @ LAL)",
-"Under 223.5 (OKC @ MIN)"
+"Under 223.5 (OKC @ MIN)",
+"OKC +4.5 (OKC @ MIN)",
+"Under 235.5 (DEN @ GS)",
+"GS +4.5 (DEN @ GS)"
 ],
 "_game_day": "2026-12-25"
 }

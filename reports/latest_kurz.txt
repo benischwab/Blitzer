@@ -1,11 +1,8 @@
 TIPPS (ab Mindestquote):
-• LAL +1.5 (PHI @ LAL) 55% – ab 1.87
-• Under 223.5 (OKC @ MIN) 55% – ab 1.87
-• 2er-Kombi: Sieg BOS + Sieg SA – 45%, ab 2.30
-• 3er-Kombi: Sieg BOS + Sieg SA + Sieg MIN – 27%, ab 3.78
+• Under 223.5 (OKC @ MIN) 57% – ab 1.79
+• OKC +4.5 (OKC @ MIN) 57% – ab 1.80
+• Under 235.5 (DEN @ GS) 56% – ab 1.83
 
-18:00 SA@NY: SA 66% · U213.5 54%
-20:30 MIA@BOS: BOS 68% · O226.5 50%
-23:00 PHI@LAL: LAL 53% · U219.5 52%
-02:00 OKC@MIN: MIN 61% · U223.5 55%
-04:30 DEN@GS: DEN 59% · U233.5 54%
+23:00 PHI@LAL: LAL 55% · U219.5 52%
+02:00 OKC@MIN: MIN 56% · U223.5 57%
+04:30 DEN@GS: DEN 58% · U235.5 56%

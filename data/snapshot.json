@@ -1,20 +1,4 @@
 {
-"401909099": {
-"matchup": "PHI @ LAL",
-"home": "LAL",
-"away": "PHI",
-"out": [
-"Ariel Hukporti",
-"Joel Embiid",
-"Luka Doncic"
-],
-"dtd": [
-"LeBron James"
-],
-"spread": -1.5,
-"total": 219.5,
-"p_home": 0.5463
-},
 "401909100": {
 "matchup": "OKC @ MIN",
 "home": "MIN",
@@ -36,7 +20,7 @@
 "dtd": [],
 "spread": -4.5,
 "total": 223.5,
-"p_home": 0.5579
+"p_home": 0.5517
 },
 "401909101": {
 "matchup": "DEN @ GS",

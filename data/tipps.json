@@ -4346,15 +4346,15 @@
 "401909097": {
 "p_home": 0.3408,
 "margin": -5.7,
-"total": 211.63,
+"total": 211.64,
 "matchup": "SA @ NY",
 "home": "NY",
 "away": "SA",
 "day": "2026-12-25",
 "home_spread": 5.5,
-"p_cover": 0.4938,
+"p_cover": 0.4939,
 "line_total": 213.5,
-"p_over": 0.4598
+"p_over": 0.4599
 },
 "401909098": {
 "p_home": 0.6782,
@@ -4370,17 +4370,17 @@
 "p_over": 0.502
 },
 "401909099": {
-"p_home": 0.6397,
-"margin": 5.32,
-"total": 223.2,
+"p_home": 0.5263,
+"margin": 0.2,
+"total": 219.49,
 "matchup": "PHI @ LAL",
 "home": "LAL",
 "away": "PHI",
 "day": "2026-12-25",
-"home_spread": -3.5,
-"p_cover": 0.5557,
-"line_total": 223.5,
-"p_over": 0.4936
+"home_spread": 1.5,
+"p_cover": 0.5521,
+"line_total": 220.5,
+"p_over": 0.4782
 },
 "401909100": {
 "p_home": 0.6088,
@@ -4396,17 +4396,17 @@
 "p_over": 0.4491
 },
 "401909101": {
-"p_home": 0.4282,
-"margin": -2.88,
-"total": 234.32,
+"p_home": 0.4086,
+"margin": -3.15,
+"total": 231.44,
 "matchup": "DEN @ GS",
 "home": "GS",
 "away": "DEN",
 "day": "2026-12-25",
-"home_spread": 3.5,
-"p_cover": 0.519,
-"line_total": 236.5,
-"p_over": 0.453
+"home_spread": 4.5,
+"p_cover": 0.5413,
+"line_total": 233.5,
+"p_over": 0.4557
 }
 },
 "singles": {
@@ -5407,22 +5407,12 @@
 {
 "game_id": "401909099",
 "matchup": "PHI @ LAL",
-"market": "ml",
-"side": "LAL",
-"line": null,
-"p": 0.6397,
-"dk": 1.617283950617284,
-"label": "Sieg LAL"
-},
-{
-"game_id": "401909099",
-"matchup": "PHI @ LAL",
 "market": "spread",
 "side": "LAL",
-"line": -3.5,
-"p": 0.5557,
+"line": 1.5,
+"p": 0.5521,
 "dk": 1.8849557522123894,
-"label": "LAL -3.5"
+"label": "LAL +1.5"
 },
 {
 "game_id": "401909100",

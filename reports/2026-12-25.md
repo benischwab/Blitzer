@@ -1,15 +1,18 @@
 # NBA-Tipps für die Nacht 25.12.–26.12.2026
 
-Stand: Fr 25.12. 00:39 Uhr · 5 Spiele · Datenbasis: 453 Saisonspiele · Heimvorteil 1.3 Pkt · Liga-Schnitt 112.4 Pkt/Team
+Stand: Fr 25.12. 03:29 Uhr · 5 Spiele · Datenbasis: 453 Saisonspiele · Heimvorteil 1.3 Pkt · Liga-Schnitt 112.4 Pkt/Team
 
 ## Änderungen seit dem letzten Bericht
-- OKC @ MIN: Bones Hyland fällt NEU aus
-- OKC @ MIN: Donte DiVincenzo fällt NEU aus
-- OKC @ MIN: Terrence Shannon Jr. fällt NEU aus
-- OKC @ MIN: Alex Caruso wieder dabei / nicht mehr out
-- OKC @ MIN: Total 225.5 → 223.5
-- OKC @ MIN: Sieg MIN 67% → 61%
-- Neue Tipps: Under 223.5 (OKC @ MIN)
+- PHI @ LAL: Luka Doncic fällt NEU aus
+- PHI @ LAL: Handicap LAL -3.5 → +1.5
+- PHI @ LAL: Total 223.5 → 220.5
+- PHI @ LAL: Sieg LAL 64% → 53%
+- DEN @ GS: DeMar DeRozan fällt NEU aus
+- DEN @ GS: Draymond Green fällt NEU aus
+- DEN @ GS: Spencer Jones fällt NEU aus
+- DEN @ GS: Total 236.5 → 233.5
+- Neue Tipps: LAL +1.5 (PHI @ LAL)
+- Gestrichen: Sieg LAL (PHI @ LAL); LAL -3.5 (PHI @ LAL)
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -19,9 +22,9 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 
 | Tipp | Spiel | Chance | DK-Quote | EV (DK) | Mindestquote |
 |---|---|---|---|---|---|
-| Sieg LAL | PHI @ LAL | 64% | 1.62 | +3.5% | **1.61** |
-| LAL -3.5 | PHI @ LAL | 56% | 1.88 | +4.7% | **1.85** |
+| LAL +1.5 | PHI @ LAL | 55% | 1.88 | +4.1% | **1.87** |
 | Under 223.5 | OKC @ MIN | 55% | 1.91 | +5.2% | **1.87** |
+| Sieg BOS | MIA @ BOS | 68% | 1.44 | -2.6% | **1.52** | _(nur mit besserer Quote)_
 
 **Sichere 2er-Kombi**
 - Sieg BOS (MIA @ BOS) — 68%, DK 1.44
@@ -31,8 +34,8 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 **3er-Kombi (höhere Quote)**
 - Sieg BOS (MIA @ BOS) — 68%, DK 1.44
 - Sieg SA (SA @ NY) — 66%, DK 1.46
-- Sieg LAL (PHI @ LAL) — 64%, DK 1.62
-- **Trefferchance 29%** · DK-Quote 3.40 (-2.8%) · **lohnt ab Sporttip-Gesamtquote 3.60** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
+- Sieg MIN (OKC @ MIN) — 61%, DK 1.47
+- **Trefferchance 27%** · DK-Quote 3.09 (-15.9%) · **lohnt ab Sporttip-Gesamtquote 3.78** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
 
 **Sichere Spieler-Linien** (konstanteste Spieler, Chance ≈ 75 %)
 - Giannis Antetokounmpo (MIA, MIA @ BOS): über 36.5 P+R+A — 77% · lohnt ab Quote **1.33**
@@ -45,12 +48,12 @@ _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. L
 
 ## Auffälligkeiten (eigenes Modell ≠ Buchmacher)
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
-- PHI @ LAL: Handicap LAL -3.5 — Modell 66%
-- PHI @ LAL: Sieg LAL — Modell 75% vs. Markt 59%
+- PHI @ LAL: Handicap LAL +1.5 — Modell 65%
 - OKC @ MIN: Sieg OKC — Modell 50% vs. Markt 35%
 - OKC @ MIN: Under 223.5 — Modell-Total 215.6 (65%)
 - OKC @ MIN: Handicap OKC +5.5 — Modell 64%
-- DEN @ GS: Under 236.5 — Modell-Total 229.2 (64%)
+- DEN @ GS: Sieg GS — Modell 50% vs. Markt 37%
+- DEN @ GS: Under 233.5 — Modell-Total 226.6 (63%)
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 225/343 richtig (66%), Brier 0.218
@@ -98,8 +101,8 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 **Total-Faustregel:** Over lohnt bis 207.5 · Under lohnt ab 215.5 (≥57%)
 **Form (letzte 5):** NY SSNNN (-3.2) · SA SNSSS (+8.2)
 _NY out: Miles McBride*, Landry Shamet*, Jordan Clarkson*, Mohamed Diawara · SA out: Jayden Quaintance, De'Aaron Fox, Keldon Johnson · SA fraglich: Maliq Brown_ (* = Meldung der letzten 24 h)
+> 📰 Knicks lock up Karl-Anthony Towns with four-year, $220 million extension
 > 📰 Vincent Goodwill: 'The vibes have been bad' for Knicks
-> 📰 NBA on Christmas Day: Key storylines, bold predictions, fantasy stats and more
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
@@ -135,22 +138,22 @@ _BOS out: Amari Williams*_ (* = Meldung der letzten 24 h)
 | Davion Mitchell (MIA) | 35 | 13.1 (11.5 / 13.5) | 2.9 | 9.1 | 1.5 | 25.0 |
 
 ### PHI @ LAL — Fr 23:00 Uhr
-**Sieg:** LAL 64% (faire Quote 1.56) · PHI 36% (2.78) — Markt LAL 59%
-**Prognose:** LAL 114.3 – PHI 108.9 (Diff. LAL +5.3, Total 223.2)
-**Handicap** LAL -3.5: LAL deckt 56% · PHI +3.5 deckt 44%
-**Over/Under 223.5:** Over 49% (2.03) · Under 51% (1.97)
-**Total-Faustregel:** Over lohnt bis 219.5 · Under lohnt ab 226.5 (≥57%)
+**Sieg:** LAL 53% (faire Quote 1.90) · PHI 47% (2.11) — Markt LAL 49%
+**Prognose:** LAL 109.8 – PHI 109.6 (Diff. LAL +0.2, Total 219.5)
+**Handicap** LAL +1.5: LAL deckt 55% · PHI -1.5 deckt 45%
+**Over/Under 220.5:** Over 48% (2.09) · Under 52% (1.92)
+**Total-Faustregel:** Over lohnt bis 215.5 · Under lohnt ab 223.5 (≥57%)
 **Form (letzte 5):** LAL SSSSN (+1.0) · PHI NNSNN (-17.0)
-_LAL fraglich: Luka Doncic* · PHI out: Joel Embiid, Ariel Hukporti · PHI fraglich: LeBron James*_ (* = Meldung der letzten 24 h)
+_LAL out: Luka Doncic* · PHI out: Joel Embiid, Ariel Hukporti · PHI fraglich: Adem Bona*, LeBron James*_ (* = Meldung der letzten 24 h)
+> 📰 Lakers' Luka Doncic out with quad injury for Christmas Day clash with Sixers
 > 📰 Sources: 76ers' Jaylen Brown partners with ANTA to power 741
-> 📰 David Dennis Jr.: 'Joel Embiid looks like a shell of himself'
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
-| Luka Doncic (LAL) | 35 | 35.2 (32.5 / 36.5) | 6.0 | 7.9 | 4.7 | 49.0 |
 | Austin Reaves (LAL) | 36 | 25.5 (22.5 / 26.5) | 4.3 | 5.5 | 2.5 | 35.2 |
 | Quentin Grimes (LAL) | 29 | 12.9 (8.5 / 12.5) | 3.1 | 3.0 | 2.0 | 19.0 |
 | Walker Kessler (LAL) | 32 | 11.2 (9.5 / 11.5) | 11.5 | 2.2 | 0.0 | 24.8 |
+| Jake LaRavia (LAL) | 28 | 7.8 (5.5 / 8.5) | 4.2 | 1.9 | 1.1 | 13.9 |
 | Tyrese Maxey (PHI) | 34 | 22.1 (19.5 / 23.5) | 3.2 | 4.4 | 1.6 | 29.7 |
 | LeBron James (PHI) | 33 | 18.6 (16.5 / 19.5) | 5.9 | 6.4 | 2.4 | 30.9 |
 | VJ Edgecombe (PHI) | 35 | 12.3 (9.5 / 12.5) | 4.8 | 4.8 | 1.4 | 21.9 |
@@ -179,15 +182,15 @@ _MIN out: Donte DiVincenzo*, Terrence Shannon Jr.*, Bones Hyland*, Joan Beringer
 | Kenrich Williams (OKC) | 26 | 10.0 (8.5 / 10.5) | 4.4 | 2.0 | 1.7 | 16.4 |
 
 ### DEN @ GS — Sa 04:30 Uhr
-**Sieg:** GS 43% (faire Quote 2.34) · DEN 57% (1.75) — Markt GS 41%
-**Prognose:** GS 115.7 – DEN 118.6 (Diff. DEN +2.9, Total 234.3)
-**Handicap** GS +3.5: GS deckt 52% · DEN -3.5 deckt 48%
-**Over/Under 236.5:** Over 45% (2.21) · Under 55% (1.83)
-**Total-Faustregel:** Over lohnt bis 230.5 · Under lohnt ab 238.5 (≥57%)
+**Sieg:** GS 41% (faire Quote 2.45) · DEN 59% (1.69) — Markt GS 37%
+**Prognose:** GS 114.1 – DEN 117.3 (Diff. DEN +3.2, Total 231.4)
+**Handicap** GS +4.5: GS deckt 54% · DEN -4.5 deckt 46%
+**Over/Under 233.5:** Over 46% (2.19) · Under 54% (1.84)
+**Total-Faustregel:** Over lohnt bis 227.5 · Under lohnt ab 235.5 (≥57%)
 **Form (letzte 5):** GS NNSNN (-5.2) · DEN SNNSS (+10.8)
-_GS out: De'Anthony Melton, Moses Moody, Jimmy Butler III, Kristaps Porzingis · DEN out: Trevon Brazile_
+_GS out: De'Anthony Melton*, Draymond Green*, Moses Moody, Jimmy Butler III, Kristaps Porzingis · GS fraglich: Stephen Curry* · DEN out: Spencer Jones*, Trevon Brazile*, DeMar DeRozan*_ (* = Meldung der letzten 24 h)
+> 📰 Sources: DeMar DeRozan, Nuggets exploring split amid frustration over his role
 > 📰 Stephen Curry plays through elbow injury as Warriors lose to Clippers
-> 📰 NBA on Christmas Day: Key storylines, bold predictions, fantasy stats and more
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|

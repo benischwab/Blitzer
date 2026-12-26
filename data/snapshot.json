@@ -1,25 +1,144 @@
 {
-"401909101": {
-"matchup": "DEN @ GS",
-"home": "GS",
-"away": "DEN",
+"401910188": {
+"matchup": "CHA @ ATL",
+"home": "ATL",
+"away": "CHA",
 "out": [
-"De'Anthony Melton",
-"DeMar DeRozan",
-"Jimmy Butler III",
-"Kristaps Porzingis",
-"Moses Moody",
-"Rui Hachimura",
-"Spencer Jones",
-"Trevon Brazile"
+"Aaron Wiggins",
+"Asa Newell",
+"CJ McCollum",
+"Coby White",
+"Grayson Allen",
+"Henri Veesaar",
+"Jalen Johnson",
+"Kon Knueppel",
+"Mouhamed Gueye",
+"Moussa Diabate"
 ],
 "dtd": [],
-"spread": 3.5,
-"total": 236.5,
-"p_home": 0.4535
+"spread": -5.5,
+"total": 211.5,
+"p_home": 0.6888
 },
-"_tips": [
-"Under 236.5 (DEN @ GS)"
+"401910189": {
+"matchup": "IND @ UTAH",
+"home": "UTAH",
+"away": "IND",
+"out": [
+"Ben Sheppard",
+"Darryn Peterson",
+"Josh Green",
+"Quenton Jackson",
+"Tyrese Haliburton"
 ],
-"_game_day": "2026-12-25"
+"dtd": [
+"Jusuf Nurkic",
+"Lauri Markkanen"
+],
+"spread": 2.5,
+"total": 232.5,
+"p_home": 0.4167
+},
+"401910190": {
+"matchup": "NO @ BKN",
+"home": "BKN",
+"away": "NO",
+"out": [
+"Nolan Traore"
+],
+"dtd": [],
+"spread": -2.5,
+"total": 223.5,
+"p_home": 0.5725
+},
+"401910191": {
+"matchup": "TOR @ ORL",
+"home": "ORL",
+"away": "TOR",
+"out": [
+"Franz Wagner",
+"Goga Bitadze",
+"Izaiyah Nelson",
+"Jakob Poeltl",
+"Jase Richardson",
+"Jonathan Isaac",
+"Kawhi Leonard",
+"Noah Penda",
+"Paolo Banchero",
+"Scottie Barnes",
+"Trayce Jackson-Davis"
+],
+"dtd": [
+"Jamison Battle"
+],
+"spread": -3.5,
+"total": 215.5,
+"p_home": 0.6105
+},
+"401910192": {
+"matchup": "DET @ CHI",
+"home": "CHI",
+"away": "DET",
+"out": [
+"Cade Cunningham",
+"Caleb Wilson",
+"Jalen Duren",
+"Jalen Smith",
+"Patrick Williams",
+"Taurean Prince"
+],
+"dtd": [
+"Noa Essengue"
+],
+"spread": 4.5,
+"total": 225.5,
+"p_home": 0.3896
+},
+"401910193": {
+"matchup": "PHX @ DAL",
+"home": "DAL",
+"away": "PHX",
+"out": [
+"Collin Gillespie",
+"Dereck Lively II",
+"Dillon Brooks",
+"Jett Howard",
+"Koa Peat",
+"Kyrie Irving",
+"Mark Williams",
+"P.J. Washington",
+"Tarik Biberovic"
+],
+"dtd": [
+"Naji Marshall",
+"Tobi Lawal"
+],
+"spread": -2.5,
+"total": 220.5,
+"p_home": 0.5965
+},
+"401910194": {
+"matchup": "MEM @ LAC",
+"home": "LAC",
+"away": "MEM",
+"out": [
+"Bradley Beal",
+"Darius Garland",
+"GG Jackson",
+"Isaiah Jackson",
+"Jordan Miller",
+"Karim Lopez",
+"Quinten Post",
+"Richie Saunders",
+"Ty Jerome"
+],
+"dtd": [
+"Lawson Lovering"
+],
+"spread": 9.5,
+"total": 221.5,
+"p_home": 0.2354
+},
+"_tips": [],
+"_game_day": "2026-12-26"
 }

@@ -1,6 +1,10 @@
 # NBA-Tipps für die Nacht 25.12.–26.12.2026
 
-Stand: Sa 26.12. 00:29 Uhr · 2 Spiele · Datenbasis: 453 Saisonspiele · Heimvorteil 1.3 Pkt · Liga-Schnitt 112.4 Pkt/Team
+Stand: Sa 26.12. 03:17 Uhr · 1 Spiele · Datenbasis: 453 Saisonspiele · Heimvorteil 1.3 Pkt · Liga-Schnitt 112.4 Pkt/Team
+
+## Änderungen seit dem letzten Bericht
+- Neue Tipps: Under 236.5 (DEN @ GS)
+- Gestrichen: Under 223.5 (OKC @ MIN); OKC +4.5 (OKC @ MIN); Under 235.5 (DEN @ GS); GS +4.5 (DEN @ GS)
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -10,10 +14,8 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 
 | Tipp | Spiel | Chance | DK-Quote | EV (DK) | Mindestquote |
 |---|---|---|---|---|---|
-| Under 223.5 | OKC @ MIN | 57% | 1.93 | +10.6% | **1.79** |
-| OKC +4.5 | OKC @ MIN | 57% | 1.88 | +7.6% | **1.80** |
-| Under 235.5 | DEN @ GS | 56% | 1.93 | +9.0% | **1.83** |
-| GS +4.5 | DEN @ GS | 55% | 1.91 | +5.1% | **1.87** |
+| Under 236.5 | DEN @ GS | 57% | 1.91 | +8.8% | **1.81** |
+| Sieg DEN | DEN @ GS | 55% | 1.65 | -9.4% | **1.87** | _(nur mit besserer Quote)_
 
 **Sichere 2er-Kombi**
 - Keine passende Kombi heute.
@@ -22,22 +24,19 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 - Keine passende Kombi heute.
 
 **Sichere Spieler-Linien** (konstanteste Spieler, Chance ≈ 75 %)
-- Shai Gilgeous-Alexander (OKC, OKC @ MIN): über 31.5 P+R+A — 78% · lohnt ab Quote **1.32**
 - Nikola Jokic (DEN, DEN @ GS): über 32.5 P+R+A — 76% · lohnt ab Quote **1.36**
-- Jared McCain (OKC, OKC @ MIN): über 16.5 P+R+A — 78% · lohnt ab Quote **1.32**
 - Brandin Podziemski (GS, DEN @ GS): über 20.5 P+R+A — 78% · lohnt ab Quote **1.32**
-- Kenrich Williams (OKC, OKC @ MIN): über 11.5 P+R+A — 81% · lohnt ab Quote **1.27**
+- Jamal Murray (DEN, DEN @ GS): über 27.5 P+R+A — 76% · lohnt ab Quote **1.36**
+- Yaxel Lendeborg (GS, DEN @ GS): über 20.5 P+R+A — 77% · lohnt ab Quote **1.33**
+- Stephen Curry (GS, DEN @ GS): über 27.5 P+R+A — 76% · lohnt ab Quote **1.35**
 
 _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. Lieber 2er als 4er+, und nur, wenn die Sporttip-Gesamtquote über der Mindestquote liegt._
 
 ## Auffälligkeiten (eigenes Modell ≠ Buchmacher)
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
-- OKC @ MIN: Sieg OKC — Modell 59% vs. Markt 39%
-- OKC @ MIN: Handicap OKC +4.5 — Modell 71%
-- OKC @ MIN: Under 223.5 — Modell-Total 212.0 (71%)
-- DEN @ GS: Under 235.5 — Modell-Total 225.7 (68%)
-- DEN @ GS: Sieg GS — Modell 53% vs. Markt 38%
-- DEN @ GS: Handicap GS +4.5 — Modell 65%
+- DEN @ GS: Under 236.5 — Modell-Total 225.7 (70%)
+- DEN @ GS: Handicap GS +3.5 — Modell 62%
+- DEN @ GS: Sieg GS — Modell 53% vs. Markt 42%
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 225/343 richtig (66%), Brier 0.218
@@ -77,38 +76,16 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 
 ## Spiele
 
-### OKC @ MIN — Sa 02:00 Uhr
-**Sieg:** MIN 55% (faire Quote 1.81) · OKC 45% (2.23) — Markt MIN 61%
-**Prognose:** MIN 111.1 – OKC 109.0 (Diff. MIN +2.1, Total 220.0)
-**Handicap** MIN -4.5: MIN deckt 43% · OKC +4.5 deckt 57%
-**Over/Under 223.5:** Over 43% (2.35) · Under 57% (1.74)
-**Total-Faustregel:** Over lohnt bis 216.5 · Under lohnt ab 223.5 (≥57%)
-**Form (letzte 5):** MIN SNNNS (-2.4) · OKC SNSNS (+1.8)
-_MIN out: Jonathan Kuminga*, Donte DiVincenzo, Terrence Shannon Jr., Bones Hyland, Joan Beringer, Anthony Edwards · OKC out: Jaylin Williams, Ajay Mitchell, Jalen Williams, Thomas Sorber, Cason Wallace, Chet Holmgren_ (* = Meldung der letzten 24 h)
-> 📰 NBA Christmas Day: LeBron James, Victor Wembanyama headline top arrivals
-> 📰 NBA Christmas games: Reasons for hope, concern for 10 contenders
-
-| Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
-|---|---|---|---|---|---|---|
-| LaMelo Ball (MIN) | 31 | 20.4 (16.5 / 21.5) | 4.6 | 7.1 | 3.6 | 32.2 |
-| Ayo Dosunmu (MIN) | 35 | 17.7 (14.5 / 18.5) | 3.9 | 3.6 | 1.9 | 25.2 |
-| Jaden McDaniels (MIN) | 35 | 16.1 (13.5 / 16.5) | 6.7 | 3.8 | 1.4 | 26.5 |
-| Rudy Gobert (MIN) | 32 | 11.1 (8.5 / 11.5) | 10.4 | 2.7 | 0.0 | 24.3 |
-| Shai Gilgeous-Alexander (OKC) | 35 | 29.0 (26.5 / 30.5) | 4.1 | 5.3 | 1.9 | 38.6 |
-| Jared McCain (OKC) | 30 | 17.4 (15.5 / 18.5) | 2.8 | 1.9 | 2.8 | 22.1 |
-| Aday Mara (OKC) | 26 | 13.6 (10.5 / 14.5) | 8.2 | 2.9 | 0.0 | 24.7 |
-| Kenrich Williams (OKC) | 26 | 10.0 (8.5 / 10.5) | 4.4 | 2.0 | 1.7 | 16.4 |
-
 ### DEN @ GS — Sa 04:30 Uhr
-**Sieg:** GS 42% (faire Quote 2.37) · DEN 58% (1.73) — Markt GS 38%
-**Prognose:** GS 114.8 – DEN 117.7 (Diff. DEN +2.9, Total 232.5)
-**Handicap** GS +4.5: GS deckt 55% · DEN -4.5 deckt 45%
-**Over/Under 235.5:** Over 44% (2.29) · Under 56% (1.77)
-**Total-Faustregel:** Over lohnt bis 228.5 · Under lohnt ab 236.5 (≥57%)
+**Sieg:** GS 45% (faire Quote 2.23) · DEN 55% (1.82) — Markt GS 42%
+**Prognose:** GS 115.5 – DEN 117.7 (Diff. DEN +2.2, Total 233.2)
+**Handicap** GS +3.5: GS deckt 54% · DEN -3.5 deckt 46%
+**Over/Under 236.5:** Over 43% (2.32) · Under 57% (1.75)
+**Total-Faustregel:** Over lohnt bis 229.5 · Under lohnt ab 237.5 (≥57%)
 **Form (letzte 5):** GS NNSNN (-5.2) · DEN SNNSS (+10.8)
-_GS out: De'Anthony Melton*, Draymond Green*, Moses Moody, Jimmy Butler III, Kristaps Porzingis · GS fraglich: Stephen Curry* · DEN out: Rui Hachimura*, Spencer Jones*, Trevon Brazile*, DeMar DeRozan*_ (* = Meldung der letzten 24 h)
-> 📰 NBA Christmas Day: LeBron James, Victor Wembanyama headline top arrivals
+_GS out: De'Anthony Melton, Draymond Green, Moses Moody, Jimmy Butler III, Kristaps Porzingis · GS fraglich: Stephen Curry · DEN out: Rui Hachimura*, Spencer Jones, Trevon Brazile, DeMar DeRozan_ (* = Meldung der letzten 24 h)
 > 📰 NBA Christmas games: Reasons for hope, concern for 10 contenders
+> 📰 NBA Christmas Day: LeBron James, Victor Wembanyama headline top arrivals
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|

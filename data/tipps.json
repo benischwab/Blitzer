@@ -4396,17 +4396,17 @@
 "p_over": 0.4258
 },
 "401909101": {
-"p_home": 0.4217,
-"margin": -2.86,
-"total": 232.55,
+"p_home": 0.4492,
+"margin": -2.16,
+"total": 233.25,
 "matchup": "DEN @ GS",
 "home": "GS",
 "away": "DEN",
 "day": "2026-12-25",
-"home_spread": 4.5,
-"p_cover": 0.5503,
-"line_total": 235.5,
-"p_over": 0.4366
+"home_spread": 3.5,
+"p_cover": 0.5412,
+"line_total": 236.5,
+"p_over": 0.4302
 }
 },
 "singles": {
@@ -5429,20 +5429,10 @@
 "matchup": "DEN @ GS",
 "market": "total",
 "side": "under",
-"line": 235.5,
-"p": 0.5634,
-"dk": 1.9345794392523366,
-"label": "Under 235.5"
-},
-{
-"game_id": "401909101",
-"matchup": "DEN @ GS",
-"market": "spread",
-"side": "GS",
-"line": 4.5,
-"p": 0.5503,
+"line": 236.5,
+"p": 0.5698,
 "dk": 1.9090909090909092,
-"label": "GS +4.5"
+"label": "Under 236.5"
 }
 ]
 },

@@ -1,27 +1,4 @@
 {
-"401909100": {
-"matchup": "OKC @ MIN",
-"home": "MIN",
-"away": "OKC",
-"out": [
-"Ajay Mitchell",
-"Anthony Edwards",
-"Bones Hyland",
-"Cason Wallace",
-"Chet Holmgren",
-"Donte DiVincenzo",
-"Jalen Williams",
-"Jaylin Williams",
-"Joan Beringer",
-"Jonathan Kuminga",
-"Terrence Shannon Jr.",
-"Thomas Sorber"
-],
-"dtd": [],
-"spread": -4.5,
-"total": 223.5,
-"p_home": 0.5517
-},
 "401909101": {
 "matchup": "DEN @ GS",
 "home": "GS",
@@ -40,15 +17,12 @@
 "dtd": [
 "Stephen Curry"
 ],
-"spread": 4.5,
-"total": 235.5,
-"p_home": 0.4217
+"spread": 3.5,
+"total": 236.5,
+"p_home": 0.4492
 },
 "_tips": [
-"Under 223.5 (OKC @ MIN)",
-"OKC +4.5 (OKC @ MIN)",
-"Under 235.5 (DEN @ GS)",
-"GS +4.5 (DEN @ GS)"
+"Under 236.5 (DEN @ GS)"
 ],
 "_game_day": "2026-12-25"
 }

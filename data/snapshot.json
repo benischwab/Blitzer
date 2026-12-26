@@ -6,7 +6,6 @@
 "out": [
 "De'Anthony Melton",
 "DeMar DeRozan",
-"Draymond Green",
 "Jimmy Butler III",
 "Kristaps Porzingis",
 "Moses Moody",
@@ -14,12 +13,10 @@
 "Spencer Jones",
 "Trevon Brazile"
 ],
-"dtd": [
-"Stephen Curry"
-],
+"dtd": [],
 "spread": 3.5,
 "total": 236.5,
-"p_home": 0.4492
+"p_home": 0.4535
 },
 "_tips": [
 "Under 236.5 (DEN @ GS)"

@@ -1,44 +1,4 @@
 {
-"401910188": {
-"matchup": "CHA @ ATL",
-"home": "ATL",
-"away": "CHA",
-"out": [
-"Aaron Wiggins",
-"Asa Newell",
-"CJ McCollum",
-"Coby White",
-"Grayson Allen",
-"Henri Veesaar",
-"Jalen Johnson",
-"Kon Knueppel",
-"Mouhamed Gueye",
-"Moussa Diabate"
-],
-"dtd": [],
-"spread": -5.5,
-"total": 211.5,
-"p_home": 0.6888
-},
-"401910189": {
-"matchup": "IND @ UTAH",
-"home": "UTAH",
-"away": "IND",
-"out": [
-"Ben Sheppard",
-"Darryn Peterson",
-"Josh Green",
-"Quenton Jackson",
-"Tyrese Haliburton"
-],
-"dtd": [
-"Jusuf Nurkic",
-"Lauri Markkanen"
-],
-"spread": 2.5,
-"total": 232.5,
-"p_home": 0.4167
-},
 "401910190": {
 "matchup": "NO @ BKN",
 "home": "BKN",
@@ -48,8 +8,8 @@
 ],
 "dtd": [],
 "spread": -2.5,
-"total": 223.5,
-"p_home": 0.5725
+"total": 222.5,
+"p_home": 0.5857
 },
 "401910191": {
 "matchup": "TOR @ ORL",
@@ -72,8 +32,8 @@
 "Jamison Battle"
 ],
 "spread": -3.5,
-"total": 215.5,
-"p_home": 0.6105
+"total": 216.5,
+"p_home": 0.6178
 },
 "401910192": {
 "matchup": "DET @ CHI",
@@ -115,7 +75,7 @@
 ],
 "spread": -2.5,
 "total": 220.5,
-"p_home": 0.5965
+"p_home": 0.6026
 },
 "401910194": {
 "matchup": "MEM @ LAC",
@@ -136,7 +96,7 @@
 "Lawson Lovering"
 ],
 "spread": 9.5,
-"total": 221.5,
+"total": 222.5,
 "p_home": 0.2354
 },
 "_tips": [],

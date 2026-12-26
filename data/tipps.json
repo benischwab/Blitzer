@@ -4435,30 +4435,30 @@
 "p_over": 0.4591
 },
 "401910190": {
-"p_home": 0.5725,
+"p_home": 0.5857,
 "margin": 3.33,
-"total": 224.39,
+"total": 223.69,
 "matchup": "NO @ BKN",
 "home": "BKN",
 "away": "NO",
 "day": "2026-12-26",
 "home_spread": -2.5,
 "p_cover": 0.5255,
-"line_total": 223.5,
-"p_over": 0.5191
+"line_total": 222.5,
+"p_over": 0.5256
 },
 "401910191": {
-"p_home": 0.6105,
+"p_home": 0.6178,
 "margin": 4.15,
-"total": 214.11,
+"total": 214.81,
 "matchup": "TOR @ ORL",
 "home": "ORL",
 "away": "TOR",
 "day": "2026-12-26",
 "home_spread": -3.5,
 "p_cover": 0.5199,
-"line_total": 215.5,
-"p_over": 0.47
+"line_total": 216.5,
+"p_over": 0.4636
 },
 "401910192": {
 "p_home": 0.3896,
@@ -4474,7 +4474,7 @@
 "p_over": 0.504
 },
 "401910193": {
-"p_home": 0.5965,
+"p_home": 0.6026,
 "margin": 3.78,
 "total": 219.73,
 "matchup": "PHX @ DAL",
@@ -4489,15 +4489,15 @@
 "401910194": {
 "p_home": 0.2354,
 "margin": -10.05,
-"total": 220.26,
+"total": 220.96,
 "matchup": "MEM @ LAC",
 "home": "LAC",
 "away": "MEM",
 "day": "2026-12-26",
 "home_spread": 9.5,
 "p_cover": 0.4832,
-"line_total": 221.5,
-"p_over": 0.4733
+"line_total": 222.5,
+"p_over": 0.4669
 }
 },
 "singles": {

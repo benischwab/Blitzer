@@ -1,10 +1,8 @@
-• 2er-Kombi: Sieg MEM + Sieg ATL – 53%, ab 1.96
-• 3er-Kombi: Sieg MEM + Sieg ATL + Sieg ORL – 32%, ab 3.20
+• 2er-Kombi: Sieg MEM + Sieg ORL – 47%, ab 2.18
+• 3er-Kombi: Sieg MEM + Sieg ORL + Sieg DET – 29%, ab 3.57
 
-21:30 CHA@ATL: ATL 69% · U211.5 55%
-23:00 IND@UTAH: IND 58% · U232.5 54%
-00:00 NO@BKN: BKN 57% · O223.5 52%
-01:00 TOR@ORL: ORL 61% · U215.5 53%
+00:00 NO@BKN: BKN 59% · O222.5 53%
+01:00 TOR@ORL: ORL 62% · U216.5 54%
 02:00 DET@CHI: DET 61% · O225.5 50%
 02:00 PHX@DAL: DAL 60% · U220.5 52%
-04:30 MEM@LAC: MEM 76% · U221.5 53%
+04:30 MEM@LAC: MEM 76% · U222.5 53%

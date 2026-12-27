@@ -1,39 +1,4 @@
 {
-"401910192": {
-"matchup": "DET @ CHI",
-"home": "CHI",
-"away": "DET",
-"out": [
-"Cade Cunningham",
-"Jalen Duren",
-"Jalen Smith",
-"Patrick Williams",
-"Taurean Prince"
-],
-"dtd": [],
-"spread": null,
-"total": null,
-"p_home": 0.42
-},
-"401910193": {
-"matchup": "PHX @ DAL",
-"home": "DAL",
-"away": "PHX",
-"out": [
-"Dereck Lively II",
-"Dillon Brooks",
-"Jett Howard",
-"Koa Peat",
-"Kyrie Irving",
-"Mark Williams",
-"P.J. Washington",
-"Tobi Lawal"
-],
-"dtd": [],
-"spread": null,
-"total": null,
-"p_home": 0.6446
-},
 "401910194": {
 "matchup": "MEM @ LAC",
 "home": "LAC",

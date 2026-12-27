@@ -1,12 +1,6 @@
 # NBA-Tipps für die Nacht 26.12.–27.12.2026
 
-Stand: So 27.12. 02:27 Uhr · 3 Spiele · Datenbasis: 458 Saisonspiele · Heimvorteil 1.3 Pkt · Liga-Schnitt 112.3 Pkt/Team
-
-## Änderungen seit dem letzten Bericht
-- DET @ CHI: Caleb Wilson wieder dabei / nicht mehr out
-- PHX @ DAL: Tobi Lawal fällt NEU aus
-- PHX @ DAL: Collin Gillespie wieder dabei / nicht mehr out
-- PHX @ DAL: Tarik Biberovic wieder dabei / nicht mehr out
+Stand: So 27.12. 03:41 Uhr · 1 Spiele · Datenbasis: 458 Saisonspiele · Heimvorteil 1.3 Pkt · Liga-Schnitt 112.3 Pkt/Team
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -19,19 +13,17 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 | – | Noch keine Buchmacher-Linien verfügbar | | | | |
 
 **Sichere 2er-Kombi**
-- Sieg MEM (MEM @ LAC) — 77%, DK 1.25
-- Sieg DAL (PHX @ DAL) — 64%
-- **Trefferchance 50%** · DK-Quote noch nicht für alle Tipps · **lohnt ab Sporttip-Gesamtquote 2.07** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
+- Keine passende Kombi heute.
 
 **3er-Kombi (höhere Quote)**
 - Keine passende Kombi heute.
 
 **Sichere Spieler-Linien** (konstanteste Spieler, Chance ≈ 75 %)
-- Cooper Flagg (DAL, PHX @ DAL): über 37.5 P+R+A — 75% · lohnt ab Quote **1.37**
-- Devin Booker (PHX, PHX @ DAL): über 28.5 P+R+A — 78% · lohnt ab Quote **1.33**
 - Cam Spencer (MEM, MEM @ LAC): über 21.5 P+R+A — 75% · lohnt ab Quote **1.37**
-- Matas Buzelis (CHI, DET @ CHI): über 16.5 P+R+A — 78% · lohnt ab Quote **1.32**
-- Daniss Jenkins (DET, DET @ CHI): über 18.5 P+R+A — 77% · lohnt ab Quote **1.33**
+- Cedric Coward (MEM, MEM @ LAC): über 23.5 P+R+A — 78% · lohnt ab Quote **1.33**
+- Brandon Ingram (LAC, MEM @ LAC): über 14.5 P+R+A — 79% · lohnt ab Quote **1.31**
+- Jaylen Wells (MEM, MEM @ LAC): über 8.5 P+R+A — 76% · lohnt ab Quote **1.35**
+- Kris Murray (MEM, MEM @ LAC): über 6.5 P+R+A — 77% · lohnt ab Quote **1.34**
 
 _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. Lieber 2er als 4er+, und nur, wenn die Sporttip-Gesamtquote über der Mindestquote liegt._
 
@@ -65,45 +57,6 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 
 ## Spiele
 
-### DET @ CHI — So 02:00 Uhr
-**Sieg:** CHI 42% (faire Quote 2.38) · DET 58% (1.72)
-**Prognose:** CHI 111.6 – DET 114.5 (Diff. DET +2.9, Total 226.1)
-**Total-Faustregel:** Over lohnt bis 221.5 · Under lohnt ab 230.5 (≥57%)
-**Form (letzte 5):** CHI SSNNS (+9.0) · DET NSNSN (-4.6)
-_CHI out: Jalen Smith*, Patrick Williams* · DET out: Cade Cunningham*, Jalen Duren, Taurean Prince_ (* = Meldung der letzten 24 h)
-> 📰 Pistons' Cunningham (knee) to miss at least two more weeks
-> 📰 NBA Christmas jerseys: Why they're gone and a look back at the classics
-
-| Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
-|---|---|---|---|---|---|---|
-| Norman Powell (CHI) | 29 | 21.1 (17.5 / 21.5) | 2.3 | 2.3 | 2.5 | 25.8 |
-| Matas Buzelis (CHI) | 28 | 15.3 (13.5 / 16.5) | 4.7 | 2.0 | 2.2 | 22.1 |
-| Josh Giddey (CHI) | 29 | 10.1 (7.5 / 10.5) | 7.2 | 8.9 | 1.2 | 26.1 |
-| Isaac Okoro (CHI) | 27 | 8.7 (5.5 / 8.5) | 3.1 | 1.8 | 1.3 | 13.6 |
-| Daniss Jenkins (DET) | 32 | 17.3 (14.5 / 18.5) | 3.1 | 4.5 | 3.1 | 24.8 |
-| Duncan Robinson (DET) | 30 | 14.9 (12.5 / 15.5) | 2.2 | 2.7 | 3.2 | 19.8 |
-| Isaiah Joe (DET) | 28 | 14.4 (11.5 / 15.5) | 2.2 | 3.6 | 2.8 | 20.1 |
-| John Collins (DET) | 26 | 14.3 (11.5 / 14.5) | 5.4 | 1.4 | 2.1 | 21.1 |
-
-### PHX @ DAL — So 02:00 Uhr
-**Sieg:** DAL 64% (faire Quote 1.55) · PHX 36% (2.81)
-**Prognose:** DAL 112.3 – PHX 107.0 (Diff. DAL +5.4, Total 219.3)
-**Total-Faustregel:** Over lohnt bis 215.5 · Under lohnt ab 223.5 (≥57%)
-**Form (letzte 5):** DAL SNSSS (+8.0) · PHX SSSSN (+0.8)
-_DAL out: Tobi Lawal*, Kyrie Irving, Jett Howard, Dereck Lively II, P.J. Washington · PHX out: Dillon Brooks, Koa Peat, Mark Williams_ (* = Meldung der letzten 24 h)
-> 📰 NBA Christmas jerseys: Why they're gone and a look back at the classics
-
-| Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
-|---|---|---|---|---|---|---|
-| Cooper Flagg (DAL) | 36 | 29.9 (26.5 / 31.5) | 7.4 | 9.2 | 1.7 | 46.5 |
-| Daniel Gafford (DAL) | 27 | 12.0 (8.5 / 12.5) | 7.3 | 2.4 | 0.5 | 21.7 |
-| Zaccharie Risacher (DAL) | 26 | 11.4 (8.5 / 11.5) | 4.0 | 1.0 | 1.0 | 16.4 |
-| Caleb Martin (DAL) | 25 | 9.4 (5.5 / 9.5) | 3.5 | 3.0 | 1.7 | 15.9 |
-| Devin Booker (PHX) | 35 | 28.8 (25.5 / 29.5) | 3.4 | 4.7 | 2.4 | 36.9 |
-| Miles Bridges (PHX) | 30 | 15.7 (13.5 / 16.5) | 5.9 | 2.2 | 1.8 | 23.8 |
-| Collin Gillespie (PHX) | 27 | 11.4 (8.5 / 11.5) | 3.7 | 4.1 | 2.6 | 19.1 |
-| Dejounte Murray (PHX) | 26 | 11.0 (8.5 / 11.5) | 3.8 | 3.5 | 0.8 | 18.3 |
-
 ### MEM @ LAC — So 04:30 Uhr
 **Sieg:** LAC 23% (faire Quote 4.37) · MEM 77% (1.30) — Markt LAC 23%
 **Prognose:** LAC 105.5 – MEM 115.5 (Diff. MEM +10.0, Total 221.0)
@@ -111,7 +64,7 @@ _DAL out: Tobi Lawal*, Kyrie Irving, Jett Howard, Dereck Lively II, P.J. Washing
 **Over/Under 222.5:** Over 47% (2.14) · Under 53% (1.88)
 **Total-Faustregel:** Over lohnt bis 217.5 · Under lohnt ab 224.5 (≥57%)
 **Form (letzte 5):** LAC NNNNS (-15.0) · MEM SNNSS (+4.0)
-_LAC out: Darius Garland*, Isaiah Jackson*, Bradley Beal, Jordan Miller · MEM out: Quinten Post, Karim Lopez, Ty Jerome, GG Jackson, Richie Saunders · MEM fraglich: Lawson Lovering_ (* = Meldung der letzten 24 h)
+_LAC out: Darius Garland, Isaiah Jackson, Bradley Beal, Jordan Miller · MEM out: Quinten Post, Karim Lopez, Ty Jerome, GG Jackson, Richie Saunders · MEM fraglich: Lawson Lovering_
 > 📰 NBA Christmas Day matchups that lived up to the hype
 > 📰 NBA Christmas jerseys: Why they're gone and a look back at the classics
 

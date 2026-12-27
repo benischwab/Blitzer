@@ -1,17 +1,13 @@
-## Rückblick: Nacht 25.12.–26.12.
+## Rückblick: Nacht 26.12.–27.12.
 
 | Spiel | Prognose | Resultat | Sieger | Total (Prog./Ist) | O/U-Linie |
 |---|---|---|---|---|---|
-| SA @ NY | SA 66% · SA 109–103 NY | SA 93–91 NY | ✅ | 212 / 184 (-28) | Under 213.5 (54%) ✅ |
-| MIA @ BOS | BOS 68% · MIA 110–117 BOS | MIA 85–131 BOS | ✅ | 227 / 216 (-11) | Over 226.5 (50%) ❌ |
-| PHI @ LAL | LAL 55% · PHI 108–111 LAL | PHI 126–104 LAL | ❌ | 219 / 230 (+11) | Under 219.5 (52%) ❌ |
-| OKC @ MIN | MIN 55% · OKC 109–111 MIN | OKC 114–107 MIN | ❌ | 220 / 221 (+1) | Under 223.5 (57%) ✅ |
-| DEN @ GS | DEN 55% · DEN 118–116 GS | DEN 116–108 GS | ✅ | 233 / 224 (-9) | Under 236.5 (57%) ✅ |
+| CHA @ ATL | ATL 69% · CHA 101–108 ATL | CHA 111–107 ATL | ❌ | 209 / 218 (+9) | Under 211.5 (55%) ❌ |
+| IND @ UTAH | IND 58% · IND 117–114 UTAH | IND 118–114 UTAH | ✅ | 231 / 232 (+1) | Under 232.5 (54%) ✅ |
+| NO @ BKN | BKN 59% · NO 110–114 BKN | NO 110–113 BKN | ✅ | 224 / 223 (-1) | Over 222.5 (53%) ✅ |
+| TOR @ ORL | ORL 62% · TOR 105–109 ORL | TOR 84–94 ORL | ✅ | 215 / 178 (-37) | Under 216.5 (54%) ✅ |
+| DET @ CHI | DET 58% · DET 115–112 CHI | DET 115–106 CHI | ✅ | 226 / 221 (-5) | – |
+| PHX @ DAL | DAL 64% · PHX 107–112 DAL | PHX 109–117 DAL | ✅ | 219 / 226 (+7) | – |
+| MEM @ LAC | MEM 77% · MEM 116–105 LAC | MEM 122–100 LAC | ✅ | 221 / 222 (+1) | Under 222.5 (53%) ✅ |
 
-**Sieger richtig:** 3/5 (60%) · **Mittlerer Fehler:** Differenz 16.5 Pkt, Total 12.0 Pkt · **Over/Under:** 3/5
-
-**Tipps dieser Nacht:**
-- ✅ Under 223.5 (OKC @ MIN) (Quote 1.93)
-- ✅ OKC +4.5 (OKC @ MIN) (Quote 1.88)
-- ✅ Under 236.5 (DEN @ GS) (Quote 1.91)
-- **Ergebnis:** 3/3 getroffen · +2.71 Fr. bei 1 Fr. pro Tipp (DK-Quoten)
+**Sieger richtig:** 6/7 (86%) · **Mittlerer Fehler:** Differenz 5.6 Pkt, Total 8.6 Pkt · **Over/Under:** 4/5

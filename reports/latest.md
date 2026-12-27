@@ -1,6 +1,22 @@
 # NBA-Tipps für die Nacht 27.12.–28.12.2026
 
-Stand: So 27.12. 20:55 Uhr · 12 Spiele · Datenbasis: 466 Saisonspiele · Heimvorteil 1.3 Pkt · Liga-Schnitt 112.2 Pkt/Team
+Stand: Mo 28.12. 00:04 Uhr · 11 Spiele · Datenbasis: 466 Saisonspiele · Heimvorteil 1.3 Pkt · Liga-Schnitt 112.2 Pkt/Team
+
+## Änderungen seit dem letzten Bericht
+- BKN @ NY: Landry Shamet wieder dabei / nicht mehr out
+- POR @ DET: Tolu Smith fällt NEU aus
+- ATL @ SA: Jordan McLaughlin fällt NEU aus
+- ATL @ SA: Total 219.5 → 217.5
+- IND @ DEN: Aaron Nesmith fällt NEU aus
+- IND @ DEN: Pascal Siakam fällt NEU aus
+- IND @ DEN: Handicap DEN -10.5 → -12.5
+- IND @ DEN: Total 233.5 → 231.5
+- IND @ DEN: Sieg DEN 71% → 79%
+- PHI @ LAC: Brandon Ingram fällt NEU aus
+- PHI @ LAC: Darius Garland fällt NEU aus
+- PHI @ LAC: LeBron James fällt NEU aus
+- Neue Tipps: Under 231.5 (IND @ DEN); Under 217.5 (ATL @ SA); Under 219.5 (PHI @ LAC)
+- Gestrichen: Under 219.5 (ATL @ SA); IND +10.5 (IND @ DEN); BKN +10.5 (BKN @ NY)
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -10,22 +26,22 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 
 | Tipp | Spiel | Chance | DK-Quote | EV (DK) | Mindestquote |
 |---|---|---|---|---|---|
-| Under 219.5 | ATL @ SA | 60% | 1.88 | +14.0% | **1.70** |
-| IND +10.5 | IND @ DEN | 59% | 1.94 | +14.3% | **1.75** |
+| Under 231.5 | IND @ DEN | 60% | 1.93 | +16.9% | **1.71** |
+| Under 217.5 | ATL @ SA | 59% | 1.94 | +15.1% | **1.74** |
 | Under 230.5 | MIN @ GS | 57% | 1.88 | +7.9% | **1.79** |
-| BKN +10.5 | BKN @ NY | 57% | 1.94 | +11.0% | **1.80** |
+| Under 219.5 | PHI @ LAC | 57% | 1.89 | +8.0% | **1.81** |
 | Under 234.5 | UTAH @ SAC | 56% | 1.93 | +9.2% | **1.82** |
 
 **Sichere 2er-Kombi**
-- Under 219.5 (ATL @ SA) — 60%, DK 1.88
-- Sieg HOU (OKC @ HOU) — 90%, DK 1.07
-- **Trefferchance 54%** · DK-Quote 2.02 (+9.5%) · **lohnt ab Sporttip-Gesamtquote 1.90** · _profitabel zur DK-Quote_
+- Under 231.5 (IND @ DEN) — 60%, DK 1.93
+- Sieg MIA (CHA @ MIA) — 79%, DK 1.23
+- **Trefferchance 48%** · DK-Quote 2.38 (+13.0%) · **lohnt ab Sporttip-Gesamtquote 2.16** · _profitabel zur DK-Quote_
 
 **3er-Kombi (höhere Quote)**
-- Under 219.5 (ATL @ SA) — 60%, DK 1.88
-- Sieg MIA (CHA @ MIA) — 78%, DK 1.25
-- Sieg HOU (OKC @ HOU) — 90%, DK 1.07
-- **Trefferchance 42%** · DK-Quote 2.51 (+6.3%) · **lohnt ab Sporttip-Gesamtquote 2.43** · _profitabel zur DK-Quote_
+- Under 231.5 (IND @ DEN) — 60%, DK 1.93
+- Sieg MIA (CHA @ MIA) — 79%, DK 1.23
+- Sieg CLE (WSH @ CLE) — 75%, DK 1.25
+- **Trefferchance 36%** · DK-Quote 2.97 (+5.6%) · **lohnt ab Sporttip-Gesamtquote 2.90** · _profitabel zur DK-Quote_
 
 **Sichere Spieler-Linien** (konstanteste Spieler, Chance ≈ 75 %)
 - Giannis Antetokounmpo (MIA, CHA @ MIA): über 35.5 P+R+A — 76% · lohnt ab Quote **1.36**
@@ -38,12 +54,12 @@ _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. L
 
 ## Auffälligkeiten (eigenes Modell ≠ Buchmacher)
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
-- ATL @ SA: Under 219.5 — Modell-Total 203.1 (78%)
-- IND @ DEN: Sieg IND — Modell 48% vs. Markt 22%
-- IND @ DEN: Handicap IND +10.5 — Modell 75%
+- IND @ DEN: Under 231.5 — Modell-Total 215.2 (78%)
+- ATL @ SA: Under 217.5 — Modell-Total 203.1 (75%)
 - MIN @ GS: Under 230.5 — Modell-Total 218.9 (71%)
-- BKN @ NY: Sieg BKN — Modell 43% vs. Markt 22%
-- BKN @ NY: Handicap BKN +10.5 — Modell 70%
+- PHI @ LAC: Under 219.5 — Modell-Total 208.6 (70%)
+- BKN @ NY: Handicap BKN +11.5 — Modell 69%
+- UTAH @ SAC: Under 234.5 — Modell-Total 224.5 (68%)
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 234/355 richtig (66%), Brier 0.217
@@ -67,34 +83,14 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 
 ## Spiele
 
-### OKC @ HOU — So 21:30 Uhr
-**Sieg:** HOU 90% (faire Quote 1.11) · OKC 10% (9.83) — Markt HOU 90%
-**Prognose:** HOU 117.6 – OKC 99.8 (Diff. HOU +17.8, Total 217.5)
-**Handicap** HOU -17.5: HOU deckt 51% · OKC +17.5 deckt 49%
-**Over/Under 218.5:** Over 48% (2.09) · Under 52% (1.91)
-**Total-Faustregel:** Over lohnt bis 213.5 · Under lohnt ab 221.5 (≥57%)
-**Form (letzte 5):** HOU NSSNS (+11.4) · OKC NSNSS (+1.0)
-_OKC out: Isaiah Hartenstein*, Jaylin Williams*, Alex Caruso*, Shai Gilgeous-Alexander*, Ajay Mitchell, Jalen Williams, Thomas Sorber, Cason Wallace, Chet Holmgren_ (* = Meldung der letzten 24 h)
-
-| Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
-|---|---|---|---|---|---|---|
-| Alperen Sengun (HOU) | 33 | 22.7 (20.5 / 23.5) | 8.7 | 7.5 | 0.8 | 38.9 |
-| Kevin Durant (HOU) | 33 | 21.9 (19.5 / 22.5) | 4.1 | 3.8 | 1.6 | 29.7 |
-| Amen Thompson (HOU) | 32 | 16.7 (13.5 / 17.5) | 6.8 | 3.1 | 0.9 | 26.5 |
-| Jabari Smith Jr. (HOU) | 29 | 14.0 (11.5 / 14.5) | 6.5 | 1.7 | 1.6 | 22.2 |
-| Jared McCain (OKC) | 31 | 18.6 (16.5 / 19.5) | 3.0 | 1.8 | 3.0 | 23.5 |
-| Aday Mara (OKC) | 26 | 13.5 (10.5 / 14.5) | 8.4 | 2.7 | 0.0 | 24.6 |
-| Kenrich Williams (OKC) | 27 | 9.2 (7.5 / 9.5) | 4.5 | 2.1 | 1.5 | 15.8 |
-| Bennett Stirtz (OKC) | 22 | 8.6 (6.5 / 8.5) | 2.4 | 2.1 | 1.9 | 13.2 |
-
 ### WSH @ CLE — Mo 00:00 Uhr
 **Sieg:** CLE 75% (faire Quote 1.34) · WSH 25% (3.94) — Markt CLE 77%
-**Prognose:** CLE 118.4 – WSH 108.8 (Diff. CLE +9.6, Total 227.2)
+**Prognose:** CLE 118.7 – WSH 109.1 (Diff. CLE +9.6, Total 227.9)
 **Handicap** CLE -10.5: CLE deckt 47% · WSH +10.5 deckt 53%
-**Over/Under 227.5:** Over 49% (2.03) · Under 51% (1.97)
-**Total-Faustregel:** Over lohnt bis 223.5 · Under lohnt ab 230.5 (≥57%)
+**Over/Under 228.5:** Over 49% (2.05) · Under 51% (1.95)
+**Total-Faustregel:** Over lohnt bis 224.5 · Under lohnt ab 231.5 (≥57%)
 **Form (letzte 5):** CLE SNSSS (+6.6) · WSH SNSNS (+0.8)
-_CLE out: Jaylon Tyson, Nae'Qwan Tomlin · WSH spielt Back-to-Back · WSH out: Tristan Vukcevic*, Kyshawn George*, Justin Champagnie, Jamir Watkins · WSH fraglich: Will Riley*_ (* = Meldung der letzten 24 h)
+_CLE out: Jaylon Tyson, Nae'Qwan Tomlin · WSH spielt Back-to-Back · WSH out: Tristan Vukcevic*, Kyshawn George*, Justin Champagnie, Jamir Watkins_ (* = Meldung der letzten 24 h)
 > 📰 Cleveland takes on Washington, seeks 4th straight victory
 > 📰 Dybantsa and Riley lead the Wizards to a 123-113 win over Trail Blazers despite Davis' absence
 
@@ -110,7 +106,7 @@ _CLE out: Jaylon Tyson, Nae'Qwan Tomlin · WSH spielt Back-to-Back · WSH out: T
 | Alex Sarr (WSH) | 27 | 12.1 (8.5 / 12.5) | 6.1 | 1.5 | 1.9 | 19.7 |
 
 ### CHA @ MIA — Mo 00:00 Uhr
-**Sieg:** MIA 78% (faire Quote 1.28) · CHA 22% (4.55) — Markt MIA 77%
+**Sieg:** MIA 79% (faire Quote 1.27) · CHA 21% (4.71) — Markt MIA 78%
 **Prognose:** MIA 113.3 – CHA 102.3 (Diff. MIA +11.0, Total 215.6)
 **Handicap** MIA -10.5: MIA deckt 52% · CHA +10.5 deckt 48%
 **Over/Under 216.5:** Over 48% (2.08) · Under 52% (1.93)
@@ -131,13 +127,13 @@ _CHA spielt Back-to-Back · CHA out: Naz Reid*, Moussa Diabate*, Coby White*, Ko
 | Dennis Schroder (CHA) | 23 | 9.4 (5.5 / 9.5) | 2.5 | 3.9 | 1.1 | 15.8 |
 
 ### BKN @ NY — Mo 00:00 Uhr
-**Sieg:** NY 72% (faire Quote 1.39) · BKN 28% (3.58) — Markt NY 78%
-**Prognose:** NY 110.1 – BKN 102.0 (Diff. NY +8.2, Total 212.1)
-**Handicap** NY -10.5: NY deckt 43% · BKN +10.5 deckt 57%
-**Over/Under 212.5:** Over 49% (2.04) · Under 51% (1.96)
-**Total-Faustregel:** Over lohnt bis 208.5 · Under lohnt ab 215.5 (≥57%)
+**Sieg:** NY 74% (faire Quote 1.36) · BKN 26% (3.81) — Markt NY 79%
+**Prognose:** NY 111.0 – BKN 101.6 (Diff. NY +9.4, Total 212.6)
+**Handicap** NY -11.5: NY deckt 44% · BKN +11.5 deckt 56%
+**Over/Under 212.5:** Over 50% (1.99) · Under 50% (2.01)
+**Total-Faustregel:** Over lohnt bis 208.5 · Under lohnt ab 216.5 (≥57%)
 **Form (letzte 5):** NY SNNNN (-4.8) · BKN NSSNS (+3.0)
-_NY out: Mohamed Diawara*, Landry Shamet*, Miles McBride* · BKN spielt Back-to-Back · BKN out: Nolan Traore_ (* = Meldung der letzten 24 h)
+_NY out: Mohamed Diawara, Miles McBride · BKN spielt Back-to-Back · BKN out: Nolan Traore_
 > 📰 Brooklyn takes road win streak into matchup with New York
 > 📰 Julius Randle scores 33, leads Nets to 113-110 win over Pelicans
 
@@ -153,13 +149,13 @@ _NY out: Mohamed Diawara*, Landry Shamet*, Miles McBride* · BKN spielt Back-to-
 | Day'Ron Sharpe (BKN) | 27 | 8.5 (6.5 / 8.5) | 8.5 | 4.0 | 0.2 | 20.8 |
 
 ### MIL @ ORL — Mo 00:00 Uhr
-**Sieg:** ORL 74% (faire Quote 1.35) · MIL 26% (3.86) — Markt ORL 73%
-**Prognose:** ORL 114.0 – MIL 105.0 (Diff. ORL +9.0, Total 218.9)
+**Sieg:** ORL 75% (faire Quote 1.34) · MIL 25% (3.92) — Markt ORL 74%
+**Prognose:** ORL 114.3 – MIL 105.3 (Diff. ORL +9.0, Total 219.6)
 **Handicap** ORL -8.5: ORL deckt 51% · MIL +8.5 deckt 49%
-**Over/Under 221.5:** Over 44% (2.25) · Under 56% (1.80)
-**Total-Faustregel:** Over lohnt bis 215.5 · Under lohnt ab 222.5 (≥57%)
+**Over/Under 222.5:** Over 44% (2.28) · Under 56% (1.78)
+**Total-Faustregel:** Over lohnt bis 215.5 · Under lohnt ab 223.5 (≥57%)
 **Form (letzte 5):** ORL SNSNS (+4.8) · MIL NNNNN (-11.0)
-_ORL spielt Back-to-Back · ORL out: Jase Richardson*, Franz Wagner, Paolo Banchero, Goga Bitadze, Noah Penda, Jonathan Isaac, Izaiyah Nelson · ORL fraglich: Kevin Porter Jr.* · MIL out: Kyle Kuzma*, Ousmane Dieng*, Jaime Jaquez Jr.*, Myles Turner_ (* = Meldung der letzten 24 h)
+_ORL spielt Back-to-Back · ORL out: Jase Richardson*, Franz Wagner, Paolo Banchero, Goga Bitadze, Noah Penda, Jonathan Isaac, Izaiyah Nelson · MIL out: Kyle Kuzma, Ousmane Dieng, Jaime Jaquez Jr., Myles Turner_ (* = Meldung der letzten 24 h)
 > 📰 Milwaukee faces Orlando on 6-game road slide
 > 📰 Desmond Bane scores 29, Anthony Black has 18 to lead Orlando to 94-84 comeback win over Toronto
 
@@ -175,13 +171,13 @@ _ORL spielt Back-to-Back · ORL out: Jase Richardson*, Franz Wagner, Paolo Banch
 | Brayden Burries (MIL) | 28 | 13.3 (10.5 / 13.5) | 5.8 | 3.2 | 1.3 | 22.4 |
 
 ### UTAH @ SAC — Mo 00:00 Uhr
-**Sieg:** SAC 44% (faire Quote 2.27) · UTAH 56% (1.79) — Markt SAC 43%
-**Prognose:** SAC 114.7 – UTAH 116.8 (Diff. UTAH +2.1, Total 231.5)
-**Handicap** SAC +2.5: SAC deckt 51% · UTAH -2.5 deckt 49%
+**Sieg:** SAC 43% (faire Quote 2.30) · UTAH 57% (1.77) — Markt SAC 42%
+**Prognose:** SAC 114.4 – UTAH 117.1 (Diff. UTAH +2.8, Total 231.5)
+**Handicap** SAC +3.5: SAC deckt 52% · UTAH -3.5 deckt 48%
 **Over/Under 234.5:** Over 44% (2.30) · Under 56% (1.77)
 **Total-Faustregel:** Over lohnt bis 227.5 · Under lohnt ab 235.5 (≥57%)
 **Form (letzte 5):** SAC NSNNN (-10.2) · UTAH NNNSN (-9.0)
-_SAC out: Leaky Black*, Keegan Murray, Ben Simmons · UTAH spielt Back-to-Back · UTAH out: Jusuf Nurkic*, Josh Green*, Darryn Peterson*_ (* = Meldung der letzten 24 h)
+_SAC out: Leaky Black, Keegan Murray, Ben Simmons · UTAH spielt Back-to-Back · UTAH out: Jusuf Nurkic*, Josh Green, Darryn Peterson_ (* = Meldung der letzten 24 h)
 > 📰 Kings face the Jazz on 3-game skid
 > 📰 Pacers beat the Jazz 118-114 as Pascal Siakam scores 20
 
@@ -197,13 +193,13 @@ _SAC out: Leaky Black*, Keegan Murray, Ben Simmons · UTAH spielt Back-to-Back �
 | Brice Sensabaugh (UTAH) | 24 | 13.7 (9.5 / 13.5) | 3.9 | 1.7 | 2.2 | 19.1 |
 
 ### POR @ DET — Mo 01:00 Uhr
-**Sieg:** DET 51% (faire Quote 1.95) · POR 49% (2.06) — Markt DET 53%
-**Prognose:** DET 109.0 – POR 108.3 (Diff. DET +0.7, Total 217.3)
-**Handicap** DET -1.5: DET deckt 48% · POR +1.5 deckt 52%
-**Over/Under 218.5:** Over 48% (2.10) · Under 52% (1.91)
-**Total-Faustregel:** Over lohnt bis 213.5 · Under lohnt ab 221.5 (≥57%)
+**Sieg:** DET 50% (faire Quote 2.00) · POR 50% (2.00) — Markt DET 52%
+**Prognose:** DET 109.1 – POR 108.7 (Diff. DET +0.5, Total 217.8)
+**Handicap** DET -1.5: DET deckt 47% · POR +1.5 deckt 53%
+**Over/Under 219.5:** Over 46% (2.16) · Under 54% (1.86)
+**Total-Faustregel:** Over lohnt bis 214.5 · Under lohnt ab 221.5 (≥57%)
 **Form (letzte 5):** DET SNSNS (-0.4) · POR SSNNN (-2.2)
-_DET spielt Back-to-Back · DET out: Taurean Prince*, John Collins*, Jalen Duren*, Cade Cunningham* · DET fraglich: Tolu Smith* · POR out: Robert Williams III*, Damian Lillard, Vit Krejci, Shaedon Sharpe_ (* = Meldung der letzten 24 h)
+_DET spielt Back-to-Back · DET out: Tolu Smith*, Taurean Prince*, John Collins*, Jalen Duren*, Cade Cunningham · POR out: Robert Williams III*, Damian Lillard, Vit Krejci, Shaedon Sharpe_ (* = Meldung der letzten 24 h)
 > 📰 Portland faces Detroit on 3-game losing streak
 > 📰 Joe hits key 3-pointer, finishes with season-best 28 points as Pistons top Bulls 115-106
 
@@ -219,13 +215,13 @@ _DET spielt Back-to-Back · DET out: Taurean Prince*, John Collins*, Jalen Duren
 | Jrue Holiday (POR) | 30 | 13.4 (11.5 / 14.5) | 4.1 | 4.9 | 2.2 | 22.4 |
 
 ### ATL @ SA — Mo 01:00 Uhr
-**Sieg:** SA 63% (faire Quote 1.59) · ATL 37% (2.71) — Markt SA 63%
-**Prognose:** SA 109.6 – ATL 105.0 (Diff. SA +4.6, Total 214.6)
-**Handicap** SA -4.5: SA deckt 50% · ATL +4.5 deckt 50%
-**Over/Under 219.5:** Over 40% (2.53) · Under 60% (1.65)
-**Total-Faustregel:** Over lohnt bis 210.5 · Under lohnt ab 218.5 (≥57%)
+**Sieg:** SA 61% (faire Quote 1.64) · ATL 39% (2.56) — Markt SA 60%
+**Prognose:** SA 108.5 – ATL 104.6 (Diff. SA +3.9, Total 213.2)
+**Handicap** SA -3.5: SA deckt 51% · ATL +3.5 deckt 49%
+**Over/Under 217.5:** Over 41% (2.45) · Under 59% (1.69)
+**Total-Faustregel:** Over lohnt bis 209.5 · Under lohnt ab 216.5 (≥57%)
 **Form (letzte 5):** SA NSSSS (+6.0) · ATL SSNSN (+5.6)
-_SA out: Victor Wembanyama*, Jayden Quaintance, De'Aaron Fox, Keldon Johnson · SA fraglich: Jordan McLaughlin*, Maliq Brown · ATL spielt Back-to-Back · ATL out: Corey Kispert*, Aaron Wiggins, Mouhamed Gueye, CJ McCollum, Jalen Johnson, Asa Newell, Henri Veesaar_ (* = Meldung der letzten 24 h)
+_SA out: Jordan McLaughlin*, Victor Wembanyama*, Jayden Quaintance, De'Aaron Fox, Keldon Johnson · SA fraglich: Stephon Castle*, Maliq Brown · ATL spielt Back-to-Back · ATL out: Corey Kispert*, Aaron Wiggins, Mouhamed Gueye, CJ McCollum, Jalen Johnson, Asa Newell, Henri Veesaar_ (* = Meldung der letzten 24 h)
 > 📰 Victor Wembanyama to sit out Hawks matchup after Christmas Day ankle sprain
 > 📰 Wembanyama leads San Antonio against Atlanta after 41-point showing
 
@@ -241,13 +237,13 @@ _SA out: Victor Wembanyama*, Jayden Quaintance, De'Aaron Fox, Keldon Johnson · 
 | Kingston Flemings (ATL) | 29 | 9.9 (7.5 / 10.5) | 3.1 | 5.9 | 0.5 | 18.8 |
 
 ### IND @ DEN — Mo 02:00 Uhr
-**Sieg:** DEN 71% (faire Quote 1.42) · IND 29% (3.39) — Markt DEN 78%
-**Prognose:** DEN 119.1 – IND 111.5 (Diff. DEN +7.6, Total 230.6)
-**Handicap** DEN -10.5: DEN deckt 41% · IND +10.5 deckt 59%
-**Over/Under 233.5:** Over 44% (2.28) · Under 56% (1.78)
-**Total-Faustregel:** Over lohnt bis 226.5 · Under lohnt ab 234.5 (≥57%)
+**Sieg:** DEN 79% (faire Quote 1.27) · IND 21% (4.71) — Markt DEN 81%
+**Prognose:** DEN 119.1 – IND 107.5 (Diff. DEN +11.6, Total 226.6)
+**Handicap** DEN -12.5: DEN deckt 47% · IND +12.5 deckt 53%
+**Over/Under 231.5:** Over 40% (2.53) · Under 60% (1.66)
+**Total-Faustregel:** Over lohnt bis 222.5 · Under lohnt ab 230.5 (≥57%)
 **Form (letzte 5):** DEN NNSSS (+10.6) · IND NSNSS (+6.4)
-_DEN out: Spencer Jones*, Trevon Brazile*, DeMar DeRozan · DEN fraglich: Rui Hachimura* · IND spielt Back-to-Back · IND out: Tyrese Haliburton, Quenton Jackson, Ben Sheppard_ (* = Meldung der letzten 24 h)
+_DEN out: Spencer Jones*, Trevon Brazile*, DeMar DeRozan · DEN fraglich: Rui Hachimura* · IND spielt Back-to-Back · IND out: Aaron Nesmith*, Pascal Siakam*, Tyrese Haliburton, Quenton Jackson, Ben Sheppard · IND fraglich: T.J. McConnell*, Johnny Furphy*_ (* = Meldung der letzten 24 h)
 > 📰 Denver faces Indiana, aims for 4th straight win
 > 📰 Pacers beat the Jazz 118-114 as Pascal Siakam scores 20
 
@@ -257,10 +253,9 @@ _DEN out: Spencer Jones*, Trevon Brazile*, DeMar DeRozan · DEN fraglich: Rui Ha
 | Nikola Jokic (DEN) | 35 | 22.0 (19.5 / 22.5) | 9.4 | 9.4 | 1.2 | 40.7 |
 | Cameron Johnson (DEN) | 27 | 12.1 (10.5 / 12.5) | 3.6 | 2.4 | 1.8 | 18.1 |
 | Christian Braun (DEN) | 30 | 11.2 (8.5 / 11.5) | 4.0 | 2.3 | 1.3 | 17.5 |
-| Pascal Siakam (IND) | 31 | 21.3 (19.5 / 22.5) | 4.7 | 3.3 | 1.9 | 29.3 |
-| Aaron Nesmith (IND) | 31 | 16.3 (13.5 / 16.5) | 3.5 | 2.7 | 2.6 | 22.5 |
 | Kelly Oubre Jr. (IND) | 28 | 14.3 (11.5 / 14.5) | 4.3 | 0.7 | 1.9 | 19.3 |
 | Ivica Zubac (IND) | 28 | 12.9 (10.5 / 13.5) | 10.8 | 1.8 | 0.0 | 25.6 |
+| Andrew Nembhard (IND) | 32 | 11.2 (8.5 / 11.5) | 3.1 | 7.7 | 1.6 | 22.0 |
 
 ### MIN @ GS — Mo 02:30 Uhr
 **Sieg:** GS 52% (faire Quote 1.93) · MIN 48% (2.08) — Markt GS 50%
@@ -283,35 +278,32 @@ _GS out: De'Anthony Melton*, Moses Moody, Jimmy Butler III, Kristaps Porzingis �
 | Jonathan Kuminga (MIN) | 33 | 15.8 (13.5 / 16.5) | 5.8 | 2.3 | 1.8 | 23.9 |
 
 ### PHI @ LAC — Mo 03:00 Uhr
-**Sieg:** LAC 29% (faire Quote 3.43) · PHI 71% (1.41) — Markt LAC 23%
-**Prognose:** LAC 106.1 – PHI 113.6 (Diff. PHI +7.5, Total 219.7)
-**Handicap** LAC +9.5: LAC deckt 56% · PHI -9.5 deckt 44%
-**Over/Under 220.5:** Over 48% (2.07) · Under 52% (1.94)
-**Total-Faustregel:** Over lohnt bis 215.5 · Under lohnt ab 223.5 (≥57%)
+**Sieg:** LAC 27% (faire Quote 3.64) · PHI 73% (1.38) — Markt LAC 24%
+**Prognose:** LAC 104.0 – PHI 112.2 (Diff. PHI +8.2, Total 216.2)
+**Handicap** LAC +9.5: LAC deckt 54% · PHI -9.5 deckt 46%
+**Over/Under 219.5:** Over 43% (2.33) · Under 57% (1.75)
+**Total-Faustregel:** Over lohnt bis 212.5 · Under lohnt ab 219.5 (≥57%)
 **Form (letzte 5):** LAC NNNSN (-14.8) · PHI NSNNS (-9.0)
-_LAC spielt Back-to-Back · LAC out: Isaiah Jackson, Bradley Beal, Jordan Miller · LAC fraglich: Darius Garland* · PHI out: Joel Embiid*, Ariel Hukporti_ (* = Meldung der letzten 24 h)
+_LAC spielt Back-to-Back · LAC out: Isaiah Jackson*, Brandon Ingram*, Darius Garland*, Bradley Beal, Jordan Miller · LAC fraglich: Baba Miller* · PHI out: LeBron James*, Joel Embiid*, Ariel Hukporti_ (* = Meldung der letzten 24 h)
+> 📰 76ers rule out LeBron James (lower back) vs. Clippers
 > 📰 Lopez and Los Angeles take on the 76ers in non-conference play
-> 📰 Grizzlies remain comfortable on road, cruise past Clippers 122-100
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
-| Darius Garland (LAC) | 29 | 16.8 (13.5 / 17.5) | 2.0 | 6.9 | 1.9 | 25.7 |
-| Brandon Ingram (LAC) | 29 | 15.6 (12.5 / 16.5) | 3.9 | 3.5 | 1.4 | 23.0 |
 | Brook Lopez (LAC) | 23 | 12.6 (9.5 / 12.5) | 4.4 | 1.5 | 2.1 | 18.5 |
 | Max Strus (LAC) | 26 | 8.6 (5.5 / 8.5) | 4.8 | 2.4 | 2.0 | 15.8 |
 | Tyrese Maxey (PHI) | 34 | 23.3 (20.5 / 24.5) | 3.3 | 4.4 | 1.6 | 30.8 |
-| LeBron James (PHI) | 33 | 19.6 (17.5 / 20.5) | 6.5 | 6.4 | 2.4 | 32.5 |
 | VJ Edgecombe (PHI) | 34 | 13.4 (10.5 / 13.5) | 4.9 | 4.8 | 1.4 | 23.1 |
 | Kentavious Caldwell-Pope (PHI) | 23 | 5.7 (3.5 / 5.5) | 2.5 | 1.2 | 1.3 | 9.4 |
 
 ### MEM @ LAL — Mo 03:00 Uhr
 **Sieg:** LAL 53% (faire Quote 1.88) · MEM 47% (2.13) — Markt LAL 54%
-**Prognose:** LAL 111.9 – MEM 110.2 (Diff. LAL +1.7, Total 222.1)
+**Prognose:** LAL 112.2 – MEM 110.5 (Diff. LAL +1.7, Total 222.8)
 **Handicap** LAL -2.5: LAL deckt 48% · MEM +2.5 deckt 52%
-**Over/Under 221.5:** Over 51% (1.95) · Under 49% (2.05)
-**Total-Faustregel:** Over lohnt bis 218.5 · Under lohnt ab 225.5 (≥57%)
+**Over/Under 222.5:** Over 51% (1.98) · Under 49% (2.02)
+**Total-Faustregel:** Over lohnt bis 218.5 · Under lohnt ab 226.5 (≥57%)
 **Form (letzte 5):** LAL SSSNN (-4.0) · MEM NNSSS (+7.0)
-_LAL fraglich: Cameron Carr*, Luka Doncic* · MEM spielt Back-to-Back · MEM out: Quinten Post, Karim Lopez, Ty Jerome, GG Jackson, Richie Saunders · MEM fraglich: Lawson Lovering_ (* = Meldung der letzten 24 h)
+_LAL fraglich: Cameron Carr*, Luka Doncic* · MEM spielt Back-to-Back · MEM out: Quinten Post*, Karim Lopez, Ty Jerome, GG Jackson, Richie Saunders · MEM fraglich: Scotty Pippen Jr.*, Kris Murray*, Lawson Lovering_ (* = Meldung der letzten 24 h)
 > 📰 Los Angeles and Memphis face off in conference matchup
 > 📰 Grizzlies remain comfortable on road, cruise past Clippers 122-100
 

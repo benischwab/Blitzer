@@ -4507,18 +4507,18 @@
 "401910196": {
 "p_home": 0.7464,
 "margin": 9.6,
-"total": 227.19,
+"total": 227.88,
 "matchup": "WSH @ CLE",
 "home": "CLE",
 "away": "WSH",
 "day": "2026-12-27",
 "home_spread": -10.5,
 "p_cover": 0.4724,
-"line_total": 227.5,
-"p_over": 0.4932
+"line_total": 228.5,
+"p_over": 0.4867
 },
 "401910197": {
-"p_home": 0.7801,
+"p_home": 0.7877,
 "margin": 11.01,
 "total": 215.63,
 "matchup": "CHA @ MIA",
@@ -4531,82 +4531,82 @@
 "p_over": 0.4812
 },
 "401910198": {
-"p_home": 0.7206,
-"margin": 8.17,
-"total": 212.07,
+"p_home": 0.7373,
+"margin": 9.4,
+"total": 212.6,
 "matchup": "BKN @ NY",
 "home": "NY",
 "away": "BKN",
 "day": "2026-12-27",
-"home_spread": -10.5,
-"p_cover": 0.4288,
+"home_spread": -11.5,
+"p_cover": 0.4357,
 "line_total": 212.5,
-"p_over": 0.4908
+"p_over": 0.5022
 },
 "401910199": {
-"p_home": 0.7411,
+"p_home": 0.7451,
 "margin": 8.97,
-"total": 218.94,
+"total": 219.64,
 "matchup": "MIL @ ORL",
 "home": "ORL",
 "away": "MIL",
 "day": "2026-12-27",
 "home_spread": -8.5,
 "p_cover": 0.5144,
-"line_total": 221.5,
-"p_over": 0.445
+"line_total": 222.5,
+"p_over": 0.4386
 },
 "401910200": {
-"p_home": 0.441,
-"margin": -2.08,
+"p_home": 0.4345,
+"margin": -2.78,
 "total": 231.5,
 "matchup": "UTAH @ SAC",
 "home": "SAC",
 "away": "UTAH",
 "day": "2026-12-27",
-"home_spread": 2.5,
-"p_cover": 0.5129,
+"home_spread": 3.5,
+"p_cover": 0.5222,
 "line_total": 234.5,
-"p_over": 0.4356
+"p_over": 0.4355
 },
 "401910201": {
-"p_home": 0.5137,
-"margin": 0.74,
-"total": 217.35,
+"p_home": 0.5003,
+"margin": 0.47,
+"total": 217.78,
 "matchup": "POR @ DET",
 "home": "DET",
 "away": "POR",
 "day": "2026-12-27",
 "home_spread": -1.5,
-"p_cover": 0.4768,
-"line_total": 218.5,
-"p_over": 0.4751
+"p_cover": 0.4685,
+"line_total": 219.5,
+"p_over": 0.4629
 },
 "401910202": {
-"p_home": 0.6306,
-"margin": 4.6,
-"total": 214.59,
+"p_home": 0.609,
+"margin": 3.9,
+"total": 213.19,
 "matchup": "ATL @ SA",
 "home": "SA",
 "away": "ATL",
 "day": "2026-12-27",
-"home_spread": -4.5,
-"p_cover": 0.5032,
-"line_total": 219.5,
-"p_over": 0.3954
+"home_spread": -3.5,
+"p_cover": 0.5124,
+"line_total": 217.5,
+"p_over": 0.408
 },
 "401910203": {
-"p_home": 0.7051,
-"margin": 7.61,
-"total": 230.62,
+"p_home": 0.7878,
+"margin": 11.61,
+"total": 226.62,
 "matchup": "IND @ DEN",
 "home": "DEN",
 "away": "IND",
 "day": "2026-12-27",
-"home_spread": -10.5,
-"p_cover": 0.4121,
-"line_total": 233.5,
-"p_over": 0.4381
+"home_spread": -12.5,
+"p_cover": 0.4728,
+"line_total": 231.5,
+"p_over": 0.396
 },
 "401910204": {
 "p_home": 0.5191,
@@ -4622,30 +4622,30 @@
 "p_over": 0.4253
 },
 "401910205": {
-"p_home": 0.2915,
-"margin": -7.46,
-"total": 219.73,
+"p_home": 0.2744,
+"margin": -8.21,
+"total": 216.22,
 "matchup": "PHI @ LAC",
 "home": "LAC",
 "away": "PHI",
 "day": "2026-12-27",
 "home_spread": 9.5,
-"p_cover": 0.5624,
-"line_total": 220.5,
-"p_over": 0.4833
+"p_cover": 0.5395,
+"line_total": 219.5,
+"p_over": 0.4296
 },
 "401910206": {
 "p_home": 0.5308,
 "margin": 1.73,
-"total": 222.06,
+"total": 222.76,
 "matchup": "MEM @ LAL",
 "home": "LAL",
 "away": "MEM",
 "day": "2026-12-27",
 "home_spread": -2.5,
 "p_cover": 0.4764,
-"line_total": 221.5,
-"p_over": 0.5121
+"line_total": 222.5,
+"p_over": 0.5056
 }
 },
 "singles": {
@@ -5677,24 +5677,24 @@
 "2026-12-26": [],
 "2026-12-27": [
 {
+"game_id": "401910203",
+"matchup": "IND @ DEN",
+"market": "total",
+"side": "under",
+"line": 231.5,
+"p": 0.604,
+"dk": 1.9345794392523366,
+"label": "Under 231.5"
+},
+{
 "game_id": "401910202",
 "matchup": "ATL @ SA",
 "market": "total",
 "side": "under",
-"line": 219.5,
-"p": 0.6046,
-"dk": 1.8849557522123894,
-"label": "Under 219.5"
-},
-{
-"game_id": "401910203",
-"matchup": "IND @ DEN",
-"market": "spread",
-"side": "IND",
-"line": 10.5,
-"p": 0.5879,
+"line": 217.5,
+"p": 0.592,
 "dk": 1.9433962264150944,
-"label": "IND +10.5"
+"label": "Under 217.5"
 },
 {
 "game_id": "401910204",
@@ -5707,14 +5707,14 @@
 "label": "Under 230.5"
 },
 {
-"game_id": "401910198",
-"matchup": "BKN @ NY",
-"market": "spread",
-"side": "BKN",
-"line": 10.5,
-"p": 0.5712,
-"dk": 1.9433962264150944,
-"label": "BKN +10.5"
+"game_id": "401910205",
+"matchup": "PHI @ LAC",
+"market": "total",
+"side": "under",
+"line": 219.5,
+"p": 0.5704,
+"dk": 1.8928571428571428,
+"label": "Under 219.5"
 },
 {
 "game_id": "401910200",
@@ -5722,7 +5722,7 @@
 "market": "total",
 "side": "under",
 "line": 234.5,
-"p": 0.5644,
+"p": 0.5645,
 "dk": 1.9345794392523366,
 "label": "Under 234.5"
 }
@@ -6155,6 +6155,68 @@
 ],
 "p": 0.4237,
 "dk": 2.51
+},
+{
+"legs": [
+{
+"game_id": "401910203",
+"matchup": "IND @ DEN",
+"market": "total",
+"side": "under",
+"line": 231.5,
+"p": 0.604,
+"dk": 1.9345794392523366,
+"label": "Under 231.5"
+},
+{
+"game_id": "401910197",
+"matchup": "CHA @ MIA",
+"market": "ml",
+"side": "MIA",
+"line": null,
+"p": 0.7877,
+"dk": 1.2277904328018223,
+"label": "Sieg MIA"
+}
+],
+"p": 0.4758,
+"dk": 2.375
+},
+{
+"legs": [
+{
+"game_id": "401910203",
+"matchup": "IND @ DEN",
+"market": "total",
+"side": "under",
+"line": 231.5,
+"p": 0.604,
+"dk": 1.9345794392523366,
+"label": "Under 231.5"
+},
+{
+"game_id": "401910197",
+"matchup": "CHA @ MIA",
+"market": "ml",
+"side": "MIA",
+"line": null,
+"p": 0.7877,
+"dk": 1.2277904328018223,
+"label": "Sieg MIA"
+},
+{
+"game_id": "401910196",
+"matchup": "WSH @ CLE",
+"market": "ml",
+"side": "CLE",
+"line": null,
+"p": 0.7464,
+"dk": 1.251889168765743,
+"label": "Sieg CLE"
+}
+],
+"p": 0.3552,
+"dk": 2.974
 }
 ]
 }

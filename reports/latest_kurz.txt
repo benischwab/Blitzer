@@ -1,19 +1,28 @@
-TIPPS (ab Mindestquote):
-• Under 219.5 (ATL @ SA) 60% – ab 1.70
-• IND +10.5 (IND @ DEN) 59% – ab 1.75
-• Under 230.5 (MIN @ GS) 57% – ab 1.79
-• 2er-Kombi: Under 219.5 + Sieg HOU – 54%, ab 1.90
-• 3er-Kombi: Under 219.5 + Sieg MIA + Sieg HOU – 42%, ab 2.43
+ÄNDERUNGEN:
+• BKN @ NY: Landry Shamet wieder dabei / nicht mehr out
+• POR @ DET: Tolu Smith fällt NEU aus
+• ATL @ SA: Jordan McLaughlin fällt NEU aus
+• ATL @ SA: Total 219.5 → 217.5
+• IND @ DEN: Aaron Nesmith fällt NEU aus
+• IND @ DEN: Pascal Siakam fällt NEU aus
+• IND @ DEN: Handicap DEN -10.5 → -12.5
+• IND @ DEN: Total 233.5 → 231.5
 
-21:30 OKC@HOU: HOU 90% · U218.5 52%
-00:00 WSH@CLE: CLE 75% · U227.5 51%
-00:00 CHA@MIA: MIA 78% · U216.5 52%
-00:00 BKN@NY: NY 72% · U212.5 51%
-00:00 MIL@ORL: ORL 74% · U221.5 56%
-00:00 UTAH@SAC: UTAH 56% · U234.5 56%
-01:00 POR@DET: DET 51% · U218.5 52%
-01:00 ATL@SA: SA 63% · U219.5 60%
-02:00 IND@DEN: DEN 71% · U233.5 56%
+TIPPS (ab Mindestquote):
+• Under 231.5 (IND @ DEN) 60% – ab 1.71
+• Under 217.5 (ATL @ SA) 59% – ab 1.74
+• Under 230.5 (MIN @ GS) 57% – ab 1.79
+• 2er-Kombi: Under 231.5 + Sieg MIA – 48%, ab 2.16
+• 3er-Kombi: Under 231.5 + Sieg MIA + Sieg CLE – 36%, ab 2.90
+
+00:00 WSH@CLE: CLE 75% · U228.5 51%
+00:00 CHA@MIA: MIA 79% · U216.5 52%
+00:00 BKN@NY: NY 74% · O212.5 50%
+00:00 MIL@ORL: ORL 75% · U222.5 56%
+00:00 UTAH@SAC: UTAH 57% · U234.5 56%
+01:00 POR@DET: DET 50% · U219.5 54%
+01:00 ATL@SA: SA 61% · U217.5 59%
+02:00 IND@DEN: DEN 79% · U231.5 60%
 02:30 MIN@GS: GS 52% · U230.5 57%
-03:00 PHI@LAC: PHI 71% · U220.5 52%
-03:00 MEM@LAL: LAL 53% · O221.5 51%
+03:00 PHI@LAC: PHI 73% · U219.5 57%
+03:00 MEM@LAL: LAL 53% · O222.5 51%

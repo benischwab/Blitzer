@@ -4461,33 +4461,25 @@
 "p_over": 0.4636
 },
 "401910192": {
-"p_home": 0.3896,
-"margin": -4.03,
-"total": 225.69,
+"p_home": 0.42,
+"margin": -2.93,
+"total": 226.12,
 "matchup": "DET @ CHI",
 "home": "CHI",
 "away": "DET",
-"day": "2026-12-26",
-"home_spread": 4.5,
-"p_cover": 0.5145,
-"line_total": 225.5,
-"p_over": 0.504
+"day": "2026-12-26"
 },
 "401910193": {
-"p_home": 0.6026,
-"margin": 3.78,
-"total": 219.73,
+"p_home": 0.6446,
+"margin": 5.37,
+"total": 219.32,
 "matchup": "PHX @ DAL",
 "home": "DAL",
 "away": "PHX",
-"day": "2026-12-26",
-"home_spread": -2.5,
-"p_cover": 0.5392,
-"line_total": 220.5,
-"p_over": 0.4834
+"day": "2026-12-26"
 },
 "401910194": {
-"p_home": 0.2354,
+"p_home": 0.2289,
 "margin": -10.05,
 "total": 220.96,
 "matchup": "MEM @ LAC",
@@ -4495,7 +4487,7 @@
 "away": "MEM",
 "day": "2026-12-26",
 "home_spread": 9.5,
-"p_cover": 0.4832,
+"p_cover": 0.4833,
 "line_total": 222.5,
 "p_over": 0.4669
 }

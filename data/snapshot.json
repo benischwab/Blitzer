@@ -1,65 +1,25 @@
 {
-"401910190": {
-"matchup": "NO @ BKN",
-"home": "BKN",
-"away": "NO",
-"out": [
-"Nolan Traore"
-],
-"dtd": [],
-"spread": -2.5,
-"total": 222.5,
-"p_home": 0.5857
-},
-"401910191": {
-"matchup": "TOR @ ORL",
-"home": "ORL",
-"away": "TOR",
-"out": [
-"Franz Wagner",
-"Goga Bitadze",
-"Izaiyah Nelson",
-"Jakob Poeltl",
-"Jase Richardson",
-"Jonathan Isaac",
-"Kawhi Leonard",
-"Noah Penda",
-"Paolo Banchero",
-"Scottie Barnes",
-"Trayce Jackson-Davis"
-],
-"dtd": [
-"Jamison Battle"
-],
-"spread": -3.5,
-"total": 216.5,
-"p_home": 0.6178
-},
 "401910192": {
 "matchup": "DET @ CHI",
 "home": "CHI",
 "away": "DET",
 "out": [
 "Cade Cunningham",
-"Caleb Wilson",
 "Jalen Duren",
 "Jalen Smith",
 "Patrick Williams",
 "Taurean Prince"
 ],
-"dtd": [
-"Noa Essengue"
-],
-"spread": 4.5,
-"total": 225.5,
-"p_home": 0.3896
+"dtd": [],
+"spread": null,
+"total": null,
+"p_home": 0.42
 },
 "401910193": {
 "matchup": "PHX @ DAL",
 "home": "DAL",
 "away": "PHX",
 "out": [
-"Collin Gillespie",
 "Dereck Lively II",
 "Dillon Brooks",
 "Jett Howard",
@@ -67,15 +27,12 @@
 "Kyrie Irving",
 "Mark Williams",
 "P.J. Washington",
-"Tarik Biberovic"
-],
-"dtd": [
-"Naji Marshall",
 "Tobi Lawal"
 ],
-"spread": -2.5,
-"total": 220.5,
-"p_home": 0.6026
+"dtd": [],
+"spread": null,
+"total": null,
+"p_home": 0.6446
 },
 "401910194": {
 "matchup": "MEM @ LAC",
@@ -97,7 +54,7 @@
 ],
 "spread": 9.5,
 "total": 222.5,
-"p_home": 0.2354
+"p_home": 0.2289
 },
 "_tips": [],
 "_game_day": "2026-12-26"

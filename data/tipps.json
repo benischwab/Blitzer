@@ -4490,6 +4490,162 @@
 "p_cover": 0.4833,
 "line_total": 222.5,
 "p_over": 0.4669
+},
+"401910195": {
+"p_home": 0.8983,
+"margin": 17.81,
+"total": 217.46,
+"matchup": "OKC @ HOU",
+"home": "HOU",
+"away": "OKC",
+"day": "2026-12-27",
+"home_spread": -17.5,
+"p_cover": 0.5095,
+"line_total": 218.5,
+"p_over": 0.4777
+},
+"401910196": {
+"p_home": 0.7464,
+"margin": 9.6,
+"total": 227.19,
+"matchup": "WSH @ CLE",
+"home": "CLE",
+"away": "WSH",
+"day": "2026-12-27",
+"home_spread": -10.5,
+"p_cover": 0.4724,
+"line_total": 227.5,
+"p_over": 0.4932
+},
+"401910197": {
+"p_home": 0.7801,
+"margin": 11.01,
+"total": 215.63,
+"matchup": "CHA @ MIA",
+"home": "MIA",
+"away": "CHA",
+"day": "2026-12-27",
+"home_spread": -10.5,
+"p_cover": 0.5155,
+"line_total": 216.5,
+"p_over": 0.4812
+},
+"401910198": {
+"p_home": 0.7206,
+"margin": 8.17,
+"total": 212.07,
+"matchup": "BKN @ NY",
+"home": "NY",
+"away": "BKN",
+"day": "2026-12-27",
+"home_spread": -10.5,
+"p_cover": 0.4288,
+"line_total": 212.5,
+"p_over": 0.4908
+},
+"401910199": {
+"p_home": 0.7411,
+"margin": 8.97,
+"total": 218.94,
+"matchup": "MIL @ ORL",
+"home": "ORL",
+"away": "MIL",
+"day": "2026-12-27",
+"home_spread": -8.5,
+"p_cover": 0.5144,
+"line_total": 221.5,
+"p_over": 0.445
+},
+"401910200": {
+"p_home": 0.441,
+"margin": -2.08,
+"total": 231.5,
+"matchup": "UTAH @ SAC",
+"home": "SAC",
+"away": "UTAH",
+"day": "2026-12-27",
+"home_spread": 2.5,
+"p_cover": 0.5129,
+"line_total": 234.5,
+"p_over": 0.4356
+},
+"401910201": {
+"p_home": 0.5137,
+"margin": 0.74,
+"total": 217.35,
+"matchup": "POR @ DET",
+"home": "DET",
+"away": "POR",
+"day": "2026-12-27",
+"home_spread": -1.5,
+"p_cover": 0.4768,
+"line_total": 218.5,
+"p_over": 0.4751
+},
+"401910202": {
+"p_home": 0.6306,
+"margin": 4.6,
+"total": 214.59,
+"matchup": "ATL @ SA",
+"home": "SA",
+"away": "ATL",
+"day": "2026-12-27",
+"home_spread": -4.5,
+"p_cover": 0.5032,
+"line_total": 219.5,
+"p_over": 0.3954
+},
+"401910203": {
+"p_home": 0.7051,
+"margin": 7.61,
+"total": 230.62,
+"matchup": "IND @ DEN",
+"home": "DEN",
+"away": "IND",
+"day": "2026-12-27",
+"home_spread": -10.5,
+"p_cover": 0.4121,
+"line_total": 233.5,
+"p_over": 0.4381
+},
+"401910204": {
+"p_home": 0.5191,
+"margin": -0.32,
+"total": 227.02,
+"matchup": "MIN @ GS",
+"home": "GS",
+"away": "MIN",
+"day": "2026-12-27",
+"home_spread": 1.5,
+"p_cover": 0.536,
+"line_total": 230.5,
+"p_over": 0.4253
+},
+"401910205": {
+"p_home": 0.2915,
+"margin": -7.46,
+"total": 219.73,
+"matchup": "PHI @ LAC",
+"home": "LAC",
+"away": "PHI",
+"day": "2026-12-27",
+"home_spread": 9.5,
+"p_cover": 0.5624,
+"line_total": 220.5,
+"p_over": 0.4833
+},
+"401910206": {
+"p_home": 0.5308,
+"margin": 1.73,
+"total": 222.06,
+"matchup": "MEM @ LAL",
+"home": "LAL",
+"away": "MEM",
+"day": "2026-12-27",
+"home_spread": -2.5,
+"p_cover": 0.4764,
+"line_total": 221.5,
+"p_over": 0.5121
 }
 },
 "singles": {
@@ -5518,7 +5674,59 @@
 "label": "Under 236.5"
 }
 ],
-"2026-12-26": []
+"2026-12-26": [],
+"2026-12-27": [
+{
+"game_id": "401910202",
+"matchup": "ATL @ SA",
+"market": "total",
+"side": "under",
+"line": 219.5,
+"p": 0.6046,
+"dk": 1.8849557522123894,
+"label": "Under 219.5"
+},
+{
+"game_id": "401910203",
+"matchup": "IND @ DEN",
+"market": "spread",
+"side": "IND",
+"line": 10.5,
+"p": 0.5879,
+"dk": 1.9433962264150944,
+"label": "IND +10.5"
+},
+{
+"game_id": "401910204",
+"matchup": "MIN @ GS",
+"market": "total",
+"side": "under",
+"line": 230.5,
+"p": 0.5747,
+"dk": 1.8771929824561404,
+"label": "Under 230.5"
+},
+{
+"game_id": "401910198",
+"matchup": "BKN @ NY",
+"market": "spread",
+"side": "BKN",
+"line": 10.5,
+"p": 0.5712,
+"dk": 1.9433962264150944,
+"label": "BKN +10.5"
+},
+{
+"game_id": "401910200",
+"matchup": "UTAH @ SAC",
+"market": "total",
+"side": "under",
+"line": 234.5,
+"p": 0.5644,
+"dk": 1.9345794392523366,
+"label": "Under 234.5"
+}
+]
 },
 "combos": {
 "2026-11-04": [],
@@ -5884,6 +6092,70 @@
 "2026-12-22": [],
 "2026-12-23": [],
 "2026-12-25": [],
-"2026-12-26": []
+"2026-12-26": [],
+"2026-12-27": [
+{
+"legs": [
+{
+"game_id": "401910202",
+"matchup": "ATL @ SA",
+"market": "total",
+"side": "under",
+"line": 219.5,
+"p": 0.6046,
+"dk": 1.8849557522123894,
+"label": "Under 219.5"
+},
+{
+"game_id": "401910195",
+"matchup": "OKC @ HOU",
+"market": "ml",
+"side": "HOU",
+"line": null,
+"p": 0.8983,
+"dk": 1.0694444444444444,
+"label": "Sieg HOU"
+}
+],
+"p": 0.5431,
+"dk": 2.016
+},
+{
+"legs": [
+{
+"game_id": "401910202",
+"matchup": "ATL @ SA",
+"market": "total",
+"side": "under",
+"line": 219.5,
+"p": 0.6046,
+"dk": 1.8849557522123894,
+"label": "Under 219.5"
+},
+{
+"game_id": "401910197",
+"matchup": "CHA @ MIA",
+"market": "ml",
+"side": "MIA",
+"line": null,
+"p": 0.7801,
+"dk": 1.2450980392156863,
+"label": "Sieg MIA"
+},
+{
+"game_id": "401910195",
+"matchup": "OKC @ HOU",
+"market": "ml",
+"side": "HOU",
+"line": null,
+"p": 0.8983,
+"dk": 1.0694444444444444,
+"label": "Sieg HOU"
+}
+],
+"p": 0.4237,
+"dk": 2.51
+}
+]
 }
 }

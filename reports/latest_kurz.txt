@@ -1,8 +1,19 @@
-Sieger 6/7 richtig · Ø-Fehler Total 9 Pkt · O/U 4/5
-❌ CHA 111–107 ATL (Prog. ATL 69%)
-✅ IND 118–114 UTAH (Prog. IND 58%)
-✅ NO 110–113 BKN (Prog. BKN 59%)
-✅ TOR 84–94 ORL (Prog. ORL 62%)
-✅ DET 115–106 CHI (Prog. DET 58%)
-✅ PHX 109–117 DAL (Prog. DAL 64%)
-✅ MEM 122–100 LAC (Prog. MEM 77%)
+TIPPS (ab Mindestquote):
+• Under 219.5 (ATL @ SA) 60% – ab 1.70
+• IND +10.5 (IND @ DEN) 59% – ab 1.75
+• Under 230.5 (MIN @ GS) 57% – ab 1.79
+• 2er-Kombi: Under 219.5 + Sieg HOU – 54%, ab 1.90
+• 3er-Kombi: Under 219.5 + Sieg MIA + Sieg HOU – 42%, ab 2.43
+
+21:30 OKC@HOU: HOU 90% · U218.5 52%
+00:00 WSH@CLE: CLE 75% · U227.5 51%
+00:00 CHA@MIA: MIA 78% · U216.5 52%
+00:00 BKN@NY: NY 72% · U212.5 51%
+00:00 MIL@ORL: ORL 74% · U221.5 56%
+00:00 UTAH@SAC: UTAH 56% · U234.5 56%
+01:00 POR@DET: DET 51% · U218.5 52%
+01:00 ATL@SA: SA 63% · U219.5 60%
+02:00 IND@DEN: DEN 71% · U233.5 56%
+02:30 MIN@GS: GS 52% · U230.5 57%
+03:00 PHI@LAC: PHI 71% · U220.5 52%
+03:00 MEM@LAL: LAL 53% · O221.5 51%

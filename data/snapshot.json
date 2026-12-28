@@ -1,46 +1,72 @@
 {
-"401910205": {
-"matchup": "PHI @ LAC",
-"home": "LAC",
-"away": "PHI",
+"401910207": {
+"matchup": "NO @ TOR",
+"home": "TOR",
+"away": "NO",
 "out": [
-"Ariel Hukporti",
-"Baba Miller",
-"Bradley Beal",
-"Brandon Ingram",
-"Darius Garland",
-"Isaiah Jackson",
-"Jordan Miller",
-"LeBron James"
-],
-"dtd": [],
-"spread": 11.5,
-"total": 221.5,
-"p_home": 0.2166
-},
-"401910206": {
-"matchup": "MEM @ LAL",
-"home": "LAL",
-"away": "MEM",
-"out": [
-"Cameron Carr",
-"GG Jackson",
-"Karim Lopez",
-"Kris Murray",
-"Luka Doncic",
-"Quinten Post",
-"Richie Saunders",
-"Ty Jerome"
+"Kawhi Leonard",
+"Scottie Barnes",
+"Trayce Jackson-Davis"
 ],
 "dtd": [
-"Lawson Lovering"
+"Jamison Battle"
 ],
-"spread": -1.5,
+"spread": -5.5,
 "total": 223.5,
-"p_home": 0.4927
+"p_home": 0.6378
 },
-"_tips": [
-"Under 221.5 (PHI @ LAC)"
+"401910208": {
+"matchup": "CLE @ BOS",
+"home": "BOS",
+"away": "CLE",
+"out": [
+"Jaylon Tyson",
+"Nae'Qwan Tomlin"
 ],
-"_game_day": "2026-12-27"
+"dtd": [],
+"spread": null,
+"total": null,
+"p_home": 0.7997
+},
+"401910209": {
+"matchup": "GS @ PHX",
+"home": "PHX",
+"away": "GS",
+"out": [
+"De'Anthony Melton",
+"Dillon Brooks",
+"Jimmy Butler III",
+"Koa Peat",
+"Kristaps Porzingis",
+"Mark Williams",
+"Moses Moody"
+],
+"dtd": [],
+"spread": null,
+"total": null,
+"p_home": 0.4814
+},
+"401910210": {
+"matchup": "MIN @ DEN",
+"home": "DEN",
+"away": "MIN",
+"out": [
+"Anthony Edwards",
+"Bones Hyland",
+"DeMar DeRozan",
+"Donte DiVincenzo",
+"Jaylen Clark",
+"Joan Beringer",
+"Rui Hachimura",
+"Spencer Jones",
+"Terrence Shannon Jr.",
+"Trevon Brazile"
+],
+"dtd": [],
+"spread": null,
+"total": null,
+"p_home": 0.5698
+},
+"_tips": [],
+"_game_day": "2026-12-28"
 }

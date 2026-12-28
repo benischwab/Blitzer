@@ -4622,30 +4622,30 @@
 "p_over": 0.4253
 },
 "401910205": {
-"p_home": 0.2744,
-"margin": -8.21,
-"total": 216.22,
+"p_home": 0.2166,
+"margin": -10.9,
+"total": 217.93,
 "matchup": "PHI @ LAC",
 "home": "LAC",
 "away": "PHI",
 "day": "2026-12-27",
-"home_spread": 9.5,
-"p_cover": 0.5395,
-"line_total": 219.5,
-"p_over": 0.4296
+"home_spread": 11.5,
+"p_cover": 0.5183,
+"line_total": 221.5,
+"p_over": 0.4236
 },
 "401910206": {
-"p_home": 0.5308,
-"margin": 1.73,
-"total": 222.76,
+"p_home": 0.4927,
+"margin": -0.03,
+"total": 221.63,
 "matchup": "MEM @ LAL",
 "home": "LAL",
 "away": "MEM",
 "day": "2026-12-27",
-"home_spread": -2.5,
-"p_cover": 0.4764,
-"line_total": 222.5,
-"p_over": 0.5056
+"home_spread": -1.5,
+"p_cover": 0.4531,
+"line_total": 223.5,
+"p_over": 0.4598
 }
 },
 "singles": {
@@ -5707,16 +5707,6 @@
 "label": "Under 230.5"
 },
 {
-"game_id": "401910205",
-"matchup": "PHI @ LAC",
-"market": "total",
-"side": "under",
-"line": 219.5,
-"p": 0.5704,
-"dk": 1.8928571428571428,
-"label": "Under 219.5"
-},
-{
 "game_id": "401910200",
 "matchup": "UTAH @ SAC",
 "market": "total",
@@ -5725,6 +5715,16 @@
 "p": 0.5645,
 "dk": 1.9345794392523366,
 "label": "Under 234.5"
+},
+{
+"game_id": "401910205",
+"matchup": "PHI @ LAC",
+"market": "total",
+"side": "under",
+"line": 221.5,
+"p": 0.5764,
+"dk": 1.9090909090909092,
+"label": "Under 221.5"
 }
 ]
 },

@@ -8,12 +8,10 @@
 "Scottie Barnes",
 "Trayce Jackson-Davis"
 ],
-"dtd": [
-"Jamison Battle"
-],
-"spread": -5.5,
+"dtd": [],
+"spread": -4.5,
 "total": 223.5,
-"p_home": 0.6378
+"p_home": 0.5977
 },
 "401910208": {
 "matchup": "CLE @ BOS",
@@ -24,27 +22,30 @@
 "Nae'Qwan Tomlin"
 ],
 "dtd": [],
-"spread": null,
-"total": null,
-"p_home": 0.7997
+"spread": -9.5,
+"total": 221.5,
+"p_home": 0.7846
 },
 "401910209": {
 "matchup": "GS @ PHX",
 "home": "PHX",
 "away": "GS",
 "out": [
+"Al Horford",
 "De'Anthony Melton",
 "Dillon Brooks",
+"Draymond Green",
 "Jimmy Butler III",
 "Koa Peat",
 "Kristaps Porzingis",
 "Mark Williams",
-"Moses Moody"
+"Moses Moody",
+"Stephen Curry"
 ],
 "dtd": [],
-"spread": null,
-"total": null,
-"p_home": 0.4814
+"spread": -9.5,
+"total": 220.5,
+"p_home": 0.7313
 },
 "401910210": {
 "matchup": "MIN @ DEN",
@@ -53,20 +54,22 @@
 "out": [
 "Anthony Edwards",
 "Bones Hyland",
-"DeMar DeRozan",
-"Donte DiVincenzo",
 "Jaylen Clark",
 "Joan Beringer",
-"Rui Hachimura",
+"Jonathan Kuminga",
 "Spencer Jones",
 "Terrence Shannon Jr.",
 "Trevon Brazile"
 ],
-"dtd": [],
-"spread": null,
-"total": null,
-"p_home": 0.5698
+"dtd": [
+"Rui Hachimura"
+],
+"spread": -6.5,
+"total": 230.5,
+"p_home": 0.6866
 },
-"_tips": [],
+"_tips": [
+"Under 230.5 (MIN @ DEN)"
+],
 "_game_day": "2026-12-28"
 }

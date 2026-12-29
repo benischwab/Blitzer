@@ -4648,44 +4648,56 @@
 "p_over": 0.4598
 },
 "401910207": {
-"p_home": 0.6378,
-"margin": 4.42,
-"total": 223.23,
+"p_home": 0.5977,
+"margin": 3.75,
+"total": 223.27,
 "matchup": "NO @ TOR",
 "home": "TOR",
 "away": "NO",
 "day": "2026-12-28",
-"home_spread": -5.5,
-"p_cover": 0.4669,
+"home_spread": -4.5,
+"p_cover": 0.4771,
 "line_total": 223.5,
-"p_over": 0.4942
+"p_over": 0.4951
 },
 "401910208": {
-"p_home": 0.7997,
-"margin": 12.19,
-"total": 224.73,
+"p_home": 0.7846,
+"margin": 10.59,
+"total": 221.97,
 "matchup": "CLE @ BOS",
 "home": "BOS",
 "away": "CLE",
-"day": "2026-12-28"
+"day": "2026-12-28",
+"home_spread": -9.5,
+"p_cover": 0.5333,
+"line_total": 221.5,
+"p_over": 0.5101
 },
 "401910209": {
-"p_home": 0.4814,
-"margin": -0.67,
-"total": 221.84,
+"p_home": 0.7313,
+"margin": 8.75,
+"total": 218.43,
 "matchup": "GS @ PHX",
 "home": "PHX",
 "away": "GS",
-"day": "2026-12-28"
+"day": "2026-12-28",
+"home_spread": -9.5,
+"p_cover": 0.4769,
+"line_total": 220.5,
+"p_over": 0.4554
 },
 "401910210": {
-"p_home": 0.5698,
-"margin": 2.55,
-"total": 218.66,
+"p_home": 0.6866,
+"margin": 6.93,
+"total": 226.48,
 "matchup": "MIN @ DEN",
 "home": "DEN",
 "away": "MIN",
-"day": "2026-12-28"
+"day": "2026-12-28",
+"home_spread": -6.5,
+"p_cover": 0.5131,
+"line_total": 230.5,
+"p_over": 0.414
 }
 },
 "singles": {
@@ -5767,7 +5779,18 @@
 "label": "Under 221.5"
 }
 ],
-"2026-12-28": []
+"2026-12-28": [
+{
+"game_id": "401910210",
+"matchup": "MIN @ DEN",
+"market": "total",
+"side": "under",
+"line": 230.5,
+"p": 0.586,
+"dk": 1.8695652173913042,
+"label": "Under 230.5"
+}
+]
 },
 "combos": {
 "2026-11-04": [],

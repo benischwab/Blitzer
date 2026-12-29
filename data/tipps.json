@@ -4698,6 +4698,123 @@
 "p_cover": 0.5042,
 "line_total": 230.5,
 "p_over": 0.4079
+},
+"401910211": {
+"p_home": 0.6192,
+"margin": 4.41,
+"total": 230.57,
+"matchup": "CHI @ ATL",
+"home": "ATL",
+"away": "CHI",
+"day": "2026-12-29",
+"home_spread": -5.5,
+"p_cover": 0.4666,
+"line_total": 231.5,
+"p_over": 0.4799
+},
+"401910212": {
+"p_home": 0.4834,
+"margin": 0.1,
+"total": 206.07,
+"matchup": "ORL @ CHA",
+"home": "CHA",
+"away": "ORL",
+"day": "2026-12-29",
+"home_spread": -1.5,
+"p_cover": 0.4573,
+"line_total": 206.5,
+"p_over": 0.4906
+},
+"401910213": {
+"p_home": 0.7058,
+"margin": 6.91,
+"total": 224.1,
+"matchup": "LAC @ IND",
+"home": "IND",
+"away": "LAC",
+"day": "2026-12-29",
+"home_spread": -6.5,
+"p_cover": 0.5127,
+"line_total": 224.5,
+"p_over": 0.4914
+},
+"401910214": {
+"p_home": 0.5123,
+"margin": -0.15,
+"total": 232.27,
+"matchup": "MIA @ DAL",
+"home": "DAL",
+"away": "MIA",
+"day": "2026-12-29",
+"home_spread": 1.5,
+"p_cover": 0.5414,
+"line_total": 232.5,
+"p_over": 0.495
+},
+"401910215": {
+"p_home": 0.3908,
+"margin": -4.32,
+"total": 216.72,
+"matchup": "SA @ MEM",
+"home": "MEM",
+"away": "SA",
+"day": "2026-12-29",
+"home_spread": 5.5,
+"p_cover": 0.536,
+"line_total": 217.5,
+"p_over": 0.4831
+},
+"401910216": {
+"p_home": 0.8228,
+"margin": 12.47,
+"total": 224.07,
+"matchup": "MIL @ OKC",
+"home": "OKC",
+"away": "MIL",
+"day": "2026-12-29",
+"home_spread": -12.5,
+"p_cover": 0.4992,
+"line_total": 224.5,
+"p_over": 0.4908
+},
+"401910217": {
+"p_home": 0.6597,
+"margin": 5.82,
+"total": 222.12,
+"matchup": "BKN @ POR",
+"home": "POR",
+"away": "BKN",
+"day": "2026-12-29",
+"home_spread": -6.5,
+"p_cover": 0.4793,
+"line_total": 222.5,
+"p_over": 0.4917
+},
+"401910218": {
+"p_home": 0.2783,
+"margin": -8.02,
+"total": 226.26,
+"matchup": "PHI @ SAC",
+"home": "SAC",
+"away": "PHI",
+"day": "2026-12-29",
+"home_spread": 8.5,
+"p_cover": 0.5147,
+"line_total": 227.5,
+"p_over": 0.4733
+},
+"401910219": {
+"p_home": 0.4574,
+"margin": -1.74,
+"total": 226.25,
+"matchup": "HOU @ LAL",
+"home": "LAL",
+"away": "HOU",
+"day": "2026-12-29",
+"home_spread": 1.5,
+"p_cover": 0.4925,
+"line_total": 225.5,
+"p_over": 0.5162
 }
 },
 "singles": {
@@ -5790,7 +5907,8 @@
 "dk": 1.8695652173913042,
 "label": "Under 230.5"
 }
-]
+],
+"2026-12-29": []
 },
 "combos": {
 "2026-11-04": [],
@@ -6283,6 +6401,7 @@
 "dk": 2.974
 }
 ],
-"2026-12-28": []
+"2026-12-28": [],
+"2026-12-29": []
 }
 }

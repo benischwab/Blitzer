@@ -1,52 +1,4 @@
 {
-"401910207": {
-"matchup": "NO @ TOR",
-"home": "TOR",
-"away": "NO",
-"out": [
-"Kawhi Leonard",
-"Scottie Barnes",
-"Trayce Jackson-Davis"
-],
-"dtd": [],
-"spread": -4.5,
-"total": 223.5,
-"p_home": 0.5977
-},
-"401910208": {
-"matchup": "CLE @ BOS",
-"home": "BOS",
-"away": "CLE",
-"out": [
-"Jaylon Tyson",
-"Nae'Qwan Tomlin"
-],
-"dtd": [],
-"spread": -9.5,
-"total": 221.5,
-"p_home": 0.7846
-},
-"401910209": {
-"matchup": "GS @ PHX",
-"home": "PHX",
-"away": "GS",
-"out": [
-"Al Horford",
-"De'Anthony Melton",
-"Dillon Brooks",
-"Draymond Green",
-"Jimmy Butler III",
-"Koa Peat",
-"Kristaps Porzingis",
-"Mark Williams",
-"Moses Moody",
-"Stephen Curry"
-],
-"dtd": [],
-"spread": -9.5,
-"total": 220.5,
-"p_home": 0.7313
-},
 "401910210": {
 "matchup": "MIN @ DEN",
 "home": "DEN",
@@ -57,16 +9,15 @@
 "Jaylen Clark",
 "Joan Beringer",
 "Jonathan Kuminga",
+"Rui Hachimura",
 "Spencer Jones",
 "Terrence Shannon Jr.",
 "Trevon Brazile"
 ],
-"dtd": [
-"Rui Hachimura"
-],
+"dtd": [],
 "spread": -6.5,
 "total": 230.5,
-"p_home": 0.6866
+"p_home": 0.6856
 },
 "_tips": [
 "Under 230.5 (MIN @ DEN)"

@@ -4687,17 +4687,17 @@
 "p_over": 0.4554
 },
 "401910210": {
-"p_home": 0.6866,
-"margin": 6.93,
-"total": 226.48,
+"p_home": 0.6856,
+"margin": 6.64,
+"total": 226.19,
 "matchup": "MIN @ DEN",
 "home": "DEN",
 "away": "MIN",
 "day": "2026-12-28",
 "home_spread": -6.5,
-"p_cover": 0.5131,
+"p_cover": 0.5042,
 "line_total": 230.5,
-"p_over": 0.414
+"p_over": 0.4079
 }
 },
 "singles": {
@@ -5786,7 +5786,7 @@
 "market": "total",
 "side": "under",
 "line": 230.5,
-"p": 0.586,
+"p": 0.5921,
 "dk": 1.8695652173913042,
 "label": "Under 230.5"
 }

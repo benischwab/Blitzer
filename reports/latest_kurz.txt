@@ -1,12 +1,15 @@
-• 2er-Kombi: Sieg OKC + Sieg POR – 54%, ab 1.90
-• 3er-Kombi: Sieg OKC + Sieg POR + Sieg ATL – 34%, ab 3.06
+ÄNDERUNGEN:
+• ORL @ CHA: Total 206.5 → 204.5
 
-01:00 CHI@ATL: ATL 62% · U231.5 52%
-01:00 ORL@CHA: ORL 52% · U206.5 51%
+• 2er-Kombi: Sieg OKC + Sieg POR – 54%, ab 1.90
+• 3er-Kombi: Sieg PHI + Sieg IND + Sieg POR – 34%, ab 3.07
+
+01:00 CHI@ATL: ATL 61% · U231.5 52%
+01:00 ORL@CHA: ORL 52% · O204.5 50%
 01:00 LAC@IND: IND 71% · U224.5 51%
 02:00 MIA@DAL: DAL 51% · U232.5 50%
 02:00 SA@MEM: SA 61% · U217.5 52%
 02:00 MIL@OKC: OKC 82% · U224.5 51%
-04:00 BKN@POR: POR 66% · U222.5 51%
+04:00 BKN@POR: POR 66% · U221.5 50%
 04:00 PHI@SAC: PHI 72% · U227.5 53%
 04:30 HOU@LAL: HOU 54% · O225.5 52%

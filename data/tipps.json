@@ -4700,7 +4700,7 @@
 "p_over": 0.4079
 },
 "401910211": {
-"p_home": 0.6192,
+"p_home": 0.6107,
 "margin": 4.41,
 "total": 230.57,
 "matchup": "CHI @ ATL",
@@ -4715,26 +4715,26 @@
 "401910212": {
 "p_home": 0.4834,
 "margin": 0.1,
-"total": 206.07,
+"total": 204.67,
 "matchup": "ORL @ CHA",
 "home": "CHA",
 "away": "ORL",
 "day": "2026-12-29",
 "home_spread": -1.5,
 "p_cover": 0.4573,
-"line_total": 206.5,
-"p_over": 0.4906
+"line_total": 204.5,
+"p_over": 0.5036
 },
 "401910213": {
 "p_home": 0.7058,
-"margin": 6.91,
+"margin": 7.61,
 "total": 224.1,
 "matchup": "LAC @ IND",
 "home": "IND",
 "away": "LAC",
 "day": "2026-12-29",
-"home_spread": -6.5,
-"p_cover": 0.5127,
+"home_spread": -7.5,
+"p_cover": 0.5035,
 "line_total": 224.5,
 "p_over": 0.4914
 },
@@ -4752,7 +4752,7 @@
 "p_over": 0.495
 },
 "401910215": {
-"p_home": 0.3908,
+"p_home": 0.3851,
 "margin": -4.32,
 "total": 216.72,
 "matchup": "SA @ MEM",
@@ -4780,15 +4780,15 @@
 "401910217": {
 "p_home": 0.6597,
 "margin": 5.82,
-"total": 222.12,
+"total": 221.42,
 "matchup": "BKN @ POR",
 "home": "POR",
 "away": "BKN",
 "day": "2026-12-29",
 "home_spread": -6.5,
 "p_cover": 0.4793,
-"line_total": 222.5,
-"p_over": 0.4917
+"line_total": 221.5,
+"p_over": 0.4982
 },
 "401910218": {
 "p_home": 0.2783,

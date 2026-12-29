@@ -1,6 +1,9 @@
 # NBA-Tipps für die Nacht 29.12.–30.12.2026
 
-Stand: Di 29.12. 05:12 Uhr · 9 Spiele · Datenbasis: 478 Saisonspiele · Heimvorteil 1.5 Pkt · Liga-Schnitt 112.2 Pkt/Team
+Stand: Di 29.12. 05:47 Uhr · 9 Spiele · Datenbasis: 478 Saisonspiele · Heimvorteil 1.5 Pkt · Liga-Schnitt 112.2 Pkt/Team
+
+## Änderungen seit dem letzten Bericht
+- ORL @ CHA: Total 206.5 → 204.5
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -20,10 +23,10 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 - **Trefferchance 54%** · DK-Quote 1.64 (-11.2%) · **lohnt ab Sporttip-Gesamtquote 1.90** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
 
 **3er-Kombi (höhere Quote)**
-- Sieg OKC (MIL @ OKC) — 82%, DK 1.16
+- Sieg PHI (PHI @ SAC) — 72%, DK 1.30
+- Sieg IND (LAC @ IND) — 71%, DK 1.36
 - Sieg POR (BKN @ POR) — 66%, DK 1.41
-- Sieg ATL (CHI @ ATL) — 62%, DK 1.48
-- **Trefferchance 34%** · DK-Quote 2.42 (-18.6%) · **lohnt ab Sporttip-Gesamtquote 3.06** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
+- **Trefferchance 34%** · DK-Quote 2.51 (-15.8%) · **lohnt ab Sporttip-Gesamtquote 3.07** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
 
 **Sichere Spieler-Linien** (konstanteste Spieler, Chance ≈ 75 %)
 - Giannis Antetokounmpo (MIA, MIA @ DAL): über 35.5 P+R+A — 78% · lohnt ab Quote **1.32**
@@ -39,9 +42,9 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 - ORL @ CHA: Handicap ORL +1.5 — Modell 63%
 - MIA @ DAL: Handicap DAL +1.5 — Modell 62%
 - SA @ MEM: Handicap MEM +5.5 — Modell 61%
+- SA @ MEM: Sieg MEM — Modell 46% vs. Markt 35%
 - MIA @ DAL: Sieg DAL — Modell 58% vs. Markt 48%
 - ORL @ CHA: Sieg ORL — Modell 59% vs. Markt 49%
-- CHI @ ATL: Handicap CHI +5.5 — Modell 60%
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 243/367 richtig (66%), Brier 0.218
@@ -83,7 +86,7 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 ## Spiele
 
 ### CHI @ ATL — Mi 01:00 Uhr
-**Sieg:** ATL 62% (faire Quote 1.61) · CHI 38% (2.63) — Markt ATL 65%
+**Sieg:** ATL 61% (faire Quote 1.64) · CHI 39% (2.57) — Markt ATL 64%
 **Prognose:** ATL 117.5 – CHI 113.1 (Diff. ATL +4.4, Total 230.6)
 **Handicap** ATL -5.5: ATL deckt 47% · CHI +5.5 deckt 53%
 **Over/Under 231.5:** Over 48% (2.08) · Under 52% (1.92)
@@ -106,10 +109,10 @@ _ATL out: Mouhamed Gueye*, Aaron Wiggins*, Jalen Johnson*, CJ McCollum*, Asa New
 
 ### ORL @ CHA — Mi 01:00 Uhr
 **Sieg:** CHA 48% (faire Quote 2.07) · ORL 52% (1.94) — Markt CHA 51%
-**Prognose:** CHA 103.1 – ORL 103.0 (Diff. CHA +0.1, Total 206.1)
+**Prognose:** CHA 102.4 – ORL 102.3 (Diff. CHA +0.1, Total 204.7)
 **Handicap** CHA -1.5: CHA deckt 46% · ORL +1.5 deckt 54%
-**Over/Under 206.5:** Over 49% (2.04) · Under 51% (1.96)
-**Total-Faustregel:** Over lohnt bis 202.5 · Under lohnt ab 209.5 (≥57%)
+**Over/Under 204.5:** Over 50% (1.99) · Under 50% (2.01)
+**Total-Faustregel:** Over lohnt bis 200.5 · Under lohnt ab 208.5 (≥57%)
 **Form (letzte 5):** CHA NSSSS (+5.0) · ORL NSNSS (+8.2)
 _CHA out: Moussa Diabate*, Coby White*, Kon Knueppel · CHA fraglich: Naz Reid* · ORL out: Jonathan Isaac*, Paolo Banchero*, Jase Richardson*, Franz Wagner, Goga Bitadze, Noah Penda, Izaiyah Nelson_ (* = Meldung der letzten 24 h)
 > 📰 Orlando Magic's Desmond Bane says Nigerian influence on NBA deserves more recognition
@@ -128,8 +131,8 @@ _CHA out: Moussa Diabate*, Coby White*, Kon Knueppel · CHA fraglich: Naz Reid* 
 
 ### LAC @ IND — Mi 01:00 Uhr
 **Sieg:** IND 71% (faire Quote 1.42) · LAC 29% (3.40) — Markt IND 71%
-**Prognose:** IND 115.5 – LAC 108.6 (Diff. IND +6.9, Total 224.1)
-**Handicap** IND -6.5: IND deckt 51% · LAC +6.5 deckt 49%
+**Prognose:** IND 115.9 – LAC 108.2 (Diff. IND +7.6, Total 224.1)
+**Handicap** IND -7.5: IND deckt 50% · LAC +7.5 deckt 50%
 **Over/Under 224.5:** Over 49% (2.04) · Under 51% (1.97)
 **Total-Faustregel:** Over lohnt bis 220.5 · Under lohnt ab 227.5 (≥57%)
 **Form (letzte 5):** IND SNSSN (+3.4) · LAC NNSNN (-13.0)
@@ -171,7 +174,7 @@ _DAL out: Tobi Lawal*, P.J. Washington*, Kyrie Irving*, Dereck Lively II*, Jett 
 | Davion Mitchell (MIA) | 34 | 12.7 (10.5 / 13.5) | 2.8 | 8.2 | 1.5 | 23.7 |
 
 ### SA @ MEM — Mi 02:00 Uhr
-**Sieg:** MEM 39% (faire Quote 2.56) · SA 61% (1.64) — Markt MEM 36%
+**Sieg:** MEM 39% (faire Quote 2.60) · SA 61% (1.63) — Markt MEM 35%
 **Prognose:** MEM 106.2 – SA 110.5 (Diff. SA +4.3, Total 216.7)
 **Handicap** MEM +5.5: MEM deckt 54% · SA -5.5 deckt 46%
 **Over/Under 217.5:** Over 48% (2.07) · Under 52% (1.93)
@@ -216,10 +219,10 @@ _OKC out: Jaylin Williams*, Ajay Mitchell, Jalen Williams, Thomas Sorber, Cason 
 
 ### BKN @ POR — Mi 04:00 Uhr
 **Sieg:** POR 66% (faire Quote 1.52) · BKN 34% (2.94) — Markt POR 68%
-**Prognose:** POR 114.0 – BKN 108.1 (Diff. POR +5.8, Total 222.1)
+**Prognose:** POR 113.6 – BKN 107.8 (Diff. POR +5.8, Total 221.4)
 **Handicap** POR -6.5: POR deckt 48% · BKN +6.5 deckt 52%
-**Over/Under 222.5:** Over 49% (2.03) · Under 51% (1.97)
-**Total-Faustregel:** Over lohnt bis 218.5 · Under lohnt ab 225.5 (≥57%)
+**Over/Under 221.5:** Over 50% (2.01) · Under 50% (1.99)
+**Total-Faustregel:** Over lohnt bis 217.5 · Under lohnt ab 225.5 (≥57%)
 **Form (letzte 5):** POR SNNNN (-5.2) · BKN SSNSN (+2.0)
 _POR out: Damian Lillard*, Vit Krejci, Shaedon Sharpe · POR fraglich: Donovan Clingan* · BKN out: Nolan Traore_ (* = Meldung der letzten 24 h)
 > 📰 Anthony Davis trade guide: 76ers, Warriors, Hawks, Blazers, Raptors proposals

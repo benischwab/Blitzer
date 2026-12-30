@@ -1,11 +1,17 @@
-• 2er-Kombi: Sieg IND + Sieg PHI – 53%, ab 1.95
+ÄNDERUNGEN:
+• SA @ MEM: Kris Murray fällt NEU aus
+• SA @ MEM: Handicap MEM +3.5 → +5.5
+• SA @ MEM: Sieg MEM 41% → 36%
+• HOU @ LAL: Handicap LAL +1.5 → +3.5
+• Neue Tipps: DAL +2.5 (MIA @ DAL)
 
-01:00 CHI@ATL: ATL 62% · U233.5 53%
-01:00 ORL@CHA: ORL 51% · O204.5 50%
-01:00 LAC@IND: IND 74% · O221.5 51%
-02:00 MIA@DAL: DAL 51% · O230.5 51%
-02:00 SA@MEM: SA 59% · U218.5 52%
+TIPPS (ab Mindestquote):
+• DAL +2.5 (MIA @ DAL) 55% – ab 1.87
+• 2er-Kombi: Sieg OKC + Sieg SA – 54%, ab 1.91
+
+02:00 MIA@DAL: MIA 51% · O230.5 51%
+02:00 SA@MEM: SA 64% · U218.5 53%
 02:00 MIL@OKC: OKC 84% · U226.5 54%
 04:00 BKN@POR: POR 71% · U223.5 51%
-04:00 PHI@SAC: PHI 72% · U227.5 54%
-04:30 HOU@LAL: HOU 54% · O224.5 52%
+04:00 PHI@SAC: PHI 72% · U226.5 53%
+04:30 HOU@LAL: HOU 57% · O223.5 53%

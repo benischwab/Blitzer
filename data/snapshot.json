@@ -1,70 +1,4 @@
 {
-"401910211": {
-"matchup": "CHI @ ATL",
-"home": "ATL",
-"away": "CHI",
-"out": [
-"Aaron Wiggins",
-"Asa Newell",
-"CJ McCollum",
-"Henri Veesaar",
-"Jalen Johnson",
-"Jalen Smith",
-"Mouhamed Gueye"
-],
-"dtd": [
-"Corey Kispert",
-"Nic Claxton",
-"Zach Collins"
-],
-"spread": -5.5,
-"total": 233.5,
-"p_home": 0.6249
-},
-"401910212": {
-"matchup": "ORL @ CHA",
-"home": "CHA",
-"away": "ORL",
-"out": [
-"Coby White",
-"Franz Wagner",
-"Goga Bitadze",
-"Izaiyah Nelson",
-"Jonathan Isaac",
-"Kon Knueppel",
-"Moussa Diabate",
-"Noah Penda",
-"Paolo Banchero"
-],
-"dtd": [
-"Naz Reid"
-],
-"spread": -1.5,
-"total": 204.5,
-"p_home": 0.4864
-},
-"401910213": {
-"matchup": "LAC @ IND",
-"home": "IND",
-"away": "LAC",
-"out": [
-"Ben Sheppard",
-"Bradley Beal",
-"Isaiah Jackson",
-"Jordan Miller",
-"Quenton Jackson",
-"Tyrese Haliburton"
-],
-"dtd": [
-"Baba Miller",
-"Darius Garland",
-"Jarace Walker",
-"Pascal Siakam"
-],
-"spread": -8.5,
-"total": 221.5,
-"p_home": 0.7363
-},
 "401910214": {
 "matchup": "MIA @ DAL",
 "home": "DAL",
@@ -77,9 +11,9 @@
 "Tobi Lawal"
 ],
 "dtd": [],
-"spread": 1.5,
+"spread": 2.5,
 "total": 230.5,
-"p_home": 0.5053
+"p_home": 0.4945
 },
 "401910215": {
 "matchup": "SA @ MEM",
@@ -91,20 +25,18 @@
 "Jayden Quaintance",
 "Karim Lopez",
 "Keldon Johnson",
+"Kris Murray",
 "Quinten Post",
 "Richie Saunders",
 "Ty Jerome"
 ],
 "dtd": [
-"Jordan McLaughlin",
-"Kris Murray",
 "Lawson Lovering",
-"Maliq Brown",
-"Victor Wembanyama"
+"Maliq Brown"
 ],
-"spread": 3.5,
+"spread": 5.5,
 "total": 218.5,
-"p_home": 0.4111
+"p_home": 0.3553
 },
 "401910216": {
 "matchup": "MIL @ OKC",
@@ -159,7 +91,7 @@
 "LeBron James"
 ],
 "spread": 8.5,
-"total": 227.5,
+"total": 226.5,
 "p_home": 0.2818
 },
 "401910219": {
@@ -173,10 +105,12 @@
 "Luka Doncic",
 "Tari Eason"
 ],
-"spread": 1.5,
-"total": 224.5,
-"p_home": 0.458
+"spread": 3.5,
+"total": 223.5,
+"p_home": 0.4295
 },
-"_tips": [],
+"_tips": [
+"DAL +2.5 (MIA @ DAL)"
+],
 "_game_day": "2026-12-29"
 }

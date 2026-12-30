@@ -1,6 +1,13 @@
 # NBA-Tipps für die Nacht 29.12.–30.12.2026
 
-Stand: Di 29.12. 22:52 Uhr · 9 Spiele · Datenbasis: 482 Saisonspiele · Heimvorteil 1.5 Pkt · Liga-Schnitt 112.2 Pkt/Team
+Stand: Mi 30.12. 01:53 Uhr · 6 Spiele · Datenbasis: 482 Saisonspiele · Heimvorteil 1.5 Pkt · Liga-Schnitt 112.2 Pkt/Team
+
+## Änderungen seit dem letzten Bericht
+- SA @ MEM: Kris Murray fällt NEU aus
+- SA @ MEM: Handicap MEM +3.5 → +5.5
+- SA @ MEM: Sieg MEM 41% → 36%
+- HOU @ LAL: Handicap LAL +1.5 → +3.5
+- Neue Tipps: DAL +2.5 (MIA @ DAL)
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -10,13 +17,14 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 
 | Tipp | Spiel | Chance | DK-Quote | EV (DK) | Mindestquote |
 |---|---|---|---|---|---|
-| Sieg SA | SA @ MEM | 59% | 1.58 | -7.1% | **1.75** | _(nur mit besserer Quote)_
-| Sieg ATL | CHI @ ATL | 62% | 1.46 | -8.6% | **1.65** | _(nur mit besserer Quote)_
+| DAL +2.5 | MIA @ DAL | 55% | 1.90 | +4.6% | **1.87** |
+| Sieg HOU | HOU @ LAL | 57% | 1.68 | -4.4% | **1.81** | _(nur mit besserer Quote)_
+| Sieg SA | SA @ MEM | 64% | 1.42 | -8.3% | **1.60** | _(nur mit besserer Quote)_
 
 **Sichere 2er-Kombi**
-- Sieg IND (LAC @ IND) — 74%, DK 1.28
-- Sieg PHI (PHI @ SAC) — 72%, DK 1.28
-- **Trefferchance 53%** · DK-Quote 1.64 (-13.3%) · **lohnt ab Sporttip-Gesamtquote 1.95** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
+- Sieg OKC (MIL @ OKC) — 84%, DK 1.16
+- Sieg SA (SA @ MEM) — 64%, DK 1.42
+- **Trefferchance 54%** · DK-Quote 1.65 (-10.9%) · **lohnt ab Sporttip-Gesamtquote 1.91** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
 
 **3er-Kombi (höhere Quote)**
 - Keine passende Kombi heute.
@@ -32,11 +40,11 @@ _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. L
 
 ## Auffälligkeiten (eigenes Modell ≠ Buchmacher)
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
+- MIA @ DAL: Handicap DAL +2.5 — Modell 65%
 - BKN @ POR: Handicap BKN +9.5 — Modell 64%
 - BKN @ POR: Sieg BKN — Modell 39% vs. Markt 25%
-- ORL @ CHA: Handicap ORL +1.5 — Modell 63%
+- MIA @ DAL: Sieg DAL — Modell 58% vs. Markt 46%
 - MIL @ OKC: Under 226.5 — Modell-Total 219.9 (62%)
-- MIA @ DAL: Handicap DAL +1.5 — Modell 62%
 - PHI @ SAC: Sieg SAC — Modell 36% vs. Markt 25%
 
 ## Bilanz bisheriger Tipps
@@ -62,81 +70,16 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 
 ## Spiele
 
-### CHI @ ATL — Mi 01:00 Uhr
-**Sieg:** ATL 62% (faire Quote 1.60) · CHI 38% (2.67) — Markt ATL 66%
-**Prognose:** ATL 118.2 – CHI 113.8 (Diff. ATL +4.4, Total 231.9)
-**Handicap** ATL -5.5: ATL deckt 47% · CHI +5.5 deckt 53%
-**Over/Under 233.5:** Over 47% (2.15) · Under 53% (1.87)
-**Total-Faustregel:** Over lohnt bis 228.5 · Under lohnt ab 235.5 (≥57%)
-**Form (letzte 5):** ATL SNSNN (-3.0) · CHI SNNSN (+0.2)
-_ATL out: CJ McCollum*, Mouhamed Gueye*, Aaron Wiggins*, Jalen Johnson*, Asa Newell, Henri Veesaar · ATL fraglich: Corey Kispert* · CHI out: Jalen Smith · CHI fraglich: Zach Collins*, Nic Claxton*_ (* = Meldung der letzten 24 h)
-> 📰 Draymond Green latest among athletes to suit up far from where they became stars
-> 📰 2027 NBA draft lottery: Projections, odds for top picks, plus relegation chances
-
-| Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
-|---|---|---|---|---|---|---|
-| Nickeil Alexander-Walker (ATL) | 32 | 19.4 (16.5 / 20.5) | 3.2 | 3.2 | 2.5 | 25.7 |
-| Onyeka Okongwu (ATL) | 30 | 17.6 (14.5 / 18.5) | 7.9 | 2.8 | 2.6 | 28.3 |
-| Luguentz Dort (ATL) | 27 | 11.7 (7.5 / 11.5) | 3.6 | 1.3 | 1.9 | 16.6 |
-| Kingston Flemings (ATL) | 29 | 11.1 (8.5 / 11.5) | 2.8 | 5.8 | 0.5 | 19.8 |
-| Norman Powell (CHI) | 29 | 21.4 (17.5 / 22.5) | 2.1 | 2.1 | 2.3 | 25.7 |
-| Matas Buzelis (CHI) | 28 | 15.6 (13.5 / 16.5) | 4.9 | 2.4 | 2.2 | 22.9 |
-| Josh Giddey (CHI) | 29 | 10.4 (7.5 / 10.5) | 7.4 | 8.9 | 1.1 | 26.6 |
-| Nic Claxton (CHI) | 23 | 9.6 (7.5 / 10.5) | 6.3 | 1.5 | 0.0 | 17.4 |
-
-### ORL @ CHA — Mi 01:00 Uhr
-**Sieg:** CHA 49% (faire Quote 2.06) · ORL 51% (1.95) — Markt CHA 52%
-**Prognose:** CHA 102.4 – ORL 102.3 (Diff. CHA +0.1, Total 204.7)
-**Handicap** CHA -1.5: CHA deckt 46% · ORL +1.5 deckt 54%
-**Over/Under 204.5:** Over 50% (1.99) · Under 50% (2.01)
-**Total-Faustregel:** Over lohnt bis 200.5 · Under lohnt ab 208.5 (≥57%)
-**Form (letzte 5):** CHA NSSSS (+5.0) · ORL NSNSS (+8.2)
-_CHA out: Kon Knueppel*, Coby White*, Moussa Diabate* · CHA fraglich: Naz Reid* · ORL out: Jonathan Isaac, Paolo Banchero, Franz Wagner, Goga Bitadze, Noah Penda, Izaiyah Nelson_ (* = Meldung der letzten 24 h)
-> 📰 Hornets PG White to miss at least 2 weeks with groin strain
-> 📰 2027 NBA draft lottery: Projections, odds for top picks, plus relegation chances
-
-| Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
-|---|---|---|---|---|---|---|
-| Brandon Miller (CHA) | 33 | 19.6 (15.5 / 20.5) | 4.7 | 3.7 | 2.5 | 28.2 |
-| Naz Reid (CHA) | 35 | 17.8 (14.5 / 18.5) | 9.2 | 2.9 | 2.4 | 29.8 |
-| Grayson Allen (CHA) | 29 | 13.7 (9.5 / 13.5) | 3.4 | 2.9 | 2.6 | 20.1 |
-| Dennis Schroder (CHA) | 24 | 9.5 (5.5 / 9.5) | 2.4 | 4.2 | 1.1 | 16.2 |
-| Desmond Bane (ORL) | 34 | 21.0 (18.5 / 21.5) | 3.0 | 3.5 | 4.2 | 27.6 |
-| Jalen Suggs (ORL) | 30 | 14.5 (9.5 / 14.5) | 5.5 | 5.3 | 1.8 | 25.3 |
-| Tristan da Silva (ORL) | 31 | 13.7 (11.5 / 14.5) | 3.7 | 1.6 | 3.0 | 19.1 |
-| Anthony Black (ORL) | 32 | 13.1 (10.5 / 13.5) | 5.2 | 4.9 | 1.3 | 23.2 |
-
-### LAC @ IND — Mi 01:00 Uhr
-**Sieg:** IND 74% (faire Quote 1.36) · LAC 26% (3.79) — Markt IND 75%
-**Prognose:** IND 115.2 – LAC 106.9 (Diff. IND +8.3, Total 222.0)
-**Handicap** IND -8.5: IND deckt 49% · LAC +8.5 deckt 51%
-**Over/Under 221.5:** Over 51% (1.95) · Under 49% (2.05)
-**Total-Faustregel:** Over lohnt bis 218.5 · Under lohnt ab 225.5 (≥57%)
-**Form (letzte 5):** IND SNSSN (+3.4) · LAC NNSNN (-13.0)
-_IND out: Tyrese Haliburton, Quenton Jackson, Ben Sheppard · IND fraglich: Jarace Walker*, Pascal Siakam* · LAC out: Isaiah Jackson*, Bradley Beal, Jordan Miller · LAC fraglich: Baba Miller*, Darius Garland*_ (* = Meldung der letzten 24 h)
-> 📰 2026-27 NBA trade grades: Anthony Davis, Aaron Gordon and more
-
-| Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
-|---|---|---|---|---|---|---|
-| Pascal Siakam (IND) | 31 | 21.6 (19.5 / 22.5) | 4.7 | 3.3 | 2.0 | 29.5 |
-| Aaron Nesmith (IND) | 31 | 16.6 (13.5 / 17.5) | 3.5 | 2.7 | 2.6 | 22.7 |
-| Kelly Oubre Jr. (IND) | 28 | 14.5 (11.5 / 15.5) | 4.1 | 0.7 | 2.1 | 19.2 |
-| Ivica Zubac (IND) | 27 | 13.2 (10.5 / 13.5) | 10.8 | 1.8 | 0.0 | 25.9 |
-| Darius Garland (LAC) | 29 | 16.8 (13.5 / 17.5) | 2.0 | 6.9 | 1.9 | 25.6 |
-| Brandon Ingram (LAC) | 29 | 15.5 (12.5 / 15.5) | 3.9 | 3.5 | 1.4 | 22.9 |
-| Brook Lopez (LAC) | 25 | 13.4 (9.5 / 13.5) | 4.9 | 1.6 | 2.5 | 19.9 |
-| Max Strus (LAC) | 26 | 8.8 (5.5 / 8.5) | 5.2 | 2.5 | 1.9 | 16.6 |
-
 ### MIA @ DAL — Mi 02:00 Uhr
-**Sieg:** DAL 51% (faire Quote 1.98) · MIA 49% (2.02) — Markt DAL 47%
-**Prognose:** DAL 115.3 – MIA 115.5 (Diff. MIA +0.2, Total 230.8)
-**Handicap** DAL +1.5: DAL deckt 54% · MIA -1.5 deckt 46%
+**Sieg:** DAL 49% (faire Quote 2.02) · MIA 51% (1.98) — Markt DAL 46%
+**Prognose:** DAL 115.0 – MIA 115.8 (Diff. MIA +0.9, Total 230.8)
+**Handicap** DAL +2.5: DAL deckt 55% · MIA -2.5 deckt 45%
 **Over/Under 230.5:** Over 51% (1.97) · Under 49% (2.03)
 **Total-Faustregel:** Over lohnt bis 227.5 · Under lohnt ab 234.5 (≥57%)
 **Form (letzte 5):** DAL NSSSS (+8.4) · MIA SSNNN (-13.4)
-_DAL out: Tobi Lawal*, P.J. Washington*, Kyrie Irving*, Dereck Lively II, Jett Howard_ (* = Meldung der letzten 24 h)
+_DAL out: Tobi Lawal, P.J. Washington, Kyrie Irving, Dereck Lively II, Jett Howard_
+> 📰 Victor Wembanyama, Giannis Antetokounmpo lead All-Star vote
 > 📰 Anthony Davis-Draymond Green trade leads list of surprising NBA deals
-> 📰 NBA MVP tiers: What coaches, execs say about eight players leading the race
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
@@ -150,13 +93,14 @@ _DAL out: Tobi Lawal*, P.J. Washington*, Kyrie Irving*, Dereck Lively II, Jett H
 | Davion Mitchell (MIA) | 34 | 12.7 (10.5 / 13.5) | 2.8 | 8.2 | 1.5 | 23.7 |
 
 ### SA @ MEM — Mi 02:00 Uhr
-**Sieg:** MEM 41% (faire Quote 2.43) · SA 59% (1.70) — Markt MEM 39%
-**Prognose:** MEM 107.3 – SA 110.2 (Diff. SA +2.9, Total 217.5)
-**Handicap** MEM +3.5: MEM deckt 52% · SA -3.5 deckt 48%
-**Over/Under 218.5:** Over 48% (2.09) · Under 52% (1.91)
-**Total-Faustregel:** Over lohnt bis 213.5 · Under lohnt ab 221.5 (≥57%)
+**Sieg:** MEM 36% (faire Quote 2.81) · SA 64% (1.55) — Markt MEM 32%
+**Prognose:** MEM 106.2 – SA 110.9 (Diff. SA +4.7, Total 217.1)
+**Handicap** MEM +5.5: MEM deckt 53% · SA -5.5 deckt 47%
+**Over/Under 218.5:** Over 47% (2.12) · Under 53% (1.89)
+**Total-Faustregel:** Over lohnt bis 213.5 · Under lohnt ab 220.5 (≥57%)
 **Form (letzte 5):** MEM NSSSN (+10.0) · SA SSSSS (+14.0)
-_MEM out: Quinten Post*, Karim Lopez, Ty Jerome, GG Jackson, Richie Saunders · MEM fraglich: Kris Murray*, Lawson Lovering · SA out: Jayden Quaintance, De'Aaron Fox, Keldon Johnson · SA fraglich: Jordan McLaughlin*, Victor Wembanyama*, Maliq Brown_ (* = Meldung der letzten 24 h)
+_MEM out: Kris Murray*, Quinten Post, Karim Lopez, Ty Jerome, GG Jackson, Richie Saunders · MEM fraglich: Lawson Lovering · SA out: Jayden Quaintance, De'Aaron Fox, Keldon Johnson · SA fraglich: Maliq Brown_ (* = Meldung der letzten 24 h)
+> 📰 Victor Wembanyama, Giannis Antetokounmpo lead All-Star vote
 > 📰 NBA MVP tiers: What coaches, execs say about eight players leading the race
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
@@ -164,7 +108,6 @@ _MEM out: Quinten Post*, Karim Lopez, Ty Jerome, GG Jackson, Richie Saunders · 
 | Cedric Coward (MEM) | 30 | 18.8 (15.5 / 19.5) | 6.9 | 3.6 | 2.8 | 29.5 |
 | Cam Spencer (MEM) | 31 | 15.9 (13.5 / 16.5) | 3.5 | 7.0 | 2.3 | 26.4 |
 | Jaylen Wells (MEM) | 23 | 7.9 (5.5 / 8.5) | 3.5 | 1.4 | 1.3 | 12.8 |
-| Kris Murray (MEM) | 24 | 5.2 (3.5 / 5.5) | 4.0 | 2.2 | 0.7 | 11.3 |
 | Victor Wembanyama (SA) | 33 | 32.2 (29.5 / 33.5) | 13.3 | 2.3 | 2.0 | 47.9 |
 | Dylan Harper (SA) | 31 | 18.3 (14.5 / 18.5) | 4.6 | 5.4 | 1.1 | 28.4 |
 | Stephon Castle (SA) | 33 | 17.5 (14.5 / 18.5) | 4.3 | 7.3 | 2.4 | 29.2 |
@@ -177,9 +120,9 @@ _MEM out: Quinten Post*, Karim Lopez, Ty Jerome, GG Jackson, Richie Saunders · 
 **Over/Under 226.5:** Over 46% (2.19) · Under 54% (1.84)
 **Total-Faustregel:** Over lohnt bis 220.5 · Under lohnt ab 228.5 (≥57%)
 **Form (letzte 5):** OKC SNSSS (+6.8) · MIL NNNNN (-13.0)
-_OKC out: Jaylin Williams*, Ajay Mitchell, Jalen Williams, Thomas Sorber, Cason Wallace, Chet Holmgren · MIL out: Ryan Rollins*, Jaime Jaquez Jr., Kyle Kuzma, Myles Turner_ (* = Meldung der letzten 24 h)
+_OKC out: Jaylin Williams, Ajay Mitchell, Jalen Williams, Thomas Sorber, Cason Wallace, Chet Holmgren · MIL out: Ryan Rollins*, Jaime Jaquez Jr., Kyle Kuzma, Myles Turner_ (* = Meldung der letzten 24 h)
+> 📰 Victor Wembanyama, Giannis Antetokounmpo lead All-Star vote
 > 📰 2026-27 NBA trade grades: Anthony Davis, Aaron Gordon and more
-> 📰 2027 NBA draft lottery: Projections, odds for top picks, plus relegation chances
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
@@ -215,14 +158,14 @@ _POR out: Vit Krejci, Shaedon Sharpe · POR fraglich: Donovan Clingan* · BKN ou
 
 ### PHI @ SAC — Mi 04:00 Uhr
 **Sieg:** SAC 28% (faire Quote 3.55) · PHI 72% (1.39) — Markt SAC 25%
-**Prognose:** SAC 109.1 – PHI 116.7 (Diff. PHI +7.5, Total 225.8)
+**Prognose:** SAC 108.8 – PHI 116.3 (Diff. PHI +7.5, Total 225.1)
 **Handicap** SAC +8.5: SAC deckt 53% · PHI -8.5 deckt 47%
-**Over/Under 227.5:** Over 46% (2.16) · Under 54% (1.86)
-**Total-Faustregel:** Over lohnt bis 222.5 · Under lohnt ab 229.5 (≥57%)
+**Over/Under 226.5:** Over 47% (2.13) · Under 53% (1.89)
+**Total-Faustregel:** Over lohnt bis 221.5 · Under lohnt ab 228.5 (≥57%)
 **Form (letzte 5):** SAC SNNNN (-9.0) · PHI SNNSS (-2.2)
 _SAC out: Leaky Black*, Keegan Murray, Ben Simmons · PHI out: Jaylen Brown*, Ariel Hukporti · PHI fraglich: Joel Embiid*, LeBron James*_ (* = Meldung der letzten 24 h)
-> 📰 2026-27 NBA trade grades: Anthony Davis, Aaron Gordon and more
-> 📰 Draymond Green latest among athletes to suit up far from where they became stars
+> 📰 Sixers rule out Jaylen Brown (hamstring management) vs. Kings
+> 📰 Victor Wembanyama, Giannis Antetokounmpo lead All-Star vote
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
@@ -236,15 +179,15 @@ _SAC out: Leaky Black*, Keegan Murray, Ben Simmons · PHI out: Jaylen Brown*, Ar
 | VJ Edgecombe (PHI) | 34 | 14.0 (11.5 / 14.5) | 4.8 | 4.7 | 1.7 | 23.6 |
 
 ### HOU @ LAL — Mi 04:30 Uhr
-**Sieg:** LAL 46% (faire Quote 2.18) · HOU 54% (1.84) — Markt LAL 47%
-**Prognose:** LAL 111.9 – HOU 113.7 (Diff. HOU +1.8, Total 225.6)
-**Handicap** LAL +1.5: LAL deckt 49% · HOU -1.5 deckt 51%
-**Over/Under 224.5:** Over 52% (1.91) · Under 48% (2.10)
-**Total-Faustregel:** Over lohnt bis 221.5 · Under lohnt ab 229.5 (≥57%)
+**Sieg:** LAL 43% (faire Quote 2.33) · HOU 57% (1.75) — Markt LAL 43%
+**Prognose:** LAL 110.9 – HOU 114.0 (Diff. HOU +3.2, Total 224.9)
+**Handicap** LAL +3.5: LAL deckt 51% · HOU -3.5 deckt 49%
+**Over/Under 223.5:** Over 53% (1.88) · Under 47% (2.13)
+**Total-Faustregel:** Over lohnt bis 221.5 · Under lohnt ab 228.5 (≥57%)
 **Form (letzte 5):** LAL SSNNS (-4.6) · HOU SSNSN (+9.2)
 _LAL out: Cameron Carr* · LAL fraglich: Luka Doncic* · HOU fraglich: Tari Eason*_ (* = Meldung der letzten 24 h)
+> 📰 Victor Wembanyama, Giannis Antetokounmpo lead All-Star vote
 > 📰 Anthony Davis-Draymond Green trade leads list of surprising NBA deals
-> 📰 2027 NBA draft lottery: Projections, odds for top picks, plus relegation chances
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|

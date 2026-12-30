@@ -1,37 +1,4 @@
 {
-"401910217": {
-"matchup": "BKN @ POR",
-"home": "POR",
-"away": "BKN",
-"out": [
-"Nolan Traore",
-"Shaedon Sharpe",
-"Vit Krejci"
-],
-"dtd": [],
-"spread": -9.5,
-"total": 223.5,
-"p_home": 0.7146
-},
-"401910218": {
-"matchup": "PHI @ SAC",
-"home": "SAC",
-"away": "PHI",
-"out": [
-"Ariel Hukporti",
-"Ben Simmons",
-"Jaylen Brown",
-"Keegan Murray",
-"Leaky Black"
-],
-"dtd": [
-"Joel Embiid",
-"LeBron James"
-],
-"spread": 10.5,
-"total": 228.5,
-"p_home": 0.2516
-},
 "401910219": {
 "matchup": "HOU @ LAL",
 "home": "LAL",
@@ -41,9 +8,9 @@
 "Tari Eason"
 ],
 "dtd": [],
-"spread": -1.5,
-"total": 226.5,
-"p_home": 0.5024
+"spread": 1.5,
+"total": 225.5,
+"p_home": 0.4825
 },
 "_tips": [],
 "_game_day": "2026-12-29"

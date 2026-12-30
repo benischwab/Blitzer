@@ -1,13 +1,5 @@
 ÄNDERUNGEN:
-• PHI @ SAC: Handicap SAC +8.5 → +10.5
-• PHI @ SAC: Total 226.5 → 228.5
-• HOU @ LAL: Tari Eason fällt NEU aus
-• HOU @ LAL: Handicap LAL +3.5 → -1.5
-• HOU @ LAL: Total 223.5 → 226.5
-• HOU @ LAL: Sieg LAL 43% → 50%
-• Gestrichen: DAL +2.5 (MIA @ DAL)
+• HOU @ LAL: Handicap LAL -1.5 → +1.5
 
 
-04:00 BKN@POR: POR 71% · U223.5 51%
-04:00 PHI@SAC: PHI 75% · U228.5 54%
-04:30 HOU@LAL: LAL 50% · U226.5 51%
+04:30 HOU@LAL: HOU 52% · O225.5 50%

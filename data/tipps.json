@@ -4804,17 +4804,17 @@
 "p_over": 0.4569
 },
 "401910219": {
-"p_home": 0.5024,
-"margin": 1.16,
-"total": 226.2,
+"p_home": 0.4825,
+"margin": -0.94,
+"total": 225.5,
 "matchup": "HOU @ LAL",
 "home": "LAL",
 "away": "HOU",
 "day": "2026-12-29",
-"home_spread": -1.5,
-"p_cover": 0.4897,
-"line_total": 226.5,
-"p_over": 0.4936
+"home_spread": 1.5,
+"p_cover": 0.5173,
+"line_total": 225.5,
+"p_over": 0.5
 }
 },
 "singles": {

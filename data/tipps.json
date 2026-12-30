@@ -4815,6 +4815,84 @@
 "p_cover": 0.5173,
 "line_total": 225.5,
 "p_over": 0.5
+},
+"401910220": {
+"p_home": 0.7629,
+"margin": 9.62,
+"total": 217.38,
+"matchup": "NO @ DET",
+"home": "DET",
+"away": "NO",
+"day": "2026-12-30",
+"home_spread": -9.5,
+"p_cover": 0.5036,
+"line_total": 217.5,
+"p_over": 0.4973
+},
+"401910221": {
+"p_home": 0.7141,
+"margin": 8.03,
+"total": 217.69,
+"matchup": "WSH @ TOR",
+"home": "TOR",
+"away": "WSH",
+"day": "2026-12-30",
+"home_spread": -8.5,
+"p_cover": 0.4856,
+"line_total": 218.5,
+"p_over": 0.4826
+},
+"401910222": {
+"p_home": 0.1958,
+"margin": -11.81,
+"total": 225.11,
+"matchup": "BOS @ CHI",
+"home": "CHI",
+"away": "BOS",
+"day": "2026-12-30",
+"home_spread": 12.5,
+"p_cover": 0.5213,
+"line_total": 225.5,
+"p_over": 0.4917
+},
+"401910223": {
+"p_home": 0.624,
+"margin": 4.97,
+"total": 218.79,
+"matchup": "PHI @ PHX",
+"home": "PHX",
+"away": "PHI",
+"day": "2026-12-30",
+"home_spread": -4.5,
+"p_cover": 0.5143,
+"line_total": 221.5,
+"p_over": 0.4417
+},
+"401910224": {
+"p_home": 0.3687,
+"margin": -4.99,
+"total": 222.97,
+"matchup": "NY @ UTAH",
+"home": "UTAH",
+"away": "NY",
+"day": "2026-12-30",
+"home_spread": 5.5,
+"p_cover": 0.5156,
+"line_total": 224.5,
+"p_over": 0.467
+},
+"401910225": {
+"p_home": 0.4131,
+"margin": -3.63,
+"total": 217.36,
+"matchup": "HOU @ GS",
+"home": "GS",
+"away": "HOU",
+"day": "2026-12-30",
+"home_spread": 4.5,
+"p_cover": 0.5266,
+"line_total": 218.5,
+"p_over": 0.4753
 }
 },
 "singles": {
@@ -5919,6 +5997,18 @@
 "dk": 1.900900900900901,
 "label": "DAL +2.5"
 }
+],
+"2026-12-30": [
+{
+"game_id": "401910223",
+"matchup": "PHI @ PHX",
+"market": "total",
+"side": "under",
+"line": 221.5,
+"p": 0.5583,
+"dk": 1.900900900900901,
+"label": "Under 221.5"
+}
 ]
 },
 "combos": {
@@ -6413,6 +6503,7 @@
 }
 ],
 "2026-12-28": [],
-"2026-12-29": []
+"2026-12-29": [],
+"2026-12-30": []
 }
 }

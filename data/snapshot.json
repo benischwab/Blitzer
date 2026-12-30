@@ -1,17 +1,127 @@
 {
-"401910219": {
-"matchup": "HOU @ LAL",
-"home": "LAL",
-"away": "HOU",
+"401910220": {
+"matchup": "NO @ DET",
+"home": "DET",
+"away": "NO",
 "out": [
-"Cameron Carr",
-"Tari Eason"
+"Cade Cunningham",
+"Jalen Duren",
+"John Collins",
+"Saddiq Bey",
+"Taurean Prince"
+],
+"dtd": [
+"Michael Porter Jr.",
+"Tolu Smith",
+"Ugonna Onyenso"
+],
+"spread": -9.5,
+"total": 217.5,
+"p_home": 0.7629
+},
+"401910221": {
+"matchup": "WSH @ TOR",
+"home": "TOR",
+"away": "WSH",
+"out": [
+"Draymond Green",
+"Jamir Watkins",
+"Justin Champagnie",
+"Kawhi Leonard",
+"Kristaps Porzingis",
+"Kyshawn George",
+"Moses Moody",
+"Scottie Barnes",
+"Trayce Jackson-Davis",
+"Tristan Vukcevic",
+"Will Riley"
+],
+"dtd": [
+"Felix Okpara",
+"Immanuel Quickley",
+"Nate Bittle"
+],
+"spread": -8.5,
+"total": 218.5,
+"p_home": 0.7141
+},
+"401910222": {
+"matchup": "BOS @ CHI",
+"home": "CHI",
+"away": "BOS",
+"out": [
+"Devin Carter",
+"Jalen Smith"
+],
+"dtd": [
+"Nic Claxton",
+"Zach Collins"
+],
+"spread": 12.5,
+"total": 225.5,
+"p_home": 0.1958
+},
+"401910223": {
+"matchup": "PHI @ PHX",
+"home": "PHX",
+"away": "PHI",
+"out": [
+"Ariel Hukporti",
+"Dillon Brooks",
+"Joel Embiid",
+"Koa Peat",
+"LeBron James",
+"Mark Williams"
 ],
 "dtd": [],
-"spread": 1.5,
-"total": 225.5,
-"p_home": 0.4825
+"spread": -4.5,
+"total": 221.5,
+"p_home": 0.624
 },
-"_tips": [],
-"_game_day": "2026-12-29"
+"401910224": {
+"matchup": "NY @ UTAH",
+"home": "UTAH",
+"away": "NY",
+"out": [
+"Darryn Peterson",
+"Josh Green",
+"Jusuf Nurkic",
+"Miles McBride",
+"Mohamed Diawara"
+],
+"dtd": [
+"Jaxson Hayes",
+"Tyler Nickel"
+],
+"spread": 5.5,
+"total": 224.5,
+"p_home": 0.3687
+},
+"401910225": {
+"matchup": "HOU @ GS",
+"home": "GS",
+"away": "HOU",
+"out": [
+"Anthony Davis",
+"De'Anthony Melton",
+"Fred VanVleet",
+"Jimmy Butler III",
+"Kevin Durant",
+"Stephen Curry"
+],
+"dtd": [
+"Alperen Sengun",
+"Gary Payton II",
+"Julian Phillips",
+"Tari Eason",
+"Will Richard"
+],
+"spread": 4.5,
+"total": 218.5,
+"p_home": 0.4131
+},
+"_tips": [
+"Under 221.5 (PHI @ PHX)"
+],
+"_game_day": "2026-12-30"
 }

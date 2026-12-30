@@ -1,17 +1,13 @@
 ÄNDERUNGEN:
-• SA @ MEM: Kris Murray fällt NEU aus
-• SA @ MEM: Handicap MEM +3.5 → +5.5
-• SA @ MEM: Sieg MEM 41% → 36%
-• HOU @ LAL: Handicap LAL +1.5 → +3.5
-• Neue Tipps: DAL +2.5 (MIA @ DAL)
+• PHI @ SAC: Handicap SAC +8.5 → +10.5
+• PHI @ SAC: Total 226.5 → 228.5
+• HOU @ LAL: Tari Eason fällt NEU aus
+• HOU @ LAL: Handicap LAL +3.5 → -1.5
+• HOU @ LAL: Total 223.5 → 226.5
+• HOU @ LAL: Sieg LAL 43% → 50%
+• Gestrichen: DAL +2.5 (MIA @ DAL)
 
-TIPPS (ab Mindestquote):
-• DAL +2.5 (MIA @ DAL) 55% – ab 1.87
-• 2er-Kombi: Sieg OKC + Sieg SA – 54%, ab 1.91
 
-02:00 MIA@DAL: MIA 51% · O230.5 51%
-02:00 SA@MEM: SA 64% · U218.5 53%
-02:00 MIL@OKC: OKC 84% · U226.5 54%
 04:00 BKN@POR: POR 71% · U223.5 51%
-04:00 PHI@SAC: PHI 72% · U226.5 53%
-04:30 HOU@LAL: HOU 57% · O223.5 53%
+04:00 PHI@SAC: PHI 75% · U228.5 54%
+04:30 HOU@LAL: LAL 50% · U226.5 51%

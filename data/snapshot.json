@@ -1,64 +1,4 @@
 {
-"401910214": {
-"matchup": "MIA @ DAL",
-"home": "DAL",
-"away": "MIA",
-"out": [
-"Dereck Lively II",
-"Jett Howard",
-"Kyrie Irving",
-"P.J. Washington",
-"Tobi Lawal"
-],
-"dtd": [],
-"spread": 2.5,
-"total": 230.5,
-"p_home": 0.4945
-},
-"401910215": {
-"matchup": "SA @ MEM",
-"home": "MEM",
-"away": "SA",
-"out": [
-"De'Aaron Fox",
-"GG Jackson",
-"Jayden Quaintance",
-"Karim Lopez",
-"Keldon Johnson",
-"Kris Murray",
-"Quinten Post",
-"Richie Saunders",
-"Ty Jerome"
-],
-"dtd": [
-"Lawson Lovering",
-"Maliq Brown"
-],
-"spread": 5.5,
-"total": 218.5,
-"p_home": 0.3553
-},
-"401910216": {
-"matchup": "MIL @ OKC",
-"home": "OKC",
-"away": "MIL",
-"out": [
-"Ajay Mitchell",
-"Cason Wallace",
-"Chet Holmgren",
-"Jaime Jaquez Jr.",
-"Jalen Williams",
-"Jaylin Williams",
-"Kyle Kuzma",
-"Myles Turner",
-"Ryan Rollins",
-"Thomas Sorber"
-],
-"dtd": [],
-"spread": -12.5,
-"total": 226.5,
-"p_home": 0.8367
-},
 "401910217": {
 "matchup": "BKN @ POR",
 "home": "POR",
@@ -68,12 +8,10 @@
 "Shaedon Sharpe",
 "Vit Krejci"
 ],
-"dtd": [
-"Donovan Clingan"
-],
+"dtd": [],
 "spread": -9.5,
 "total": 223.5,
-"p_home": 0.7107
+"p_home": 0.7146
 },
 "401910218": {
 "matchup": "PHI @ SAC",
@@ -90,27 +28,23 @@
 "Joel Embiid",
 "LeBron James"
 ],
-"spread": 8.5,
-"total": 226.5,
-"p_home": 0.2818
+"spread": 10.5,
+"total": 228.5,
+"p_home": 0.2516
 },
 "401910219": {
 "matchup": "HOU @ LAL",
 "home": "LAL",
 "away": "HOU",
 "out": [
-"Cameron Carr"
-],
-"dtd": [
-"Luka Doncic",
+"Cameron Carr",
 "Tari Eason"
 ],
-"spread": 3.5,
-"total": 223.5,
-"p_home": 0.4295
+"dtd": [],
+"spread": -1.5,
+"total": 226.5,
+"p_home": 0.5024
 },
-"_tips": [
-"DAL +2.5 (MIA @ DAL)"
-],
+"_tips": [],
 "_game_day": "2026-12-29"
 }

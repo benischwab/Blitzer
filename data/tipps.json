@@ -4882,17 +4882,17 @@
 "p_over": 0.467
 },
 "401910225": {
-"p_home": 0.3899,
-"margin": -4.02,
-"total": 218.37,
+"p_home": 0.4099,
+"margin": -3.29,
+"total": 217.63,
 "matchup": "HOU @ GS",
 "home": "GS",
 "away": "HOU",
 "day": "2026-12-30",
 "home_spread": 4.5,
-"p_cover": 0.5147,
+"p_cover": 0.5372,
 "line_total": 220.5,
-"p_over": 0.4541
+"p_over": 0.4384
 }
 },
 "singles": {
@@ -6008,6 +6008,16 @@
 "p": 0.5583,
 "dk": 1.900900900900901,
 "label": "Under 221.5"
+},
+{
+"game_id": "401910225",
+"matchup": "HOU @ GS",
+"market": "total",
+"side": "under",
+"line": 220.5,
+"p": 0.5616,
+"dk": 1.925925925925926,
+"label": "Under 220.5"
 }
 ]
 },

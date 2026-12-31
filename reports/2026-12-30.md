@@ -1,6 +1,11 @@
 # NBA-Tipps für die Nacht 30.12.–31.12.2026
 
-Stand: Mi 30.12. 22:31 Uhr · 6 Spiele · Datenbasis: 491 Saisonspiele · Heimvorteil 1.5 Pkt · Liga-Schnitt 112.2 Pkt/Team
+Stand: Do 31.12. 01:33 Uhr · 5 Spiele · Datenbasis: 491 Saisonspiele · Heimvorteil 1.5 Pkt · Liga-Schnitt 112.2 Pkt/Team
+
+## Änderungen seit dem letzten Bericht
+- WSH @ TOR: Immanuel Quickley fällt NEU aus
+- HOU @ GS: Gary Payton II fällt NEU aus
+- HOU @ GS: Total 218.5 → 220.5
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -11,19 +16,19 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 | Tipp | Spiel | Chance | DK-Quote | EV (DK) | Mindestquote |
 |---|---|---|---|---|---|
 | Under 221.5 | PHI @ PHX | 56% | 1.90 | +6.1% | **1.84** |
-| Sieg PHX | PHI @ PHX | 62% | 1.58 | -1.3% | **1.65** | _(nur mit besserer Quote)_
-| Sieg TOR | WSH @ TOR | 71% | 1.32 | -5.6% | **1.44** | _(nur mit besserer Quote)_
+| Sieg PHX | PHI @ PHX | 62% | 1.60 | -1.1% | **1.66** | _(nur mit besserer Quote)_
+| Sieg HOU | HOU @ GS | 61% | 1.54 | -6.0% | **1.69** | _(nur mit besserer Quote)_
 
 **Sichere 2er-Kombi**
-- Sieg DET (NO @ DET) — 76%, DK 1.25
-- Sieg TOR (WSH @ TOR) — 71%, DK 1.32
-- **Trefferchance 54%** · DK-Quote 1.65 (-9.9%) · **lohnt ab Sporttip-Gesamtquote 1.89** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
+- Sieg BOS (BOS @ CHI) — 80%, DK 1.17
+- Sieg NY (NY @ UTAH) — 64%, DK 1.47
+- **Trefferchance 51%** · DK-Quote 1.71 (-12.0%) · **lohnt ab Sporttip-Gesamtquote 2.01** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
 
 **3er-Kombi (höhere Quote)**
 - Sieg BOS (BOS @ CHI) — 80%, DK 1.17
-- Sieg TOR (WSH @ TOR) — 71%, DK 1.32
-- Sieg PHX (PHI @ PHX) — 62%, DK 1.58
-- **Trefferchance 36%** · DK-Quote 2.44 (-12.6%) · **lohnt ab Sporttip-Gesamtquote 2.87** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
+- Sieg TOR (WSH @ TOR) — 67%, DK 1.34
+- Sieg PHX (PHI @ PHX) — 62%, DK 1.60
+- **Trefferchance 33%** · DK-Quote 2.51 (-16.1%) · **lohnt ab Sporttip-Gesamtquote 3.08** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
 
 **Sichere Spieler-Linien** (konstanteste Spieler, Chance ≈ 75 %)
 - Jayson Tatum (BOS, BOS @ CHI): über 35.5 P+R+A — 78% · lohnt ab Quote **1.31**
@@ -37,11 +42,11 @@ _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. L
 ## Auffälligkeiten (eigenes Modell ≠ Buchmacher)
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
 - PHI @ PHX: Under 221.5 — Modell-Total 212.5 (67%)
+- WSH @ TOR: Sieg WSH — Modell 43% vs. Markt 29%
+- HOU @ GS: Under 220.5 — Modell-Total 213.4 (63%)
+- WSH @ TOR: Handicap WSH +7.5 — Modell 63%
+- WSH @ TOR: Under 218.5 — Modell-Total 211.5 (63%)
 - NY @ UTAH: Under 224.5 — Modell-Total 219.4 (60%)
-- BOS @ CHI: Sieg CHI — Modell 24% vs. Markt 18%
-- HOU @ GS: Sieg GS — Modell 46% vs. Markt 39%
-- PHI @ PHX: Sieg PHX — Modell 66% vs. Markt 61%
-- WSH @ TOR: Sieg WSH — Modell 32% vs. Markt 27%
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 252/380 richtig (66%), Brier 0.215
@@ -71,45 +76,23 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 
 ## Spiele
 
-### NO @ DET — Do 01:00 Uhr
-**Sieg:** DET 76% (faire Quote 1.31) · NO 24% (4.22) — Markt DET 77%
-**Prognose:** DET 113.5 – NO 103.9 (Diff. DET +9.6, Total 217.4)
-**Handicap** DET -9.5: DET deckt 50% · NO +9.5 deckt 50%
-**Over/Under 217.5:** Over 50% (2.01) · Under 50% (1.99)
-**Total-Faustregel:** Over lohnt bis 213.5 · Under lohnt ab 221.5 (≥57%)
-**Form (letzte 5):** DET NSNSS (-0.8) · NO NNNNN (-10.2)
-_DET out: Jalen Duren, John Collins, Taurean Prince, Cade Cunningham · DET fraglich: Ugonna Onyenso*, Tolu Smith · NO out: Saddiq Bey* · NO fraglich: Michael Porter Jr.*_ (* = Meldung der letzten 24 h)
-> 📰 NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1
-> 📰 2026-27 NBA season: Biggest storylines, award predictions, projected standings
-
-| Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
-|---|---|---|---|---|---|---|
-| Daniss Jenkins (DET) | 33 | 16.2 (13.5 / 16.5) | 2.9 | 5.2 | 2.7 | 24.3 |
-| Isaiah Joe (DET) | 29 | 15.7 (12.5 / 16.5) | 2.3 | 3.5 | 3.1 | 21.3 |
-| Duncan Robinson (DET) | 30 | 14.9 (12.5 / 15.5) | 2.4 | 2.6 | 3.4 | 19.8 |
-| Ausar Thompson (DET) | 30 | 12.1 (10.5 / 12.5) | 8.7 | 6.2 | 0.1 | 27.2 |
-| Zion Williamson (NO) | 34 | 21.1 (18.5 / 22.5) | 5.1 | 3.0 | 0.5 | 29.4 |
-| Michael Porter Jr. (NO) | 32 | 16.8 (13.5 / 17.5) | 6.8 | 2.2 | 2.5 | 25.8 |
-| Jalen Green (NO) | 29 | 14.6 (12.5 / 15.5) | 3.1 | 2.8 | 1.5 | 20.5 |
-| Jeremiah Fears (NO) | 32 | 14.4 (11.5 / 15.5) | 4.3 | 5.1 | 0.9 | 23.8 |
-
 ### WSH @ TOR — Do 01:30 Uhr
-**Sieg:** TOR 71% (faire Quote 1.40) · WSH 29% (3.50) — Markt TOR 73%
-**Prognose:** TOR 112.9 – WSH 104.8 (Diff. TOR +8.0, Total 217.7)
-**Handicap** TOR -8.5: TOR deckt 49% · WSH +8.5 deckt 51%
-**Over/Under 218.5:** Over 48% (2.07) · Under 52% (1.93)
-**Total-Faustregel:** Over lohnt bis 213.5 · Under lohnt ab 221.5 (≥57%)
+**Sieg:** TOR 67% (faire Quote 1.49) · WSH 33% (3.05) — Markt TOR 71%
+**Prognose:** TOR 111.2 – WSH 105.2 (Diff. TOR +6.1, Total 216.4)
+**Handicap** TOR -7.5: TOR deckt 46% · WSH +7.5 deckt 54%
+**Over/Under 218.5:** Over 46% (2.20) · Under 54% (1.84)
+**Total-Faustregel:** Over lohnt bis 212.5 · Under lohnt ab 220.5 (≥57%)
 **Form (letzte 5):** TOR SNNNS (-7.8) · WSH NSNSN (-3.6)
-_TOR out: Scottie Barnes, Trayce Jackson-Davis, Kawhi Leonard · TOR fraglich: Nate Bittle*, Immanuel Quickley · WSH out: Draymond Green*, Will Riley*, Kyshawn George*, Kristaps Porzingis, Moses Moody, Tristan Vukcevic, Justin Champagnie, Jamir Watkins · WSH fraglich: Felix Okpara*_ (* = Meldung der letzten 24 h)
+_TOR out: Immanuel Quickley*, Scottie Barnes, Trayce Jackson-Davis, Kawhi Leonard · WSH out: Draymond Green*, Will Riley*, Kyshawn George*, Kristaps Porzingis, Moses Moody, Tristan Vukcevic, Justin Champagnie, Jamir Watkins · WSH fraglich: Felix Okpara*_ (* = Meldung der letzten 24 h)
 > 📰 Bobby Marks: CBA prevents Draymond from going back to Warriors this season
 > 📰 NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
 | RJ Barrett (TOR) | 34 | 20.4 (17.5 / 21.5) | 5.8 | 4.3 | 1.3 | 30.4 |
-| Immanuel Quickley (TOR) | 32 | 19.3 (15.5 / 19.5) | 3.9 | 7.4 | 2.4 | 30.5 |
 | Collin Murray-Boyles (TOR) | 26 | 13.3 (10.5 / 13.5) | 7.0 | 2.5 | 0.6 | 22.8 |
 | Jakob Poeltl (TOR) | 27 | 12.6 (9.5 / 13.5) | 7.6 | 1.7 | 0.0 | 21.9 |
+| Jamison Battle (TOR) | 22 | 10.5 (7.5 / 10.5) | 4.2 | 0.5 | 2.3 | 15.2 |
 | Anthony Davis (WSH) | 35 | 23.4 (20.5 / 24.5) | 12.2 | 2.6 | 0.6 | 38.1 |
 | AJ Dybantsa (WSH) | 35 | 17.5 (15.5 / 18.5) | 6.7 | 3.7 | 1.0 | 27.9 |
 | Trae Young (WSH) | 34 | 17.1 (14.5 / 17.5) | 3.0 | 9.3 | 2.6 | 29.4 |
@@ -122,7 +105,7 @@ _TOR out: Scottie Barnes, Trayce Jackson-Davis, Kawhi Leonard · TOR fraglich: N
 **Over/Under 225.5:** Over 49% (2.03) · Under 51% (1.97)
 **Total-Faustregel:** Over lohnt bis 221.5 · Under lohnt ab 228.5 (≥57%)
 **Form (letzte 5):** CHI NNSNN (-0.8) · BOS SSSSS (+16.2)
-_CHI spielt Back-to-Back · CHI out: Jalen Smith · CHI fraglich: Zach Collins*, Nic Claxton* · BOS out: Devin Carter*_ (* = Meldung der letzten 24 h)
+_CHI spielt Back-to-Back · CHI out: Jalen Smith · BOS out: Devin Carter*_ (* = Meldung der letzten 24 h)
 > 📰 Updated NBA championship and MVP odds: Warriors' odds shorten following trade
 > 📰 NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1
 
@@ -138,13 +121,13 @@ _CHI spielt Back-to-Back · CHI out: Jalen Smith · CHI fraglich: Zach Collins*,
 | Payton Pritchard (BOS) | 30 | 15.6 (12.5 / 16.5) | 2.5 | 4.4 | 2.6 | 22.5 |
 
 ### PHI @ PHX — Do 03:00 Uhr
-**Sieg:** PHX 62% (faire Quote 1.60) · PHI 38% (2.66) — Markt PHX 61%
-**Prognose:** PHX 111.9 – PHI 106.9 (Diff. PHX +5.0, Total 218.8)
-**Handicap** PHX -4.5: PHX deckt 51% · PHI +4.5 deckt 49%
+**Sieg:** PHX 62% (faire Quote 1.62) · PHI 38% (2.62) — Markt PHX 60%
+**Prognose:** PHX 111.5 – PHI 107.3 (Diff. PHX +4.3, Total 218.8)
+**Handicap** PHX -3.5: PHX deckt 52% · PHI +3.5 deckt 48%
 **Over/Under 221.5:** Over 44% (2.26) · Under 56% (1.79)
 **Total-Faustregel:** Over lohnt bis 215.5 · Under lohnt ab 222.5 (≥57%)
 **Form (letzte 5):** PHX SSNNS (-3.8) · PHI NNSSS (+5.8)
-_PHX out: Dillon Brooks, Koa Peat, Mark Williams · PHI spielt Back-to-Back · PHI out: Joel Embiid*, LeBron James*, Ariel Hukporti_ (* = Meldung der letzten 24 h)
+_PHX out: Koa Peat*, Dillon Brooks*, Mark Williams · PHI spielt Back-to-Back · PHI out: Joel Embiid*, LeBron James*, Ariel Hukporti_ (* = Meldung der letzten 24 h)
 > 📰 Updated NBA championship and MVP odds: Warriors' odds shorten following trade
 > 📰 76ers rule out LeBron, Embiid vs. Suns; Brown no longer on injury report
 
@@ -160,13 +143,13 @@ _PHX out: Dillon Brooks, Koa Peat, Mark Williams · PHI spielt Back-to-Back · P
 | Dean Wade (PHI) | 24 | 5.1 (3.5 / 5.5) | 4.1 | 1.5 | 1.2 | 10.7 |
 
 ### NY @ UTAH — Do 03:00 Uhr
-**Sieg:** UTAH 37% (faire Quote 2.71) · NY 63% (1.58) — Markt UTAH 36%
+**Sieg:** UTAH 36% (faire Quote 2.77) · NY 64% (1.57) — Markt UTAH 35%
 **Prognose:** UTAH 109.0 – NY 114.0 (Diff. NY +5.0, Total 223.0)
 **Handicap** UTAH +5.5: UTAH deckt 52% · NY -5.5 deckt 48%
 **Over/Under 224.5:** Over 47% (2.14) · Under 53% (1.88)
 **Total-Faustregel:** Over lohnt bis 219.5 · Under lohnt ab 226.5 (≥57%)
 **Form (letzte 5):** UTAH NNSNS (-1.0) · NY NNNNS (-3.2)
-_UTAH out: Jusuf Nurkic*, Josh Green, Darryn Peterson · UTAH fraglich: Jaxson Hayes* · NY out: Miles McBride*, Mohamed Diawara · NY fraglich: Tyler Nickel_ (* = Meldung der letzten 24 h)
+_UTAH out: Jusuf Nurkic, Josh Green, Darryn Peterson · UTAH fraglich: Jaxson Hayes* · NY out: Mohamed Diawara*, Miles McBride · NY fraglich: Tyler Nickel_ (* = Meldung der letzten 24 h)
 > 📰 NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1
 > 📰 2026-27 NBA season: Biggest storylines, award predictions, projected standings
 
@@ -182,15 +165,15 @@ _UTAH out: Jusuf Nurkic*, Josh Green, Darryn Peterson · UTAH fraglich: Jaxson H
 | OG Anunoby (NY) | 33 | 15.6 (13.5 / 16.5) | 5.3 | 2.2 | 2.2 | 23.0 |
 
 ### HOU @ GS — Do 04:00 Uhr
-**Sieg:** GS 41% (faire Quote 2.42) · HOU 59% (1.70) — Markt GS 39%
-**Prognose:** GS 106.9 – HOU 110.5 (Diff. HOU +3.6, Total 217.4)
-**Handicap** GS +4.5: GS deckt 53% · HOU -4.5 deckt 47%
-**Over/Under 218.5:** Over 48% (2.10) · Under 52% (1.91)
-**Total-Faustregel:** Over lohnt bis 213.5 · Under lohnt ab 221.5 (≥57%)
+**Sieg:** GS 39% (faire Quote 2.57) · HOU 61% (1.64) — Markt GS 38%
+**Prognose:** GS 107.2 – HOU 111.2 (Diff. HOU +4.0, Total 218.4)
+**Handicap** GS +4.5: GS deckt 51% · HOU -4.5 deckt 49%
+**Over/Under 220.5:** Over 45% (2.20) · Under 55% (1.83)
+**Total-Faustregel:** Over lohnt bis 214.5 · Under lohnt ab 222.5 (≥57%)
 **Form (letzte 5):** GS NNNSN (-5.0) · HOU SNSNN (+3.4)
-_GS out: De'Anthony Melton*, Stephen Curry*, Anthony Davis*, Jimmy Butler III · GS fraglich: Gary Payton II*, Will Richard* · HOU spielt Back-to-Back · HOU out: Fred VanVleet*, Kevin Durant* · HOU fraglich: Alperen Sengun*, Julian Phillips*, Tari Eason*_ (* = Meldung der letzten 24 h)
+_GS out: Gary Payton II*, De'Anthony Melton*, Stephen Curry*, Anthony Davis, Jimmy Butler III · GS fraglich: Will Richard* · HOU spielt Back-to-Back · HOU out: Fred VanVleet*, Kevin Durant* · HOU fraglich: Tari Eason*, Alperen Sengun*, Julian Phillips*_ (* = Meldung der letzten 24 h)
+> 📰 Rockets' Kevin Durant, Fred VanVleet to sit out Wednesday against Warriors
 > 📰 Updated NBA championship and MVP odds: Warriors' odds shorten following trade
-> 📰 Why Mad Dog thinks getting AD is 'excellent' for Warriors
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|

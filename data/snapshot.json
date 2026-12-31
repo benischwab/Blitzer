@@ -1,30 +1,11 @@
 {
-"401910220": {
-"matchup": "NO @ DET",
-"home": "DET",
-"away": "NO",
-"out": [
-"Cade Cunningham",
-"Jalen Duren",
-"John Collins",
-"Saddiq Bey",
-"Taurean Prince"
-],
-"dtd": [
-"Michael Porter Jr.",
-"Tolu Smith",
-"Ugonna Onyenso"
-],
-"spread": -9.5,
-"total": 217.5,
-"p_home": 0.7629
-},
 "401910221": {
 "matchup": "WSH @ TOR",
 "home": "TOR",
 "away": "WSH",
 "out": [
 "Draymond Green",
+"Immanuel Quickley",
 "Jamir Watkins",
 "Justin Champagnie",
 "Kawhi Leonard",
@@ -37,13 +18,11 @@
 "Will Riley"
 ],
 "dtd": [
-"Felix Okpara",
-"Immanuel Quickley",
-"Nate Bittle"
+"Felix Okpara"
 ],
-"spread": -8.5,
+"spread": -7.5,
 "total": 218.5,
-"p_home": 0.7141
+"p_home": 0.6718
 },
 "401910222": {
 "matchup": "BOS @ CHI",
@@ -53,10 +32,7 @@
 "Devin Carter",
 "Jalen Smith"
 ],
-"dtd": [
-"Nic Claxton",
-"Zach Collins"
-],
+"dtd": [],
 "spread": 12.5,
 "total": 225.5,
 "p_home": 0.1958
@@ -74,9 +50,9 @@
 "Mark Williams"
 ],
 "dtd": [],
-"spread": -4.5,
+"spread": -3.5,
 "total": 221.5,
-"p_home": 0.624
+"p_home": 0.6187
 },
 "401910224": {
 "matchup": "NY @ UTAH",
@@ -95,7 +71,7 @@
 ],
 "spread": 5.5,
 "total": 224.5,
-"p_home": 0.3687
+"p_home": 0.3616
 },
 "401910225": {
 "matchup": "HOU @ GS",
@@ -105,20 +81,20 @@
 "Anthony Davis",
 "De'Anthony Melton",
 "Fred VanVleet",
+"Gary Payton II",
 "Jimmy Butler III",
 "Kevin Durant",
 "Stephen Curry"
 ],
 "dtd": [
 "Alperen Sengun",
-"Gary Payton II",
 "Julian Phillips",
 "Tari Eason",
 "Will Richard"
 ],
 "spread": 4.5,
-"total": 218.5,
-"p_home": 0.4131
+"total": 220.5,
+"p_home": 0.3899
 },
 "_tips": [
 "Under 221.5 (PHI @ PHX)"

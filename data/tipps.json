@@ -4830,17 +4830,17 @@
 "p_over": 0.4973
 },
 "401910221": {
-"p_home": 0.7141,
-"margin": 8.03,
-"total": 217.69,
+"p_home": 0.6718,
+"margin": 6.05,
+"total": 216.41,
 "matchup": "WSH @ TOR",
 "home": "TOR",
 "away": "WSH",
 "day": "2026-12-30",
-"home_spread": -8.5,
-"p_cover": 0.4856,
+"home_spread": -7.5,
+"p_cover": 0.4556,
 "line_total": 218.5,
-"p_over": 0.4826
+"p_over": 0.4551
 },
 "401910222": {
 "p_home": 0.1958,
@@ -4853,23 +4853,23 @@
 "home_spread": 12.5,
 "p_cover": 0.5213,
 "line_total": 225.5,
-"p_over": 0.4917
+"p_over": 0.4916
 },
 "401910223": {
-"p_home": 0.624,
-"margin": 4.97,
+"p_home": 0.6187,
+"margin": 4.27,
 "total": 218.79,
 "matchup": "PHI @ PHX",
 "home": "PHX",
 "away": "PHI",
 "day": "2026-12-30",
-"home_spread": -4.5,
-"p_cover": 0.5143,
+"home_spread": -3.5,
+"p_cover": 0.5235,
 "line_total": 221.5,
 "p_over": 0.4417
 },
 "401910224": {
-"p_home": 0.3687,
+"p_home": 0.3616,
 "margin": -4.99,
 "total": 222.97,
 "matchup": "NY @ UTAH",
@@ -4882,17 +4882,17 @@
 "p_over": 0.467
 },
 "401910225": {
-"p_home": 0.4131,
-"margin": -3.63,
-"total": 217.36,
+"p_home": 0.3899,
+"margin": -4.02,
+"total": 218.37,
 "matchup": "HOU @ GS",
 "home": "GS",
 "away": "HOU",
 "day": "2026-12-30",
 "home_spread": 4.5,
-"p_cover": 0.5266,
-"line_total": 218.5,
-"p_over": 0.4753
+"p_cover": 0.5147,
+"line_total": 220.5,
+"p_over": 0.4541
 }
 },
 "singles": {

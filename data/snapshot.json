@@ -1,28 +1,171 @@
 {
-"401910225": {
-"matchup": "HOU @ GS",
-"home": "GS",
-"away": "HOU",
+"401910226": {
+"matchup": "SA @ CHA",
+"home": "CHA",
+"away": "SA",
 "out": [
-"Anthony Davis",
-"De'Anthony Melton",
-"Fred VanVleet",
-"Gary Payton II",
-"Jimmy Butler III",
-"Kevin Durant",
-"Stephen Curry",
-"Tari Eason"
+"Coby White",
+"De'Aaron Fox",
+"Jayden Quaintance",
+"Keldon Johnson",
+"Kon Knueppel"
 ],
 "dtd": [
-"Alperen Sengun",
-"Julian Phillips"
+"Maliq Brown"
+],
+"spread": 8.5,
+"total": 208.5,
+"p_home": 0.256
+},
+"401910227": {
+"matchup": "MIL @ ATL",
+"home": "ATL",
+"away": "MIL",
+"out": [
+"Aaron Wiggins",
+"Asa Newell",
+"Henri Veesaar",
+"Jaime Jaquez Jr.",
+"Jalen Johnson",
+"Kyle Kuzma",
+"Mouhamed Gueye",
+"Myles Turner",
+"Ryan Rollins"
+],
+"dtd": [],
+"spread": -10.5,
+"total": 228.5,
+"p_home": 0.7917
+},
+"401910228": {
+"matchup": "LAC @ CLE",
+"home": "CLE",
+"away": "LAC",
+"out": [
+"Bradley Beal",
+"Darius Garland",
+"Jaylon Tyson",
+"Jordan Miller",
+"Nae'Qwan Tomlin"
+],
+"dtd": [
+"Baba Miller",
+"Keaton Wagler"
+],
+"spread": -11.5,
+"total": 229.5,
+"p_home": 0.7825
+},
+"401910229": {
+"matchup": "ORL @ IND",
+"home": "IND",
+"away": "ORL",
+"out": [
+"Ben Sheppard",
+"Franz Wagner",
+"Goga Bitadze",
+"Izaiyah Nelson",
+"Jonathan Isaac",
+"Noah Penda",
+"Paolo Banchero",
+"Quenton Jackson",
+"Tyrese Haliburton"
+],
+"dtd": [],
+"spread": -2.5,
+"total": 217.5,
+"p_home": 0.5729
+},
+"401910230": {
+"matchup": "DEN @ MIN",
+"home": "MIN",
+"away": "DEN",
+"out": [
+"Anthony Edwards",
+"Bones Hyland",
+"Derrick Jones Jr.",
+"Jaylen Clark",
+"Joan Beringer",
+"Jonathan Kuminga",
+"Rui Hachimura",
+"Spencer Jones",
+"Terrence Shannon Jr.",
+"Trevon Brazile"
+],
+"dtd": [],
+"spread": 2.5,
+"total": 229.5,
+"p_home": 0.4657
+},
+"401910231": {
+"matchup": "BKN @ SAC",
+"home": "SAC",
+"away": "BKN",
+"out": [
+"Ben Simmons",
+"Gabe Vincent",
+"Keegan Murray",
+"Leaky Black",
+"Nolan Traore"
+],
+"dtd": [
+"De'Andre Hunter"
 ],
 "spread": 4.5,
-"total": 220.5,
-"p_home": 0.4099
+"total": 225.5,
+"p_home": 0.3662
+},
+"401910232": {
+"matchup": "LAL @ NO",
+"home": "NO",
+"away": "LAL",
+"out": [
+"Michael Porter Jr.",
+"Saddiq Bey"
+],
+"dtd": [
+"Cameron Carr"
+],
+"spread": 12.5,
+"total": 226.5,
+"p_home": 0.1651
+},
+"401910233": {
+"matchup": "MIA @ OKC",
+"home": "OKC",
+"away": "MIA",
+"out": [
+"Ajay Mitchell",
+"Cason Wallace",
+"Chet Holmgren",
+"Jalen Williams",
+"Thomas Sorber"
+],
+"dtd": [],
+"spread": -2.5,
+"total": 229.5,
+"p_home": 0.5559
+},
+"401910234": {
+"matchup": "NY @ PHX",
+"home": "PHX",
+"away": "NY",
+"out": [
+"Dillon Brooks",
+"Koa Peat",
+"Mark Williams",
+"Miles McBride",
+"Mohamed Diawara"
+],
+"dtd": [
+"Tyler Nickel"
+],
+"spread": null,
+"total": null,
+"p_home": 0.4442
 },
 "_tips": [
-"Under 220.5 (HOU @ GS)"
+"Under 229.5 (DEN @ MIN)"
 ],
-"_game_day": "2026-12-30"
+"_game_day": "2026-12-31"
 }

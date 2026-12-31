@@ -1,9 +1,14 @@
-ÄNDERUNGEN:
-• HOU @ GS: Tari Eason fällt NEU aus
-• Neue Tipps: Under 220.5 (HOU @ GS)
-• Gestrichen: Under 221.5 (PHI @ PHX)
-
 TIPPS (ab Mindestquote):
-• Under 220.5 (HOU @ GS) 56% – ab 1.83
+• Under 229.5 (DEN @ MIN) 57% – ab 1.79
+• 2er-Kombi: Sieg LAL + Sieg BKN – 53%, ab 1.95
+• 3er-Kombi: Sieg ATL + Sieg SA + Sieg BKN – 37%, ab 2.76
 
-04:00 HOU@GS: HOU 59% · U220.5 56%
+19:00 SA@CHA: SA 74% · U208.5 50%
+21:00 MIL@ATL: ATL 79% · U228.5 55%
+21:00 LAC@CLE: CLE 78% · O229.5 50%
+21:00 ORL@IND: IND 57% · U217.5 52%
+22:00 DEN@MIN: DEN 53% · U229.5 57%
+00:00 BKN@SAC: BKN 63% · U225.5 50%
+02:00 LAL@NO: LAL 83% · U226.5 52%
+02:00 MIA@OKC: OKC 56% · O229.5 50%
+03:00 NY@PHX: NY 56%

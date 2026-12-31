@@ -4893,6 +4893,119 @@
 "p_cover": 0.5372,
 "line_total": 220.5,
 "p_over": 0.4384
+},
+"401910226": {
+"p_home": 0.256,
+"margin": -8.52,
+"total": 208.47,
+"matchup": "SA @ CHA",
+"home": "CHA",
+"away": "SA",
+"day": "2026-12-31",
+"home_spread": 8.5,
+"p_cover": 0.4993,
+"line_total": 208.5,
+"p_over": 0.4993
+},
+"401910227": {
+"p_home": 0.7917,
+"margin": 11.66,
+"total": 226.31,
+"matchup": "MIL @ ATL",
+"home": "ATL",
+"away": "MIL",
+"day": "2026-12-31",
+"home_spread": -10.5,
+"p_cover": 0.5357,
+"line_total": 228.5,
+"p_over": 0.453
+},
+"401910228": {
+"p_home": 0.7825,
+"margin": 10.55,
+"total": 229.52,
+"matchup": "LAC @ CLE",
+"home": "CLE",
+"away": "LAC",
+"day": "2026-12-31",
+"home_spread": -11.5,
+"p_cover": 0.4709,
+"line_total": 229.5,
+"p_over": 0.5004
+},
+"401910229": {
+"p_home": 0.5729,
+"margin": 2.57,
+"total": 216.77,
+"matchup": "ORL @ IND",
+"home": "IND",
+"away": "ORL",
+"day": "2026-12-31",
+"home_spread": -2.5,
+"p_cover": 0.5022,
+"line_total": 217.5,
+"p_over": 0.4842
+},
+"401910230": {
+"p_home": 0.4657,
+"margin": -1.91,
+"total": 226.04,
+"matchup": "DEN @ MIN",
+"home": "MIN",
+"away": "DEN",
+"day": "2026-12-31",
+"home_spread": 2.5,
+"p_cover": 0.5181,
+"line_total": 229.5,
+"p_over": 0.4258
+},
+"401910231": {
+"p_home": 0.3662,
+"margin": -5.22,
+"total": 225.27,
+"matchup": "BKN @ SAC",
+"home": "SAC",
+"away": "BKN",
+"day": "2026-12-31",
+"home_spread": 4.5,
+"p_cover": 0.4778,
+"line_total": 225.5,
+"p_over": 0.495
+},
+"401910232": {
+"p_home": 0.1651,
+"margin": -12.86,
+"total": 225.4,
+"matchup": "LAL @ NO",
+"home": "NO",
+"away": "LAL",
+"day": "2026-12-31",
+"home_spread": 12.5,
+"p_cover": 0.4888,
+"line_total": 226.5,
+"p_over": 0.4764
+},
+"401910233": {
+"p_home": 0.5559,
+"margin": 2.88,
+"total": 229.52,
+"matchup": "MIA @ OKC",
+"home": "OKC",
+"away": "MIA",
+"day": "2026-12-31",
+"home_spread": -2.5,
+"p_cover": 0.5118,
+"line_total": 229.5,
+"p_over": 0.5005
+},
+"401910234": {
+"p_home": 0.4442,
+"margin": -2.03,
+"total": 213.14,
+"matchup": "NY @ PHX",
+"home": "PHX",
+"away": "NY",
+"day": "2026-12-31"
 }
 },
 "singles": {
@@ -6019,6 +6132,18 @@
 "dk": 1.925925925925926,
 "label": "Under 220.5"
 }
+],
+"2026-12-31": [
+{
+"game_id": "401910230",
+"matchup": "DEN @ MIN",
+"market": "total",
+"side": "under",
+"line": 229.5,
+"p": 0.5742,
+"dk": 1.925925925925926,
+"label": "Under 229.5"
+}
 ]
 },
 "combos": {
@@ -6514,6 +6639,7 @@
 ],
 "2026-12-28": [],
 "2026-12-29": [],
-"2026-12-30": []
+"2026-12-30": [],
+"2026-12-31": []
 }
 }

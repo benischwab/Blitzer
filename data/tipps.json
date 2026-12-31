@@ -4947,65 +4947,65 @@
 "p_over": 0.4842
 },
 "401910230": {
-"p_home": 0.4657,
-"margin": -1.91,
-"total": 226.04,
+"p_home": 0.4865,
+"margin": -0.49,
+"total": 218.03,
 "matchup": "DEN @ MIN",
 "home": "MIN",
 "away": "DEN",
-"day": "2026-12-31",
-"home_spread": 2.5,
-"p_cover": 0.5181,
-"line_total": 229.5,
-"p_over": 0.4258
+"day": "2026-12-31"
 },
 "401910231": {
-"p_home": 0.3662,
-"margin": -5.22,
-"total": 225.27,
+"p_home": 0.3324,
+"margin": -6.65,
+"total": 223.83,
 "matchup": "BKN @ SAC",
 "home": "SAC",
 "away": "BKN",
 "day": "2026-12-31",
-"home_spread": 4.5,
-"p_cover": 0.4778,
-"line_total": 225.5,
-"p_over": 0.495
+"home_spread": 5.5,
+"p_cover": 0.4647,
+"line_total": 224.5,
+"p_over": 0.4857
 },
 "401910232": {
-"p_home": 0.1651,
-"margin": -12.86,
-"total": 225.4,
+"p_home": 0.184,
+"margin": -11.24,
+"total": 224.86,
 "matchup": "LAL @ NO",
 "home": "NO",
 "away": "LAL",
 "day": "2026-12-31",
-"home_spread": 12.5,
-"p_cover": 0.4888,
-"line_total": 226.5,
-"p_over": 0.4764
+"home_spread": 10.5,
+"p_cover": 0.4772,
+"line_total": 225.5,
+"p_over": 0.4862
 },
 "401910233": {
-"p_home": 0.5559,
-"margin": 2.88,
-"total": 229.52,
+"p_home": 0.5614,
+"margin": 2.91,
+"total": 227.45,
 "matchup": "MIA @ OKC",
 "home": "OKC",
 "away": "MIA",
 "day": "2026-12-31",
 "home_spread": -2.5,
-"p_cover": 0.5118,
-"line_total": 229.5,
-"p_over": 0.5005
+"p_cover": 0.5126,
+"line_total": 226.5,
+"p_over": 0.5206
 },
 "401910234": {
-"p_home": 0.4442,
-"margin": -2.03,
-"total": 213.14,
+"p_home": 0.547,
+"margin": 2.07,
+"total": 210.28,
 "matchup": "NY @ PHX",
 "home": "PHX",
 "away": "NY",
-"day": "2026-12-31"
+"day": "2026-12-31",
+"home_spread": -1.5,
+"p_cover": 0.5176,
+"line_total": 211.5,
+"p_over": 0.4738
 }
 },
 "singles": {
@@ -6133,18 +6133,7 @@
 "label": "Under 220.5"
 }
 ],
-"2026-12-31": [
-{
-"game_id": "401910230",
-"matchup": "DEN @ MIN",
-"market": "total",
-"side": "under",
-"line": 229.5,
-"p": 0.5742,
-"dk": 1.925925925925926,
-"label": "Under 229.5"
-}
-]
+"2026-12-31": []
 },
 "combos": {
 "2026-11-04": [],

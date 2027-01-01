@@ -1,15 +1,13 @@
-ÄNDERUNGEN:
-• LAL @ NO: Herbert Jones fällt NEU aus
-• LAL @ NO: Michael Porter Jr. fällt NEU aus
-• LAL @ NO: Walker Kessler fällt NEU aus
-• MIA @ OKC: Tim Hardaway Jr. fällt NEU aus
-• NY @ PHX: Handicap PHX -1.5 → +1.5
-• NY @ PHX: Total 211.5 → 214.5
-• Neue Tipps: Under 225.5 (LAL @ NO)
-
 TIPPS (ab Mindestquote):
-• Under 225.5 (LAL @ NO) 55% – ab 1.86
+• Sieg BOS (BOS @ UTAH) 77% – ab 1.34
+• DAL +16.5 (DAL @ HOU) 60% – ab 1.70
+• BOS -7.5 (BOS @ UTAH) 59% – ab 1.73
+• 2er-Kombi: DAL +16.5 + Sieg PHI – 48%, ab 2.15
+• 3er-Kombi: DAL +16.5 + Sieg BOS + Sieg PHI – 37%, ab 2.80
 
-02:00 LAL@NO: LAL 83% · U225.5 55%
-02:00 MIA@OKC: OKC 57% · O225.5 53%
-03:00 NY@PHX: PHX 51% · U214.5 55%
+23:00 SA@WSH: SA 82%
+01:30 ORL@DET: DET 58%
+01:30 LAC@TOR: TOR 63%
+02:00 PHI@MIL: PHI 79% · O224.5 50%
+02:30 DAL@HOU: HOU 81% · O220.5 53%
+03:30 BOS@UTAH: BOS 77% · U223.5 53%

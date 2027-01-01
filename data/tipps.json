@@ -5006,6 +5006,72 @@
 "p_cover": 0.5452,
 "line_total": 214.5,
 "p_over": 0.4545
+},
+"401910235": {
+"p_home": 0.1823,
+"margin": -13.14,
+"total": 216.14,
+"matchup": "SA @ WSH",
+"home": "WSH",
+"away": "SA",
+"day": "2027-01-01"
+},
+"401910236": {
+"p_home": 0.5785,
+"margin": 2.87,
+"total": 208.21,
+"matchup": "ORL @ DET",
+"home": "DET",
+"away": "ORL",
+"day": "2027-01-01"
+},
+"401910237": {
+"p_home": 0.6328,
+"margin": 4.92,
+"total": 220.53,
+"matchup": "LAC @ TOR",
+"home": "TOR",
+"away": "LAC",
+"day": "2027-01-01"
+},
+"401910238": {
+"p_home": 0.2086,
+"margin": -10.51,
+"total": 224.68,
+"matchup": "PHI @ MIL",
+"home": "MIL",
+"away": "PHI",
+"day": "2027-01-01",
+"home_spread": 11.5,
+"p_cover": 0.5304,
+"line_total": 224.5,
+"p_over": 0.5039
+},
+"401910239": {
+"p_home": 0.8082,
+"margin": 13.04,
+"total": 221.89,
+"matchup": "DAL @ HOU",
+"home": "HOU",
+"away": "DAL",
+"day": "2027-01-01",
+"home_spread": -16.5,
+"p_cover": 0.395,
+"line_total": 220.5,
+"p_over": 0.53
+},
+"401910240": {
+"p_home": 0.2304,
+"margin": -10.62,
+"total": 222.0,
+"matchup": "BOS @ UTAH",
+"home": "UTAH",
+"away": "BOS",
+"day": "2027-01-01",
+"home_spread": 7.5,
+"p_cover": 0.4053,
+"line_total": 223.5,
+"p_over": 0.4676
 }
 },
 "singles": {
@@ -6144,6 +6210,38 @@
 "dk": 1.9433962264150944,
 "label": "Under 225.5"
 }
+],
+"2027-01-01": [
+{
+"game_id": "401910240",
+"matchup": "BOS @ UTAH",
+"market": "ml",
+"side": "BOS",
+"line": null,
+"p": 0.7696,
+"dk": 1.3389830508474576,
+"label": "Sieg BOS"
+},
+{
+"game_id": "401910239",
+"matchup": "DAL @ HOU",
+"market": "spread",
+"side": "DAL",
+"line": 16.5,
+"p": 0.605,
+"dk": 1.8771929824561404,
+"label": "DAL +16.5"
+},
+{
+"game_id": "401910240",
+"matchup": "BOS @ UTAH",
+"market": "spread",
+"side": "BOS",
+"line": -7.5,
+"p": 0.5947,
+"dk": 1.9090909090909092,
+"label": "BOS -7.5"
+}
 ]
 },
 "combos": {
@@ -6640,6 +6738,70 @@
 "2026-12-28": [],
 "2026-12-29": [],
 "2026-12-30": [],
-"2026-12-31": []
+"2026-12-31": [],
+"2027-01-01": [
+{
+"legs": [
+{
+"game_id": "401910239",
+"matchup": "DAL @ HOU",
+"market": "spread",
+"side": "DAL",
+"line": 16.5,
+"p": 0.605,
+"dk": 1.8771929824561404,
+"label": "DAL +16.5"
+},
+{
+"game_id": "401910238",
+"matchup": "PHI @ MIL",
+"market": "ml",
+"side": "PHI",
+"line": null,
+"p": 0.7914,
+"dk": 1.1639344262295082,
+"label": "Sieg PHI"
+}
+],
+"p": 0.4788,
+"dk": 2.185
+},
+{
+"legs": [
+{
+"game_id": "401910239",
+"matchup": "DAL @ HOU",
+"market": "spread",
+"side": "DAL",
+"line": 16.5,
+"p": 0.605,
+"dk": 1.8771929824561404,
+"label": "DAL +16.5"
+},
+{
+"game_id": "401910240",
+"matchup": "BOS @ UTAH",
+"market": "ml",
+"side": "BOS",
+"line": null,
+"p": 0.7696,
+"dk": 1.3389830508474576,
+"label": "Sieg BOS"
+},
+{
+"game_id": "401910238",
+"matchup": "PHI @ MIL",
+"market": "ml",
+"side": "PHI",
+"line": null,
+"p": 0.7914,
+"dk": 1.1639344262295082,
+"label": "Sieg PHI"
+}
+],
+"p": 0.3685,
+"dk": 2.926
+}
+]
 }
 }

@@ -1,62 +1,138 @@
 {
-"401910232": {
-"matchup": "LAL @ NO",
-"home": "NO",
-"away": "LAL",
+"401910235": {
+"matchup": "SA @ WSH",
+"home": "WSH",
+"away": "SA",
 "out": [
-"Herbert Jones",
-"Michael Porter Jr.",
-"Walker Kessler",
-"Zion Williamson"
+"De'Aaron Fox",
+"Draymond Green",
+"Jamir Watkins",
+"Jayden Quaintance",
+"Justin Champagnie",
+"Keldon Johnson",
+"Kristaps Porzingis",
+"Kyshawn George",
+"Moses Moody",
+"Tristan Vukcevic"
 ],
 "dtd": [
-"Chris Manon",
-"Saddiq Bey"
+"Alex Sarr",
+"Maliq Brown",
+"Will Riley"
+],
+"spread": null,
+"total": null,
+"p_home": 0.1823
+},
+"401910236": {
+"matchup": "ORL @ DET",
+"home": "DET",
+"away": "ORL",
+"out": [
+"Cade Cunningham",
+"Franz Wagner",
+"Goga Bitadze",
+"Izaiyah Nelson",
+"John Collins",
+"Jonathan Isaac",
+"Noah Penda",
+"Paolo Banchero",
+"Taurean Prince"
+],
+"dtd": [
+"Ugonna Onyenso"
+],
+"spread": null,
+"total": null,
+"p_home": 0.5785
+},
+"401910237": {
+"matchup": "LAC @ TOR",
+"home": "TOR",
+"away": "LAC",
+"out": [
+"Bradley Beal",
+"Jordan Miller",
+"Kawhi Leonard",
+"Scottie Barnes",
+"Trayce Jackson-Davis"
+],
+"dtd": [
+"Baba Miller",
+"Immanuel Quickley",
+"Jakob Poeltl"
+],
+"spread": null,
+"total": null,
+"p_home": 0.6328
+},
+"401910238": {
+"matchup": "PHI @ MIL",
+"home": "MIL",
+"away": "PHI",
+"out": [
+"Ariel Hukporti",
+"Jaime Jaquez Jr.",
+"Kyle Kuzma",
+"Myles Turner"
+],
+"dtd": [
+"Kentavious Caldwell-Pope",
+"Ryan Rollins",
+"VJ Edgecombe"
 ],
 "spread": 11.5,
-"total": 225.5,
-"p_home": 0.1686
+"total": 224.5,
+"p_home": 0.2086
 },
-"401910233": {
-"matchup": "MIA @ OKC",
-"home": "OKC",
-"away": "MIA",
+"401910239": {
+"matchup": "DAL @ HOU",
+"home": "HOU",
+"away": "DAL",
 "out": [
-"Ajay Mitchell",
-"Cason Wallace",
-"Chet Holmgren",
-"Jalen Williams",
-"Thomas Sorber",
-"Tim Hardaway Jr."
-],
-"dtd": [],
-"spread": -2.5,
-"total": 225.5,
-"p_home": 0.5675
-},
-"401910234": {
-"matchup": "NY @ PHX",
-"home": "PHX",
-"away": "NY",
-"out": [
-"Dillon Brooks",
-"Koa Peat",
-"Landry Shamet",
-"Mark Williams",
-"Miles McBride",
-"Mohamed Diawara",
-"OG Anunoby"
+"Dereck Lively II",
+"Jett Howard",
+"Kyrie Irving",
+"P.J. Washington",
+"Tobi Lawal"
 ],
 "dtd": [
-"Dejounte Murray",
-"Tyler Nickel"
+"Caleb Martin",
+"Cooper Flagg",
+"Daniel Gafford",
+"Julian Phillips",
+"Tari Eason"
 ],
-"spread": 1.5,
-"total": 214.5,
-"p_home": 0.5125
+"spread": -16.5,
+"total": 220.5,
+"p_home": 0.8082
+},
+"401910240": {
+"matchup": "BOS @ UTAH",
+"home": "UTAH",
+"away": "BOS",
+"out": [
+"Ace Bailey",
+"Darryn Peterson",
+"Jaxson Hayes",
+"Josh Green",
+"Jusuf Nurkic"
+],
+"dtd": [
+"Chucky Hepburn",
+"Devin Carter",
+"Harrison Ingram",
+"Jayson Tatum",
+"Mitchell Robinson"
+],
+"spread": 7.5,
+"total": 223.5,
+"p_home": 0.2304
 },
 "_tips": [
-"Under 225.5 (LAL @ NO)"
+"Sieg BOS (BOS @ UTAH)",
+"DAL +16.5 (DAL @ HOU)",
+"BOS -7.5 (BOS @ UTAH)"
 ],
-"_game_day": "2026-12-31"
+"_game_day": "2027-01-01"
 }

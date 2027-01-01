@@ -1,11 +1,12 @@
-Sieger 8/9 richtig · Ø-Fehler Total 13 Pkt · O/U 2/8
-✅ SA 115–93 CHA (Prog. SA 74%)
-✅ MIL 111–128 ATL (Prog. ATL 79%)
-✅ LAC 123–135 CLE (Prog. CLE 78%)
-❌ ORL 135–110 IND (Prog. IND 57%)
-✅ DEN 123–114 MIN (Prog. DEN 51%)
-✅ BKN 129–105 SAC (Prog. BKN 67%)
-✅ LAL 116–111 NO (Prog. LAL 83%)
-✅ MIA 109–114 OKC (Prog. OKC 57%)
-✅ NY 102–121 PHX (Prog. PHX 51%)
-Tipps: 0/1 · -1.00 Fr.
+TIPPS (ab Mindestquote):
+• Under 224.5 (BOS @ UTAH) 58% – ab 1.76
+• DAL +13.5 (DAL @ HOU) 58% – ab 1.78
+• Under 216.5 (SA @ WSH) 57% – ab 1.81
+• 2er-Kombi: Sieg TOR + Sieg BOS – 56%, ab 1.83
+
+23:00 SA@WSH: SA 78% · U216.5 57%
+01:30 ORL@DET: DET 66% · U213.5 53%
+01:30 LAC@TOR: TOR 76% · U217.5 51%
+02:00 PHI@MIL: PHI 79% · U229.5 53%
+02:30 DAL@HOU: HOU 78% · O219.5 54%
+03:30 BOS@UTAH: BOS 74% · U224.5 58%

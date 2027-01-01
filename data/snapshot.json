@@ -8,21 +8,22 @@
 "Draymond Green",
 "Jamir Watkins",
 "Jayden Quaintance",
+"Julian Champagnie",
 "Justin Champagnie",
 "Keldon Johnson",
 "Kristaps Porzingis",
 "Kyshawn George",
 "Moses Moody",
-"Tristan Vukcevic"
-],
-"dtd": [
-"Alex Sarr",
-"Maliq Brown",
+"Stephon Castle",
+"Tristan Vukcevic",
 "Will Riley"
 ],
-"spread": 13.5,
-"total": 218.5,
-"p_home": 0.1468
+"dtd": [
+"Maliq Brown"
+],
+"spread": 11.5,
+"total": 216.5,
+"p_home": 0.2205
 },
 "401910236": {
 "matchup": "ORL @ DET",
@@ -42,29 +43,30 @@
 "dtd": [
 "Ugonna Onyenso"
 ],
-"spread": -7.5,
-"total": 210.5,
-"p_home": 0.6593
+"spread": -6.5,
+"total": 213.5,
+"p_home": 0.6573
 },
 "401910237": {
 "matchup": "LAC @ TOR",
 "home": "TOR",
 "away": "LAC",
 "out": [
+"Baba Miller",
 "Bradley Beal",
+"Darius Garland",
 "Jordan Miller",
 "Kawhi Leonard",
 "Scottie Barnes",
 "Trayce Jackson-Davis"
 ],
 "dtd": [
-"Baba Miller",
 "Immanuel Quickley",
 "Jakob Poeltl"
 ],
-"spread": -7.5,
+"spread": -9.5,
 "total": 217.5,
-"p_home": 0.7137
+"p_home": 0.762
 },
 "401910238": {
 "matchup": "PHI @ MIL",
@@ -81,9 +83,9 @@
 "Ryan Rollins",
 "VJ Edgecombe"
 ],
-"spread": 11.5,
-"total": 224.5,
-"p_home": 0.2088
+"spread": 12.5,
+"total": 229.5,
+"p_home": 0.2098
 },
 "401910239": {
 "matchup": "DAL @ HOU",
@@ -101,11 +103,12 @@
 "Cooper Flagg",
 "Daniel Gafford",
 "Julian Phillips",
+"Marcus Smart",
 "Tari Eason"
 ],
-"spread": -15.5,
-"total": 220.5,
-"p_home": 0.8082
+"spread": -13.5,
+"total": 219.5,
+"p_home": 0.7784
 },
 "401910240": {
 "matchup": "BOS @ UTAH",
@@ -114,25 +117,25 @@
 "out": [
 "Ace Bailey",
 "Darryn Peterson",
+"Devin Carter",
 "Jaxson Hayes",
+"Jayson Tatum",
 "Josh Green",
-"Jusuf Nurkic"
+"Jusuf Nurkic",
+"Mitchell Robinson"
 ],
 "dtd": [
 "Chucky Hepburn",
-"Devin Carter",
-"Harrison Ingram",
-"Jayson Tatum",
-"Mitchell Robinson"
+"Harrison Ingram"
 ],
-"spread": 7.5,
-"total": 223.5,
-"p_home": 0.2304
+"spread": 8.5,
+"total": 224.5,
+"p_home": 0.2623
 },
 "_tips": [
-"Sieg BOS (BOS @ UTAH)",
-"DAL +15.5 (DAL @ HOU)",
-"BOS -7.5 (BOS @ UTAH)"
+"Under 224.5 (BOS @ UTAH)",
+"DAL +13.5 (DAL @ HOU)",
+"Under 216.5 (SA @ WSH)"
 ],
 "_game_day": "2027-01-01"
 }

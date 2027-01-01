@@ -1,58 +1,21 @@
 {
-"401910230": {
-"matchup": "DEN @ MIN",
-"home": "MIN",
-"away": "DEN",
-"out": [
-"Anthony Edwards",
-"Bones Hyland",
-"Derrick Jones Jr.",
-"Jaylen Clark",
-"Joan Beringer",
-"Jonathan Kuminga",
-"Rui Hachimura",
-"Spencer Jones",
-"Terrence Shannon Jr.",
-"Trevon Brazile"
-],
-"dtd": [],
-"spread": null,
-"total": null,
-"p_home": 0.4865
-},
-"401910231": {
-"matchup": "BKN @ SAC",
-"home": "SAC",
-"away": "BKN",
-"out": [
-"Ben Simmons",
-"De'Andre Hunter",
-"Gabe Vincent",
-"Leaky Black",
-"Nolan Traore"
-],
-"dtd": [],
-"spread": 5.5,
-"total": 224.5,
-"p_home": 0.3324
-},
 "401910232": {
 "matchup": "LAL @ NO",
 "home": "NO",
 "away": "LAL",
 "out": [
+"Herbert Jones",
+"Michael Porter Jr.",
+"Walker Kessler",
 "Zion Williamson"
 ],
 "dtd": [
 "Chris Manon",
-"Herbert Jones",
-"Michael Porter Jr.",
-"Saddiq Bey",
-"Walker Kessler"
+"Saddiq Bey"
 ],
-"spread": 10.5,
+"spread": 11.5,
 "total": 225.5,
-"p_home": 0.184
+"p_home": 0.1686
 },
 "401910233": {
 "matchup": "MIA @ OKC",
@@ -63,14 +26,13 @@
 "Cason Wallace",
 "Chet Holmgren",
 "Jalen Williams",
-"Thomas Sorber"
-],
-"dtd": [
+"Thomas Sorber",
 "Tim Hardaway Jr."
 ],
+"dtd": [],
 "spread": -2.5,
-"total": 226.5,
-"p_home": 0.5614
+"total": 225.5,
+"p_home": 0.5675
 },
 "401910234": {
 "matchup": "NY @ PHX",
@@ -86,13 +48,15 @@
 "OG Anunoby"
 ],
 "dtd": [
-"Jalen Brunson",
+"Dejounte Murray",
 "Tyler Nickel"
 ],
-"spread": -1.5,
-"total": 211.5,
-"p_home": 0.547
+"spread": 1.5,
+"total": 214.5,
+"p_home": 0.5125
 },
-"_tips": [],
+"_tips": [
+"Under 225.5 (LAL @ NO)"
+],
 "_game_day": "2026-12-31"
 }

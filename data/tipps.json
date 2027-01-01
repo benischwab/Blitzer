@@ -4969,43 +4969,43 @@
 "p_over": 0.4857
 },
 "401910232": {
-"p_home": 0.184,
-"margin": -11.24,
-"total": 224.86,
+"p_home": 0.1686,
+"margin": -12.46,
+"total": 223.02,
 "matchup": "LAL @ NO",
 "home": "NO",
 "away": "LAL",
 "day": "2026-12-31",
-"home_spread": 10.5,
-"p_cover": 0.4772,
+"home_spread": 11.5,
+"p_cover": 0.4705,
 "line_total": 225.5,
-"p_over": 0.4862
+"p_over": 0.4466
 },
 "401910233": {
-"p_home": 0.5614,
+"p_home": 0.5675,
 "margin": 2.91,
-"total": 227.45,
+"total": 226.75,
 "matchup": "MIA @ OKC",
 "home": "OKC",
 "away": "MIA",
 "day": "2026-12-31",
 "home_spread": -2.5,
-"p_cover": 0.5126,
-"line_total": 226.5,
-"p_over": 0.5206
+"p_cover": 0.5125,
+"line_total": 225.5,
+"p_over": 0.527
 },
 "401910234": {
-"p_home": 0.547,
-"margin": 2.07,
-"total": 210.28,
+"p_home": 0.5125,
+"margin": -0.03,
+"total": 212.38,
 "matchup": "NY @ PHX",
 "home": "PHX",
 "away": "NY",
 "day": "2026-12-31",
-"home_spread": -1.5,
-"p_cover": 0.5176,
-"line_total": 211.5,
-"p_over": 0.4738
+"home_spread": 1.5,
+"p_cover": 0.5452,
+"line_total": 214.5,
+"p_over": 0.4545
 }
 },
 "singles": {
@@ -6133,7 +6133,18 @@
 "label": "Under 220.5"
 }
 ],
-"2026-12-31": []
+"2026-12-31": [
+{
+"game_id": "401910232",
+"matchup": "LAL @ NO",
+"market": "total",
+"side": "under",
+"line": 225.5,
+"p": 0.5534,
+"dk": 1.9433962264150944,
+"label": "Under 225.5"
+}
+]
 },
 "combos": {
 "2026-11-04": [],

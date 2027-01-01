@@ -1,6 +1,15 @@
 # NBA-Tipps für die Nacht 31.12.–01.01.2027
 
-Stand: Do 31.12. 22:28 Uhr · 5 Spiele · Datenbasis: 497 Saisonspiele · Heimvorteil 1.6 Pkt · Liga-Schnitt 112.1 Pkt/Team
+Stand: Fr 01.01. 01:50 Uhr · 3 Spiele · Datenbasis: 497 Saisonspiele · Heimvorteil 1.6 Pkt · Liga-Schnitt 112.1 Pkt/Team
+
+## Änderungen seit dem letzten Bericht
+- LAL @ NO: Herbert Jones fällt NEU aus
+- LAL @ NO: Michael Porter Jr. fällt NEU aus
+- LAL @ NO: Walker Kessler fällt NEU aus
+- MIA @ OKC: Tim Hardaway Jr. fällt NEU aus
+- NY @ PHX: Handicap PHX -1.5 → +1.5
+- NY @ PHX: Total 211.5 → 214.5
+- Neue Tipps: Under 225.5 (LAL @ NO)
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -10,13 +19,11 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 
 | Tipp | Spiel | Chance | DK-Quote | EV (DK) | Mindestquote |
 |---|---|---|---|---|---|
-| Sieg BKN | BKN @ SAC | 67% | 1.51 | +0.7% | **1.54** | _(nur mit besserer Quote)_
-| Sieg OKC | MIA @ OKC | 56% | 1.77 | -0.7% | **1.83** | _(nur mit besserer Quote)_
+| Under 225.5 | LAL @ NO | 55% | 1.94 | +7.5% | **1.86** |
+| Sieg OKC | MIA @ OKC | 57% | 1.74 | -1.2% | **1.81** | _(nur mit besserer Quote)_
 
 **Sichere 2er-Kombi**
-- Sieg LAL (LAL @ NO) — 82%, DK 1.18
-- Sieg BKN (BKN @ SAC) — 67%, DK 1.51
-- **Trefferchance 54%** · DK-Quote 1.77 (-3.4%) · **lohnt ab Sporttip-Gesamtquote 1.89** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
+- Keine passende Kombi heute.
 
 **3er-Kombi (höhere Quote)**
 - Keine passende Kombi heute.
@@ -26,17 +33,18 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 - Shai Gilgeous-Alexander (OKC, MIA @ OKC): über 34.5 P+R+A — 78% · lohnt ab Quote **1.32**
 - Luka Doncic (LAL, LAL @ NO): über 41.5 P+R+A — 77% · lohnt ab Quote **1.33**
 - Jalen Brunson (NY, NY @ PHX): über 28.5 P+R+A — 79% · lohnt ab Quote **1.31**
-- Julius Randle (BKN, BKN @ SAC): über 28.5 P+R+A — 78% · lohnt ab Quote **1.32**
+- Giannis Antetokounmpo (MIA, MIA @ OKC): über 33.5 P+R+A — 75% · lohnt ab Quote **1.37**
 
 _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. Lieber 2er als 4er+, und nur, wenn die Sporttip-Gesamtquote über der Mindestquote liegt._
 
 ## Auffälligkeiten (eigenes Modell ≠ Buchmacher)
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
-- BKN @ SAC: Handicap BKN -5.5 — Modell 60%
-- BKN @ SAC: Sieg BKN — Modell 74% vs. Markt 64%
-- NY @ PHX: Under 211.5 — Modell-Total 207.4 (58%)
-- NY @ PHX: Sieg PHX — Modell 59% vs. Markt 53%
-- MIA @ OKC: Sieg OKC — Modell 61% vs. Markt 54%
+- LAL @ NO: Under 225.5 — Modell-Total 217.2 (65%)
+- NY @ PHX: Handicap PHX +1.5 — Modell 63%
+- NY @ PHX: Under 214.5 — Modell-Total 207.4 (63%)
+- NY @ PHX: Sieg PHX — Modell 59% vs. Markt 48%
+- LAL @ NO: Handicap LAL -11.5 — Modell 59%
+- MIA @ OKC: Over 225.5 — Modell-Total 229.7 (58%)
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 257/386 richtig (67%), Brier 0.214
@@ -64,78 +72,35 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 
 ## Spiele
 
-### DEN @ MIN — Do 22:00 Uhr
-**Sieg:** MIN 49% (faire Quote 2.06) · DEN 51% (1.95)
-**Prognose:** MIN 108.8 – DEN 109.3 (Diff. DEN +0.5, Total 218.0)
-**Total-Faustregel:** Over lohnt bis 213.5 · Under lohnt ab 222.5 (≥57%)
-**Form (letzte 5):** MIN NSNNS (+1.2) · DEN SSSSN (+15.8)
-_MIN out: Jaylen Clark*, Bones Hyland*, Jonathan Kuminga, Joan Beringer, Terrence Shannon Jr., Anthony Edwards · DEN out: Rui Hachimura, Derrick Jones Jr., Trevon Brazile, Spencer Jones_ (* = Meldung der letzten 24 h)
-> 📰 Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026
-> 📰 Updated NBA championship and MVP odds: Warriors' odds shorten following trade
-
-| Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
-|---|---|---|---|---|---|---|
-| LaMelo Ball (MIN) | 31 | 19.7 (16.5 / 20.5) | 4.6 | 6.8 | 3.3 | 31.1 |
-| Jaden McDaniels (MIN) | 35 | 18.1 (15.5 / 18.5) | 6.2 | 3.7 | 1.5 | 28.0 |
-| Ayo Dosunmu (MIN) | 34 | 16.8 (13.5 / 17.5) | 4.3 | 3.8 | 2.0 | 24.9 |
-| Rudy Gobert (MIN) | 33 | 12.3 (9.5 / 12.5) | 11.9 | 3.0 | 0.0 | 27.3 |
-| Jamal Murray (DEN) | 35 | 26.3 (22.5 / 27.5) | 4.2 | 5.9 | 3.1 | 36.4 |
-| Nikola Jokic (DEN) | 35 | 22.7 (20.5 / 23.5) | 9.0 | 8.9 | 1.5 | 40.6 |
-| Christian Braun (DEN) | 29 | 11.0 (8.5 / 11.5) | 4.1 | 2.4 | 1.4 | 17.5 |
-| Cameron Johnson (DEN) | 27 | 10.4 (7.5 / 10.5) | 3.3 | 2.2 | 1.6 | 15.8 |
-
-### BKN @ SAC — Fr 00:00 Uhr
-**Sieg:** SAC 33% (faire Quote 3.01) · BKN 67% (1.50) — Markt SAC 36%
-**Prognose:** SAC 108.6 – BKN 115.2 (Diff. BKN +6.7, Total 223.8)
-**Handicap** SAC +5.5: SAC deckt 46% · BKN -5.5 deckt 54%
-**Over/Under 224.5:** Over 49% (2.06) · Under 51% (1.94)
-**Total-Faustregel:** Over lohnt bis 220.5 · Under lohnt ab 227.5 (≥57%)
-**Form (letzte 5):** SAC NNNNN (-19.8) · BKN SNSNN (-1.4)
-_SAC out: De'Andre Hunter*, Leaky Black*, Gabe Vincent*, Ben Simmons · BKN out: Nolan Traore_ (* = Meldung der letzten 24 h)
-> 📰 Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026
-> 📰 Sacramento Kings offer apology for misspelled 'SpongeBob SquarePants' merch
-
-| Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
-|---|---|---|---|---|---|---|
-| Darius Acuff Jr. (SAC) | 36 | 24.3 (21.5 / 25.5) | 3.3 | 7.3 | 3.0 | 34.9 |
-| Zach LaVine (SAC) | 30 | 17.8 (14.5 / 18.5) | 3.8 | 2.3 | 2.5 | 23.9 |
-| Domantas Sabonis (SAC) | 29 | 14.0 (10.5 / 14.5) | 11.7 | 3.4 | 0.3 | 29.2 |
-| Precious Achiuwa (SAC) | 26 | 10.0 (7.5 / 10.5) | 5.6 | 1.2 | 0.3 | 16.7 |
-| Julius Randle (BKN) | 34 | 24.4 (21.5 / 25.5) | 7.3 | 3.8 | 2.1 | 35.4 |
-| Trey Murphy III (BKN) | 33 | 17.4 (14.5 / 18.5) | 4.6 | 2.1 | 2.9 | 24.0 |
-| Mikel Brown Jr. (BKN) | 29 | 17.2 (14.5 / 17.5) | 2.6 | 3.8 | 3.2 | 23.5 |
-| Day'Ron Sharpe (BKN) | 28 | 9.1 (7.5 / 9.5) | 8.5 | 4.3 | 0.4 | 22.0 |
-
 ### LAL @ NO — Fr 02:00 Uhr
-**Sieg:** NO 18% (faire Quote 5.44) · LAL 82% (1.23) — Markt NO 18%
-**Prognose:** NO 106.8 – LAL 118.1 (Diff. LAL +11.2, Total 224.9)
-**Handicap** NO +10.5: NO deckt 48% · LAL -10.5 deckt 52%
-**Over/Under 225.5:** Over 49% (2.06) · Under 51% (1.95)
-**Total-Faustregel:** Over lohnt bis 221.5 · Under lohnt ab 228.5 (≥57%)
+**Sieg:** NO 17% (faire Quote 5.93) · LAL 83% (1.20) — Markt NO 17%
+**Prognose:** NO 105.3 – LAL 117.7 (Diff. LAL +12.5, Total 223.0)
+**Handicap** NO +11.5: NO deckt 47% · LAL -11.5 deckt 53%
+**Over/Under 225.5:** Over 45% (2.24) · Under 55% (1.81)
+**Total-Faustregel:** Over lohnt bis 219.5 · Under lohnt ab 226.5 (≥57%)
 **Form (letzte 5):** NO NNNNN (-11.2) · LAL SNNSS (-2.6)
-_NO spielt Back-to-Back · NO out: Zion Williamson* · NO fraglich: Herbert Jones*, Saddiq Bey*, Michael Porter Jr.* · LAL fraglich: Walker Kessler*, Chris Manon*_ (* = Meldung der letzten 24 h)
+_NO spielt Back-to-Back · NO out: Herbert Jones*, Michael Porter Jr.*, Zion Williamson* · NO fraglich: Saddiq Bey* · LAL out: Walker Kessler* · LAL fraglich: Chris Manon*_ (* = Meldung der letzten 24 h)
 > 📰 Sources: Kushner, Iger sign definitive $12.5B purchase agreement for Lakers
 > 📰 New Orleans hosts Los Angeles after Doncic's 40-point outing
 
 | Spieler | Min | Pkt (Over bis / Under ab) | Reb | Ast | 3er | P+R+A |
 |---|---|---|---|---|---|---|
-| Michael Porter Jr. (NO) | 32 | 17.3 (14.5 / 17.5) | 6.8 | 2.2 | 2.6 | 26.3 |
 | Jalen Green (NO) | 29 | 15.5 (13.5 / 16.5) | 3.0 | 2.6 | 1.6 | 21.1 |
 | Jeremiah Fears (NO) | 32 | 14.0 (11.5 / 14.5) | 4.2 | 4.9 | 0.8 | 23.1 |
 | Saddiq Bey (NO) | 27 | 13.2 (10.5 / 13.5) | 4.5 | 2.0 | 2.0 | 19.7 |
 | Luka Doncic (LAL) | 35 | 36.9 (34.5 / 38.5) | 5.7 | 8.1 | 4.9 | 50.4 |
 | Austin Reaves (LAL) | 36 | 26.9 (23.5 / 28.5) | 4.2 | 5.9 | 2.4 | 36.9 |
 | Quentin Grimes (LAL) | 30 | 15.5 (11.5 / 15.5) | 3.3 | 3.3 | 2.8 | 22.1 |
-| Walker Kessler (LAL) | 32 | 10.8 (8.5 / 11.5) | 11.9 | 2.3 | 0.0 | 25.1 |
+| Jake LaRavia (LAL) | 26 | 8.5 (6.5 / 8.5) | 4.3 | 1.8 | 1.2 | 14.7 |
 
 ### MIA @ OKC — Fr 02:00 Uhr
-**Sieg:** OKC 56% (faire Quote 1.78) · MIA 44% (2.28) — Markt OKC 54%
-**Prognose:** OKC 115.2 – MIA 112.3 (Diff. OKC +2.9, Total 227.5)
+**Sieg:** OKC 57% (faire Quote 1.76) · MIA 43% (2.31) — Markt OKC 55%
+**Prognose:** OKC 114.8 – MIA 111.9 (Diff. OKC +2.9, Total 226.8)
 **Handicap** OKC -2.5: OKC deckt 51% · MIA +2.5 deckt 49%
-**Over/Under 226.5:** Over 52% (1.92) · Under 48% (2.09)
-**Total-Faustregel:** Over lohnt bis 223.5 · Under lohnt ab 231.5 (≥57%)
+**Over/Under 225.5:** Over 53% (1.90) · Under 47% (2.11)
+**Total-Faustregel:** Over lohnt bis 222.5 · Under lohnt ab 230.5 (≥57%)
 **Form (letzte 5):** OKC NSSSS (+7.2) · MIA SNNNN (-19.0)
-_OKC out: Chet Holmgren*, Ajay Mitchell, Jalen Williams, Thomas Sorber, Cason Wallace · MIA fraglich: Tim Hardaway Jr.*_ (* = Meldung der letzten 24 h)
+_OKC out: Chet Holmgren, Ajay Mitchell, Jalen Williams, Thomas Sorber, Cason Wallace · MIA out: Tim Hardaway Jr.*_ (* = Meldung der letzten 24 h)
 > 📰 Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026
 > 📰 Updated NBA championship and MVP odds: Warriors' odds shorten following trade
 
@@ -151,13 +116,13 @@ _OKC out: Chet Holmgren*, Ajay Mitchell, Jalen Williams, Thomas Sorber, Cason Wa
 | Davion Mitchell (MIA) | 34 | 12.4 (10.5 / 13.5) | 2.9 | 8.3 | 1.5 | 23.6 |
 
 ### NY @ PHX — Fr 03:00 Uhr
-**Sieg:** PHX 55% (faire Quote 1.83) · NY 45% (2.21) — Markt PHX 53%
-**Prognose:** PHX 106.2 – NY 104.1 (Diff. PHX +2.1, Total 210.3)
-**Handicap** PHX -1.5: PHX deckt 52% · NY +1.5 deckt 48%
-**Over/Under 211.5:** Over 47% (2.11) · Under 53% (1.90)
-**Total-Faustregel:** Over lohnt bis 206.5 · Under lohnt ab 214.5 (≥57%)
+**Sieg:** PHX 51% (faire Quote 1.95) · NY 49% (2.05) — Markt PHX 48%
+**Prognose:** PHX 106.2 – NY 106.2 (Diff. NY +0.0, Total 212.4)
+**Handicap** PHX +1.5: PHX deckt 55% · NY -1.5 deckt 45%
+**Over/Under 214.5:** Over 45% (2.20) · Under 55% (1.83)
+**Total-Faustregel:** Over lohnt bis 208.5 · Under lohnt ab 216.5 (≥57%)
 **Form (letzte 5):** PHX SNNSS (-4.4) · NY NNNSS (-1.8)
-_PHX spielt Back-to-Back · PHX out: Koa Peat*, Dillon Brooks*, Mark Williams · NY spielt Back-to-Back · NY out: Landry Shamet*, OG Anunoby*, Miles McBride*, Mohamed Diawara* · NY fraglich: Jalen Brunson*, Tyler Nickel_ (* = Meldung der letzten 24 h)
+_PHX spielt Back-to-Back · PHX out: Koa Peat, Dillon Brooks, Mark Williams · PHX fraglich: Dejounte Murray* · NY spielt Back-to-Back · NY out: Landry Shamet*, OG Anunoby*, Miles McBride*, Mohamed Diawara · NY fraglich: Tyler Nickel_ (* = Meldung der letzten 24 h)
 > 📰 Sixers' Tyrese Maxey defends response to Devin Booker foul
 > 📰 Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026
 

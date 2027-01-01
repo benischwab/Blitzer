@@ -1,13 +1,21 @@
+ÄNDERUNGEN:
+• SA @ WSH: Linien jetzt verfügbar (WSH +13.5, Total 218.5)
+• ORL @ DET: Linien jetzt verfügbar (DET -7.5, Total 210.5)
+• ORL @ DET: Sieg DET 58% → 66%
+• LAC @ TOR: Linien jetzt verfügbar (TOR -7.5, Total 217.5)
+• LAC @ TOR: Sieg TOR 63% → 71%
+• Neue Tipps: DAL +15.5 (DAL @ HOU)
+• Gestrichen: DAL +16.5 (DAL @ HOU)
+
 TIPPS (ab Mindestquote):
 • Sieg BOS (BOS @ UTAH) 77% – ab 1.34
-• DAL +16.5 (DAL @ HOU) 60% – ab 1.70
+• DAL +15.5 (DAL @ HOU) 60% – ab 1.73
 • BOS -7.5 (BOS @ UTAH) 59% – ab 1.73
-• 2er-Kombi: DAL +16.5 + Sieg PHI – 48%, ab 2.15
-• 3er-Kombi: DAL +16.5 + Sieg BOS + Sieg PHI – 37%, ab 2.80
+• 2er-Kombi: Sieg BOS + Sieg TOR – 55%, ab 1.88
 
-23:00 SA@WSH: SA 82%
-01:30 ORL@DET: DET 58%
-01:30 LAC@TOR: TOR 63%
+23:00 SA@WSH: SA 85% · U218.5 52%
+01:30 ORL@DET: DET 66% · U210.5 51%
+01:30 LAC@TOR: TOR 71% · O217.5 52%
 02:00 PHI@MIL: PHI 79% · O224.5 50%
 02:30 DAL@HOU: HOU 81% · O220.5 53%
 03:30 BOS@UTAH: BOS 77% · U223.5 53%

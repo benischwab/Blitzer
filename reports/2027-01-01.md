@@ -1,6 +1,15 @@
 # NBA-Tipps für die Nacht 01.01.–02.01.2027
 
-Stand: Fr 01.01. 03:41 Uhr · 6 Spiele · Datenbasis: 497 Saisonspiele · Heimvorteil 1.6 Pkt · Liga-Schnitt 112.1 Pkt/Team
+Stand: Fr 01.01. 04:53 Uhr · 6 Spiele · Datenbasis: 497 Saisonspiele · Heimvorteil 1.6 Pkt · Liga-Schnitt 112.1 Pkt/Team
+
+## Änderungen seit dem letzten Bericht
+- SA @ WSH: Linien jetzt verfügbar (WSH +13.5, Total 218.5)
+- ORL @ DET: Linien jetzt verfügbar (DET -7.5, Total 210.5)
+- ORL @ DET: Sieg DET 58% → 66%
+- LAC @ TOR: Linien jetzt verfügbar (TOR -7.5, Total 217.5)
+- LAC @ TOR: Sieg TOR 63% → 71%
+- Neue Tipps: DAL +15.5 (DAL @ HOU)
+- Gestrichen: DAL +16.5 (DAL @ HOU)
 
 ## Wett-Vorschläge: sicher und profitabel
 
@@ -11,19 +20,16 @@ _Mindestquote = ab dieser Sporttip-Quote hat die Wette einen Erwartungswert von 
 | Tipp | Spiel | Chance | DK-Quote | EV (DK) | Mindestquote |
 |---|---|---|---|---|---|
 | Sieg BOS | BOS @ UTAH | 77% | 1.34 | +3.0% | **1.34** |
-| DAL +16.5 | DAL @ HOU | 60% | 1.88 | +13.6% | **1.70** |
+| DAL +15.5 | DAL @ HOU | 60% | 1.94 | +15.8% | **1.73** |
 | BOS -7.5 | BOS @ UTAH | 59% | 1.91 | +13.5% | **1.73** |
 
 **Sichere 2er-Kombi**
-- DAL +16.5 (DAL @ HOU) — 60%, DK 1.88
-- Sieg PHI (PHI @ MIL) — 79%, DK 1.16
-- **Trefferchance 48%** · DK-Quote 2.18 (+4.6%) · **lohnt ab Sporttip-Gesamtquote 2.15** · _profitabel zur DK-Quote_
+- Sieg BOS (BOS @ UTAH) — 77%, DK 1.34
+- Sieg TOR (LAC @ TOR) — 71%, DK 1.28
+- **Trefferchance 55%** · DK-Quote 1.72 (-5.6%) · **lohnt ab Sporttip-Gesamtquote 1.88** · _nur spielen, wenn Sporttip mind. die Mindestquote bietet_
 
 **3er-Kombi (höhere Quote)**
-- DAL +16.5 (DAL @ HOU) — 60%, DK 1.88
-- Sieg BOS (BOS @ UTAH) — 77%, DK 1.34
-- Sieg PHI (PHI @ MIL) — 79%, DK 1.16
-- **Trefferchance 37%** · DK-Quote 2.93 (+7.8%) · **lohnt ab Sporttip-Gesamtquote 2.80** · _profitabel zur DK-Quote_
+- Keine passende Kombi heute.
 
 **Sichere Spieler-Linien** (konstanteste Spieler, Chance ≈ 75 %)
 - Jayson Tatum (BOS, BOS @ UTAH): über 36.5 P+R+A — 75% · lohnt ab Quote **1.37**
@@ -36,12 +42,12 @@ _Kombis: Die Chancen multiplizieren sich – ebenso die Marge des Buchmachers. L
 
 ## Auffälligkeiten (eigenes Modell ≠ Buchmacher)
 _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in der Saison._
-- DAL @ HOU: Handicap DAL +16.5 — Modell 79%
+- DAL @ HOU: Handicap DAL +15.5 — Modell 77%
 - BOS @ UTAH: Handicap BOS -7.5 — Modell 76%
 - DAL @ HOU: Sieg DAL — Modell 37% vs. Markt 12%
 - BOS @ UTAH: Sieg BOS — Modell 89% vs. Markt 72%
-- PHI @ MIL: Sieg MIL — Modell 29% vs. Markt 18%
-- BOS @ UTAH: Under 223.5 — Modell-Total 218.5 (59%)
+- ORL @ DET: Handicap ORL +7.5 — Modell 63%
+- LAC @ TOR: Sieg LAC — Modell 37% vs. Markt 25%
 
 ## Bilanz bisheriger Tipps
 - Sieger-Prognosen: 257/386 richtig (67%), Brier 0.214
@@ -70,9 +76,11 @@ _Hinweise, keine sicheren Tipps: Der Markt liegt meistens richtig, v.a. früh in
 ## Spiele
 
 ### SA @ WSH — Fr 23:00 Uhr
-**Sieg:** WSH 18% (faire Quote 5.48) · SA 82% (1.22)
-**Prognose:** WSH 101.5 – SA 114.6 (Diff. SA +13.1, Total 216.1)
-**Total-Faustregel:** Over lohnt bis 211.5 · Under lohnt ab 220.5 (≥57%)
+**Sieg:** WSH 15% (faire Quote 6.81) · SA 85% (1.17) — Markt WSH 13%
+**Prognose:** WSH 102.2 – SA 115.6 (Diff. SA +13.4, Total 217.8)
+**Handicap** WSH +13.5: WSH deckt 50% · SA -13.5 deckt 50%
+**Over/Under 218.5:** Over 48% (2.06) · Under 52% (1.94)
+**Total-Faustregel:** Over lohnt bis 214.5 · Under lohnt ab 221.5 (≥57%)
 **Form (letzte 5):** WSH SNSNN (-5.6) · SA SSSSS (+15.2)
 _WSH out: Draymond Green*, Tristan Vukcevic*, Kristaps Porzingis*, Kyshawn George*, Moses Moody, Justin Champagnie, Jamir Watkins · WSH fraglich: Will Riley*, Alex Sarr* · SA out: Jayden Quaintance, Keldon Johnson, De'Aaron Fox · SA fraglich: Maliq Brown_ (* = Meldung der letzten 24 h)
 > 📰 Sources: Kristaps Porzingis to forgo nearly $20M in buyout with Wizards
@@ -90,9 +98,11 @@ _WSH out: Draymond Green*, Tristan Vukcevic*, Kristaps Porzingis*, Kyshawn Georg
 | Devin Vassell (SA) | 32 | 12.4 (10.5 / 13.5) | 4.0 | 3.3 | 1.9 | 19.8 |
 
 ### ORL @ DET — Sa 01:30 Uhr
-**Sieg:** DET 58% (faire Quote 1.73) · ORL 42% (2.37)
-**Prognose:** DET 105.5 – ORL 102.7 (Diff. DET +2.9, Total 208.2)
-**Total-Faustregel:** Over lohnt bis 204.5 · Under lohnt ab 212.5 (≥57%)
+**Sieg:** DET 66% (faire Quote 1.52) · ORL 34% (2.94) — Markt DET 69%
+**Prognose:** DET 108.0 – ORL 101.9 (Diff. DET +6.1, Total 209.8)
+**Handicap** DET -7.5: DET deckt 46% · ORL +7.5 deckt 54%
+**Over/Under 210.5:** Over 49% (2.06) · Under 51% (1.94)
+**Total-Faustregel:** Over lohnt bis 206.5 · Under lohnt ab 213.5 (≥57%)
 **Form (letzte 5):** DET SNSSS (+3.4) · ORL SNSSN (+5.2)
 _DET out: John Collins, Taurean Prince, Cade Cunningham · DET fraglich: Ugonna Onyenso · ORL out: Franz Wagner, Noah Penda, Jonathan Isaac, Paolo Banchero, Goga Bitadze, Izaiyah Nelson_
 > 📰 Magic beat the Pacers 135-110 as Desmond Bane leads 6 players in double figures
@@ -110,9 +120,11 @@ _DET out: John Collins, Taurean Prince, Cade Cunningham · DET fraglich: Ugonna 
 | Anthony Black (ORL) | 32 | 12.2 (8.5 / 12.5) | 5.2 | 4.9 | 1.2 | 22.2 |
 
 ### LAC @ TOR — Sa 01:30 Uhr
-**Sieg:** TOR 63% (faire Quote 1.58) · LAC 37% (2.72)
-**Prognose:** TOR 112.7 – LAC 107.8 (Diff. TOR +4.9, Total 220.5)
-**Total-Faustregel:** Over lohnt bis 216.5 · Under lohnt ab 224.5 (≥57%)
+**Sieg:** TOR 71% (faire Quote 1.40) · LAC 29% (3.49) — Markt TOR 75%
+**Prognose:** TOR 112.6 – LAC 105.8 (Diff. TOR +6.7, Total 218.4)
+**Handicap** TOR -7.5: TOR deckt 48% · LAC +7.5 deckt 52%
+**Over/Under 217.5:** Over 52% (1.92) · Under 48% (2.08)
+**Total-Faustregel:** Over lohnt bis 214.5 · Under lohnt ab 222.5 (≥57%)
 **Form (letzte 5):** TOR NNNSS (-5.6) · LAC NSNNN (-11.8)
 _TOR out: Scottie Barnes, Trayce Jackson-Davis, Kawhi Leonard · TOR fraglich: Jakob Poeltl*, Immanuel Quickley* · LAC out: Bradley Beal, Jordan Miller · LAC fraglich: Baba Miller*_ (* = Meldung der letzten 24 h)
 > 📰 Donovan Mitchell scores a season-high 42 points as the Cavaliers beat the Clippers 135-123
@@ -153,8 +165,8 @@ _MIL out: Kyle Kuzma, Jaime Jaquez Jr., Myles Turner · MIL fraglich: Ryan Rolli
 
 ### DAL @ HOU — Sa 02:30 Uhr
 **Sieg:** HOU 81% (faire Quote 1.24) · DAL 19% (5.21) — Markt HOU 88%
-**Prognose:** HOU 117.5 – DAL 104.4 (Diff. HOU +13.0, Total 221.9)
-**Handicap** HOU -16.5: HOU deckt 40% · DAL +16.5 deckt 60%
+**Prognose:** HOU 117.1 – DAL 104.8 (Diff. HOU +12.3, Total 221.9)
+**Handicap** HOU -15.5: HOU deckt 40% · DAL +15.5 deckt 60%
 **Over/Under 220.5:** Over 53% (1.89) · Under 47% (2.13)
 **Total-Faustregel:** Over lohnt bis 218.5 · Under lohnt ab 225.5 (≥57%)
 **Form (letzte 5):** HOU NSNNN (-2.2) · DAL SSSSS (+12.2)

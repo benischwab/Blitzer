@@ -20,9 +20,9 @@
 "Maliq Brown",
 "Will Riley"
 ],
-"spread": null,
-"total": null,
-"p_home": 0.1823
+"spread": 13.5,
+"total": 218.5,
+"p_home": 0.1468
 },
 "401910236": {
 "matchup": "ORL @ DET",
@@ -42,9 +42,9 @@
 "dtd": [
 "Ugonna Onyenso"
 ],
-"spread": null,
-"total": null,
-"p_home": 0.5785
+"spread": -7.5,
+"total": 210.5,
+"p_home": 0.6593
 },
 "401910237": {
 "matchup": "LAC @ TOR",
@@ -62,9 +62,9 @@
 "Immanuel Quickley",
 "Jakob Poeltl"
 ],
-"spread": null,
-"total": null,
-"p_home": 0.6328
+"spread": -7.5,
+"total": 217.5,
+"p_home": 0.7137
 },
 "401910238": {
 "matchup": "PHI @ MIL",
@@ -83,7 +83,7 @@
 ],
 "spread": 11.5,
 "total": 224.5,
-"p_home": 0.2086
+"p_home": 0.2088
 },
 "401910239": {
 "matchup": "DAL @ HOU",
@@ -103,7 +103,7 @@
 "Julian Phillips",
 "Tari Eason"
 ],
-"spread": -16.5,
+"spread": -15.5,
 "total": 220.5,
 "p_home": 0.8082
 },
@@ -131,7 +131,7 @@
 },
 "_tips": [
 "Sieg BOS (BOS @ UTAH)",
-"DAL +16.5 (DAL @ HOU)",
+"DAL +15.5 (DAL @ HOU)",
 "BOS -7.5 (BOS @ UTAH)"
 ],
 "_game_day": "2027-01-01"

@@ -5065,17 +5065,17 @@
 "p_over": 0.4408
 },
 "401910240": {
-"p_home": 0.2475,
-"margin": -9.32,
-"total": 219.88,
+"p_home": 0.2368,
+"margin": -10.02,
+"total": 220.58,
 "matchup": "BOS @ UTAH",
 "home": "UTAH",
 "away": "BOS",
 "day": "2027-01-01",
-"home_spread": 8.5,
-"p_cover": 0.4748,
-"line_total": 223.5,
-"p_over": 0.4225
+"home_spread": 9.5,
+"p_cover": 0.484,
+"line_total": 224.5,
+"p_over": 0.4162
 }
 },
 "singles": {
@@ -6227,16 +6227,6 @@
 "label": "Under 216.5"
 },
 {
-"game_id": "401910240",
-"matchup": "BOS @ UTAH",
-"market": "total",
-"side": "under",
-"line": 223.5,
-"p": 0.5775,
-"dk": 1.9090909090909092,
-"label": "Under 223.5"
-},
-{
 "game_id": "401910238",
 "matchup": "PHI @ MIL",
 "market": "total",
@@ -6255,6 +6245,16 @@
 "p": 0.5592,
 "dk": 1.8695652173913042,
 "label": "Under 219.5"
+},
+{
+"game_id": "401910240",
+"matchup": "BOS @ UTAH",
+"market": "total",
+"side": "under",
+"line": 224.5,
+"p": 0.5838,
+"dk": 1.9345794392523366,
+"label": "Under 224.5"
 }
 ]
 },

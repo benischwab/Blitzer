@@ -1,85 +1,4 @@
 {
-"401910236": {
-"matchup": "ORL @ DET",
-"home": "DET",
-"away": "ORL",
-"out": [
-"Cade Cunningham",
-"Franz Wagner",
-"Goga Bitadze",
-"Izaiyah Nelson",
-"John Collins",
-"Jonathan Isaac",
-"Noah Penda",
-"Paolo Banchero",
-"Taurean Prince"
-],
-"dtd": [
-"Ugonna Onyenso"
-],
-"spread": null,
-"total": null,
-"p_home": 0.5752
-},
-"401910237": {
-"matchup": "LAC @ TOR",
-"home": "TOR",
-"away": "LAC",
-"out": [
-"Baba Miller",
-"Bradley Beal",
-"Darius Garland",
-"Jakob Poeltl",
-"Jordan Miller",
-"Kawhi Leonard",
-"Scottie Barnes",
-"Trayce Jackson-Davis"
-],
-"dtd": [],
-"spread": null,
-"total": null,
-"p_home": 0.7148
-},
-"401910238": {
-"matchup": "PHI @ MIL",
-"home": "MIL",
-"away": "PHI",
-"out": [
-"Ariel Hukporti",
-"Jaime Jaquez Jr.",
-"Kentavious Caldwell-Pope",
-"Kyle Kuzma",
-"Myles Turner",
-"Ryan Rollins",
-"VJ Edgecombe"
-],
-"dtd": [],
-"spread": 11.5,
-"total": 229.5,
-"p_home": 0.2167
-},
-"401910239": {
-"matchup": "DAL @ HOU",
-"home": "HOU",
-"away": "DAL",
-"out": [
-"Caleb Martin",
-"Cooper Flagg",
-"Daniel Gafford",
-"Dereck Lively II",
-"Jett Howard",
-"Kyrie Irving",
-"Marcus Smart",
-"P.J. Washington",
-"Tobi Lawal"
-],
-"dtd": [
-"Julian Phillips"
-],
-"spread": -13.5,
-"total": 219.5,
-"p_home": 0.8512
-},
 "401910240": {
 "matchup": "BOS @ UTAH",
 "home": "UTAH",
@@ -98,14 +17,12 @@
 "Chucky Hepburn",
 "Harrison Ingram"
 ],
-"spread": 8.5,
-"total": 223.5,
-"p_home": 0.2475
+"spread": 9.5,
+"total": 224.5,
+"p_home": 0.2368
 },
 "_tips": [
-"Under 223.5 (BOS @ UTAH)",
-"Under 229.5 (PHI @ MIL)",
-"Under 219.5 (DAL @ HOU)"
+"Under 224.5 (BOS @ UTAH)"
 ],
 "_game_day": "2027-01-01"
 }

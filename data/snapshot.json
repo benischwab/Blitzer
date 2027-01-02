@@ -1,28 +1,206 @@
 {
-"401910240": {
-"matchup": "BOS @ UTAH",
-"home": "UTAH",
-"away": "BOS",
+"401910241": {
+"matchup": "CLE @ CHA",
+"home": "CHA",
+"away": "CLE",
+"out": [
+"Coby White",
+"Jaylon Tyson",
+"Kon Knueppel",
+"Nae'Qwan Tomlin"
+],
+"dtd": [
+"Ernest Udeh Jr.",
+"Jarrett Allen"
+],
+"spread": 2.5,
+"total": 218.5,
+"p_home": 0.45
+},
+"401910242": {
+"matchup": "NY @ DEN",
+"home": "DEN",
+"away": "NY",
+"out": [
+"Derrick Jones Jr.",
+"Jordan Clarkson",
+"Miles McBride",
+"Mohamed Diawara",
+"Rui Hachimura",
+"Spencer Jones"
+],
+"dtd": [
+"Kris Dunn",
+"Landry Shamet",
+"OG Anunoby",
+"Tyler Nickel"
+],
+"spread": -4.5,
+"total": 225.5,
+"p_home": 0.6122
+},
+"401910243": {
+"matchup": "MIN @ IND",
+"home": "IND",
+"away": "MIN",
+"out": [
+"Anthony Edwards",
+"Ben Sheppard",
+"Bones Hyland",
+"Jaylen Clark",
+"Joan Beringer",
+"Jonathan Kuminga",
+"Quenton Jackson",
+"Terrence Shannon Jr.",
+"Tyrese Haliburton"
+],
+"dtd": [],
+"spread": 3.5,
+"total": 226.5,
+"p_home": 0.4767
+},
+"401910244": {
+"matchup": "MIA @ NO",
+"home": "NO",
+"away": "MIA",
+"out": [],
+"dtd": [
+"Herbert Jones",
+"Michael Porter Jr.",
+"Pelle Larsson",
+"Saddiq Bey",
+"Tim Hardaway Jr.",
+"Zion Williamson"
+],
+"spread": 5.5,
+"total": 231.5,
+"p_home": 0.36
+},
+"401910245": {
+"matchup": "DAL @ ATL",
+"home": "ATL",
+"away": "DAL",
+"out": [
+"Aaron Wiggins",
+"Asa Newell",
+"Caleb Martin",
+"Cooper Flagg",
+"Daniel Gafford",
+"Dereck Lively II",
+"Henri Veesaar",
+"Jalen Johnson",
+"Jett Howard",
+"Jock Landale",
+"Kyrie Irving",
+"Mouhamed Gueye",
+"P.J. Washington",
+"Tobi Lawal"
+],
+"dtd": [],
+"spread": null,
+"total": null,
+"p_home": 0.7944
+},
+"401910246": {
+"matchup": "LAL @ CHI",
+"home": "CHI",
+"away": "LAL",
+"out": [
+"Jalen Smith"
+],
+"dtd": [
+"Chris Manon",
+"Josh Giddey",
+"Tobe Awaka",
+"Walker Kessler"
+],
+"spread": 7.5,
+"total": 232.5,
+"p_home": 0.3277
+},
+"401910247": {
+"matchup": "UTAH @ OKC",
+"home": "OKC",
+"away": "UTAH",
 "out": [
 "Ace Bailey",
+"Ajay Mitchell",
+"Cason Wallace",
+"Chet Holmgren",
 "Darryn Peterson",
-"Devin Carter",
+"Jalen Williams",
 "Jaxson Hayes",
-"Jayson Tatum",
 "Josh Green",
 "Jusuf Nurkic",
-"Mitchell Robinson"
+"Thomas Sorber"
 ],
 "dtd": [
 "Chucky Hepburn",
 "Harrison Ingram"
 ],
-"spread": 9.5,
-"total": 224.5,
-"p_home": 0.2368
+"spread": null,
+"total": null,
+"p_home": 0.8167
+},
+"401910248": {
+"matchup": "BKN @ GS",
+"home": "GS",
+"away": "BKN",
+"out": [
+"Brandin Podziemski",
+"De'Anthony Melton",
+"Gary Payton II",
+"Jimmy Butler III",
+"Nolan Traore"
+],
+"dtd": [
+"Stephen Curry"
+],
+"spread": -8.5,
+"total": 226.5,
+"p_home": 0.6351
+},
+"401910249": {
+"matchup": "SAC @ PHX",
+"home": "PHX",
+"away": "SAC",
+"out": [
+"Ben Simmons",
+"Dillon Brooks",
+"Gabe Vincent",
+"Koa Peat",
+"Leaky Black",
+"Mark Williams"
+],
+"dtd": [
+"De'Andre Hunter"
+],
+"spread": -13.5,
+"total": 225.5,
+"p_home": 0.8182
+},
+"401910250": {
+"matchup": "BOS @ POR",
+"home": "POR",
+"away": "BOS",
+"out": [
+"Devin Carter",
+"Jayson Tatum",
+"Mitchell Robinson",
+"Shaedon Sharpe",
+"Vit Krejci"
+],
+"dtd": [
+"Chris Youngblood",
+"Ja Morant"
+],
+"spread": null,
+"total": null,
+"p_home": 0.5044
 },
 "_tips": [
-"Under 224.5 (BOS @ UTAH)"
+"BKN +8.5 (BKN @ GS)",
+"IND +3.5 (MIN @ IND)"
 ],
-"_game_day": "2027-01-01"
+"_game_day": "2027-01-02"
 }

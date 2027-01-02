@@ -1,19 +1,19 @@
-## Rückblick: Nacht 31.12.–01.01.
+## Rückblick: Nacht 01.01.–02.01.
 
 | Spiel | Prognose | Resultat | Sieger | Total (Prog./Ist) | O/U-Linie |
 |---|---|---|---|---|---|
-| SA @ CHA | SA 74% · SA 108–100 CHA | SA 115–93 CHA | ✅ | 208 / 208 (-0) | Under 208.5 (50%) ✅ |
-| MIL @ ATL | ATL 79% · MIL 107–119 ATL | MIL 111–128 ATL | ✅ | 226 / 239 (+13) | Under 228.5 (55%) ❌ |
-| LAC @ CLE | CLE 78% · LAC 109–120 CLE | LAC 123–135 CLE | ✅ | 230 / 258 (+28) | Over 229.5 (50%) ✅ |
-| ORL @ IND | IND 57% · ORL 107–110 IND | ORL 135–110 IND | ❌ | 217 / 245 (+28) | Under 217.5 (52%) ❌ |
-| DEN @ MIN | DEN 51% · DEN 109–109 MIN | DEN 123–114 MIN | ✅ | 218 / 237 (+19) | – |
-| BKN @ SAC | BKN 67% · BKN 115–109 SAC | BKN 129–105 SAC | ✅ | 224 / 234 (+10) | Under 224.5 (51%) ❌ |
-| LAL @ NO | LAL 83% · LAL 118–105 NO | LAL 116–111 NO | ✅ | 223 / 227 (+4) | Under 225.5 (55%) ❌ |
-| MIA @ OKC | OKC 57% · MIA 112–115 OKC | MIA 109–114 OKC | ✅ | 227 / 223 (-4) | Over 225.5 (53%) ❌ |
-| NY @ PHX | PHX 51% · NY 106–106 PHX | NY 102–121 PHX | ✅ | 212 / 223 (+11) | Under 214.5 (55%) ❌ |
+| SA @ WSH | SA 78% · SA 112–101 WSH | SA 120–101 WSH | ✅ | 213 / 221 (+8) | Under 216.5 (57%) ❌ |
+| ORL @ DET | DET 58% · ORL 103–106 DET | ORL 104–119 DET | ✅ | 208 / 223 (+15) | – |
+| LAC @ TOR | TOR 71% · LAC 103–111 TOR | LAC 95–130 TOR | ✅ | 214 / 225 (+11) | – |
+| PHI @ MIL | PHI 78% · PHI 118–108 MIL | PHI 113–101 MIL | ✅ | 226 / 214 (-12) | Under 229.5 (57%) ✅ |
+| DAL @ HOU | HOU 85% · DAL 101–115 HOU | DAL 114–104 HOU | ❌ | 217 / 218 (+1) | Under 219.5 (56%) ✅ |
+| BOS @ UTAH | BOS 76% · BOS 115–105 UTAH | BOS 121–107 UTAH | ✅ | 221 / 228 (+7) | Under 224.5 (58%) ❌ |
 
-**Sieger richtig:** 8/9 (89%) · **Mittlerer Fehler:** Differenz 11.4 Pkt, Total 13.0 Pkt · **Over/Under:** 2/8
+**Sieger richtig:** 5/6 (83%) · **Mittlerer Fehler:** Differenz 12.9 Pkt, Total 9.0 Pkt · **Over/Under:** 2/4
 
 **Tipps dieser Nacht:**
-- ❌ Under 225.5 (LAL @ NO) (Quote 1.94)
-- **Ergebnis:** 0/1 getroffen · -1.00 Fr. bei 1 Fr. pro Tipp (DK-Quoten)
+- ❌ Under 216.5 (SA @ WSH) (Quote 1.93)
+- ✅ Under 229.5 (PHI @ MIL) (Quote 1.91)
+- ✅ Under 219.5 (DAL @ HOU) (Quote 1.87)
+- ❌ Under 224.5 (BOS @ UTAH) (Quote 1.93)
+- **Ergebnis:** 2/4 getroffen · -0.22 Fr. bei 1 Fr. pro Tipp (DK-Quoten)

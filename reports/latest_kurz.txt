@@ -1,12 +1,21 @@
-TIPPS (ab Mindestquote):
-• Under 224.5 (BOS @ UTAH) 58% – ab 1.76
-• DAL +13.5 (DAL @ HOU) 58% – ab 1.78
-• Under 216.5 (SA @ WSH) 57% – ab 1.81
-• 2er-Kombi: Sieg TOR + Sieg BOS – 56%, ab 1.83
+ÄNDERUNGEN:
+• ORL @ DET: Sieg DET 66% → 58%
+• LAC @ TOR: Jakob Poeltl fällt NEU aus
+• PHI @ MIL: Kentavious Caldwell-Pope fällt NEU aus
+• PHI @ MIL: Ryan Rollins fällt NEU aus
+• PHI @ MIL: VJ Edgecombe fällt NEU aus
+• DAL @ HOU: Caleb Martin fällt NEU aus
+• DAL @ HOU: Cooper Flagg fällt NEU aus
+• DAL @ HOU: Daniel Gafford fällt NEU aus
 
-23:00 SA@WSH: SA 78% · U216.5 57%
-01:30 ORL@DET: DET 66% · U213.5 53%
-01:30 LAC@TOR: TOR 76% · U217.5 51%
-02:00 PHI@MIL: PHI 79% · U229.5 53%
-02:30 DAL@HOU: HOU 78% · O219.5 54%
-03:30 BOS@UTAH: BOS 74% · U224.5 58%
+TIPPS (ab Mindestquote):
+• Under 223.5 (BOS @ UTAH) 58% – ab 1.78
+• Under 229.5 (PHI @ MIL) 57% – ab 1.79
+• Under 219.5 (DAL @ HOU) 56% – ab 1.84
+• 2er-Kombi: Sieg PHI + Sieg TOR – 56%, ab 1.84
+
+01:30 ORL@DET: DET 58%
+01:30 LAC@TOR: TOR 71%
+02:00 PHI@MIL: PHI 78% · U229.5 57%
+02:30 DAL@HOU: HOU 85% · U219.5 56%
+03:30 BOS@UTAH: BOS 75% · U223.5 58%
